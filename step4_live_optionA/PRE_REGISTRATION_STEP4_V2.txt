@@ -1,0 +1,98 @@
+================================================================================
+STEP 4 — OPTION A PRE-REGISTRATION (LOCKED BEFORE LIVE CAPTURE)
+================================================================================
+Date (UTC)                 : 2026-12-08
+Timestamp / Immutability   : Commit the ENTIRE step4_live_optionA/ kit (all
+                             scripts, model metadata, and this file) and create
+                             git tag `v2-pre-step4` (plus `sha256sum` record)
+                             BEFORE starting the 8-hour capture.
+Scope                      : Single-host benign + attack capture on Ubuntu Wi-Fi
+                             interface wlp0s20f3 (all host WAN + LAN traffic,
+                             excluding only loopback/local control ports via BPF:
+                             `not (host 127.0.0.1 or port 5000 or port 5001 or port 11434)`).
+Network Authorisation      : Authorised private lab LAN only; raw PCAPs kept
+                             strictly private (never published).
+
+1. PRIMARY v2 ARCHITECTURE (LOCKED BEFORE LOOKING AT HELD-OUT TRAFFIC)
+   - Role 1 Model          : Standalone XGBoost (cicids_chrono_60_15_25,
+                             native JSON xgb_cicids_chrono.json, best_iter=599).
+                             Scaler is FROZEN (CICIDS2017 RobustScaler); NEVER
+                             refitted on live traffic. Model SHA-256 and
+                             02_eval_benign_v1_vs_v2.py SHA-256 are hashed into
+                             locked_v2_config.json before held-out evaluation.
+   - Primary Threshold Rule: live_first_half_tau_0.1pct (scalar 99.9th quantile
+                             of p_attack calibrated strictly on chronological
+                             first 50% of benign capture; held-out 2nd-half FPR
+                             measures temporal stationarity; primary detection
+                             test is attack recall at this exact frozen tau in
+                             03_eval_v2_attack_suite.py).
+   - Reporting Commitment  : All pre-declared results are reported even if recall
+                             at the 0.1% threshold is low; the primary rule is
+                             not switched afterwards; 1% and offline thresholds
+                             are secondary.
+   - Offline Shift Check   : offline_val_tau_0.1pct (0.033122) & offline_val_tau_1pct
+                             (0.001459) also reported to quantify CICIDS->Live
+                             feature drift. Verified extractor-drift audit
+                             (colab_file/nids_role3/data/results/feature_drift.json)
+                             measured >=10x median shift on 4/52 features
+                             (6/52 unit-suspect) between python-cicflowmeter and
+                             CICIDS2017 Java CICFlowMeter-V3; higher live FPR
+                             under offline thresholds is expected and reported
+                             as a benchmark-to-live finding.
+   - Primary Window Unit   : 20 seconds (matching Approach B; require >=500
+                             active held-out 20s benign windows via 8h / 480-min
+                             capture). 60-second windows reported as secondary.
+   - Role 2 Explainer      : Exact native XGBoost TreeSHAP with
+                             iteration_range=(0, best_iteration + 1).
+   - Suricata (v2)         : -k none, pcap-file.checksum-checks=no,
+                             stream.checksum-validation=no, suricata_threshold.conf,
+                             HOME_NET=[192.168.1.0/24], exact Step 3 pre-committed
+                             threat-only filter (drops SURICATA_*, ET INFO,
+                             ET POLICY, GPL ICMP).
+   - Role 3 Model          : qwen2.5:1.5b (for direct apples-to-apples v1 vs v2
+                             comparison and Track B consistency), clean unbiased
+                             prompt role3_system_prompt_v5.txt.
+   - Primary Role 3 Gating : Role1_cal_gated (invoked strictly when Role 1 ML
+                             window flag == 1; ThreatSuricata-gated, OR-gated,
+                             Guard-combined, and ungated reported as ablations).
+
+2. v1 ("BEFORE") COMPARISON ARM (ZERO CONTAMINATION FROM v2)
+   - Role 1 Model          : v1 universal_nids_output.pkl (WeightedHybridEnsemble,
+                             argmax).
+   - Role 2 Explainer      : v1 XGBoost-branch surrogate TreeSHAP from v1 Hybrid
+                             (fail-fast self-checked on 3 rows so it never
+                             silently returns empty).
+   - Suricata (v1)         : Replayed on identical capture_full.pcap with
+                             checksum checks enforced (-k all,
+                             pcap-file.checksum-checks=yes,
+                             stream.checksum-validation=yes, NO threshold file,
+                             same HOME_NET=[192.168.1.0/24]) -> v1_default_suricata/
+                             (fail-fast checked for non-empty events and >=50%
+                             timestamp overlap).
+   - Role 3 Label & Setup  : "v1 system prompt with the common evidence format"
+                             (`v1_sysprompt_common_format`): qwen2.5:1.5b using
+                             original v1 SYSTEM_PROMPT from src/llm/ollama_analyst.py
+                             receiving ONLY v1 Role 1, v1 surrogate SHAP, and v1
+                             Suricata alerts, formatted via the shared
+                             build_window_prompt template (which may differ from
+                             original nids_web.py user-message wording).
+
+3. STATISTICAL REPORTING RULES
+   - Flow-level Wilson 95% CIs are labeled descriptive_iid_only (flows are
+     autocorrelated).
+   - Window-level CIs use moving-block bootstrap (L=5, 10, B=2000). When k=0
+     or k=n, use continuous-n_eff block-Wilson CI (n_eff = max(1, n / L)).
+     When 1 <= k < 5, report max(bootstrap_hi, block_wilson_hi); when
+     1 <= n - k < 5, report min(bootstrap_lo, block_wilson_lo).
+   - Attack suite runs 3 replicates per attack type (--replicates 3), with each
+     attack phase targeting >= 60 s (45-60 s rate-capped SYN flood for DoS to
+     sustain multiple 20 s windows without Wi-Fi capture drops), and evaluates
+     EVERY 20 s window (windows inside an attack phase with 0 attacker flows
+     are excluded from both attack recall and benign FPR and counted explicitly).
+     Per-phase and per-attack-type replicate recall (mean +/- SD and Block-5
+     bootstrap 95% CIs) are the HEADLINE results; if any attack type still yields
+     < 5 scored 20 s windows per replicate, flow-level recall is co-reported as
+     headline alongside window-level recall. Duration-weighted pooled and
+     macro-phase recall (Block-5 + Phase-Cluster bootstrap 95% CIs) are
+     explicitly SECONDARY. Figure 7 cards are illustrative only.
+================================================================================
