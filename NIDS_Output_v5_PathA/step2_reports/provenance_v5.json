@@ -1,0 +1,27 @@
+{
+  "generated_at_utc": "2026-12-07T10:35:12.852649+00:00",
+  "notebook": "NIDS_Model_Train_v5_PathA.ipynb",
+  "hardware": {
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "cpu_count_logical": 8,
+    "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "ram_total": "MemTotal:       53467180 kB",
+    "gpu": "Tesla T4, 15360 MiB, 580.82.07"
+  },
+  "software": {
+    "python": "3.13.16",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1",
+    "xgboost": "3.4.1",
+    "imblearn": "0.14.2",
+    "optuna": "5.1.0",
+    "shap": "0.54.1"
+  },
+  "step2_config": {
+    "random_state": 42,
+    "optuna_n_trials_main": 30,
+    "optuna_n_trials_lodo": 15,
+    "optuna_search_cap": 100000
+  }
+}

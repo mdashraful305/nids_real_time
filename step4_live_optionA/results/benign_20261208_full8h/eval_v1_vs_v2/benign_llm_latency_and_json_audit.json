@@ -1,0 +1,22 @@
+{
+  "window_s": 20,
+  "n_windows_queried": 300,
+  "total_heldout_windows": 587,
+  "sampled_fraction": 0.5111,
+  "v1_arm_mode": "v1_sysprompt_common_format",
+  "config_sha256": "c2ac1d79dd0a36eb97c8889497b7bec81634fc5e9fd253a55e357d92b6591177",
+  "v1_valid_json_%": 99.67,
+  "v1_latency_ms": {
+    "p50": 27922.4,
+    "p95": 30110.6,
+    "p99": 31352.5
+  },
+  "v2_valid_json_%": 100.0,
+  "v2_latency_ms": {
+    "p50": 32770.4,
+    "p95": 34957.0,
+    "p99": 36420.6
+  },
+  "v2_role1_ms_per_flow": 0.0389,
+  "v2_live_treeshap_additivity_max_err": 1.1444091796875e-05
+}

@@ -1,0 +1,9 @@
+dataset,scope_windows,ruleset,total_raw_alerts,total_threat_alerts,raw_win_rate_%,threat_win_rate_%,n_windows,benign_threat_fpr_%,delta_vs_baseline
+benign_20261208_full8h,held-out 2nd half (587 active 20s win),baseline_44596_rules (2025-08-15),425,0,0.17,0.0,587,0.0,baseline
+benign_20261208_full8h,held-out 2nd half (587 active 20s win),updated_53677_rules (2026-12-13),425,0,0.17,0.0,587,0.0,0 alerts (identical)
+benign_daytime_active,100% frozen capture (626 active 20s win; orig script sliced 2nd half=316),baseline_44596_rules (2025-08-15),19,0,0.64,0.0,626,0.0,baseline
+benign_daytime_active,100% frozen capture (626 active 20s win; orig script sliced 2nd half=316),updated_53677_rules (2026-12-13),19,0,0.64,0.0,626,0.0,0 alerts (identical)
+v2_attacks_20261209_rep3,"clean attack windows (n=52, excl invalid PortScan_Service_rep3)",baseline_44596_rules (2025-08-15),208,21,19.23,11.54,52,0.0,baseline
+v2_attacks_20261209_rep3,"clean attack windows (n=52, excl invalid PortScan_Service_rep3)",updated_53677_rules (2026-12-13),208,21,19.23,11.54,52,0.0,0 alerts (identical)
+v2_portscan_inbound_rep3,all 3-rep PortScan windows (n=26: 11 SYN + 15 Service; orig script excluded valid rep3 -> 21),baseline_44596_rules (2025-08-15),387,371,46.15,46.15,26,0.0,baseline (0/14 Benign_Inbound)
+v2_portscan_inbound_rep3,all 3-rep PortScan windows (n=26: 11 SYN + 15 Service; orig script excluded valid rep3 -> 21),updated_53677_rules (2026-12-13),387,371,46.15,46.15,26,0.0,0 alerts (identical; 0/14 Benign_Inbound)

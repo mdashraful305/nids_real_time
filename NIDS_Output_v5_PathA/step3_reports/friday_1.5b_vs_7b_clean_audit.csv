@@ -1,0 +1,3 @@
+model,windows,live_calls,cache_hits,auto_benign,verdict_attack,verdict_suspicious,verdict_benign,verdict_error,r3_prec_%,r3_rec_%,r3_f1_%,r3_fpr_%,llm_mean_s,llm_p95_s,wall_clock_min,workers
+qwen2.5:1.5b,483,483,0,0,212,218,53,0,22.64,54.55,32.0,41.52,,,0.0,4
+qwen2.5:7b,483,483,0,0,2,160,321,0,100.0,2.27,4.44,0.0,,,0.0,4

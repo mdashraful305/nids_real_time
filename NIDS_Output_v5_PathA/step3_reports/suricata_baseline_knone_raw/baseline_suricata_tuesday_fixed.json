@@ -1,0 +1,20 @@
+{
+  "baseline": "suricata_alone",
+  "day": "tuesday",
+  "gt_threshold": 0.03,
+  "windows_with_gt": 487,
+  "tp": 125,
+  "fp": 330,
+  "fn": 0,
+  "tn": 32,
+  "precision_pct": 27.47,
+  "recall_pct": 100.0,
+  "f1_pct": 43.1,
+  "fpr_pct": 91.16,
+  "accuracy_pct": 32.24,
+  "alerts_total": 8127,
+  "eve_span_utc": [
+    1499169212.364079,
+    1499198430.396872
+  ]
+}

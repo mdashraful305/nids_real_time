@@ -1,0 +1,129 @@
+{
+  "day": "tuesday",
+  "hf_file": "pcap/Tuesday-WorkingHours.pcap",
+  "suricata_flags": "-k none --set stream.checksum-validation=no --set vars.address-groups.HOME_NET=[192.168.10.0/24]",
+  "total_eve_lines": 1220663,
+  "kept_lines_alert_dns_http_tls": 820897,
+  "alert_count": 8127,
+  "event_type_counts": {
+    "krb5": 3002,
+    "dns": 700403,
+    "dcerpc": 714,
+    "tls": 63875,
+    "http": 48492,
+    "fileinfo": 55783,
+    "flow": 294866,
+    "anomaly": 1154,
+    "alert": 8127,
+    "smb": 4564,
+    "ssh": 4022,
+    "ftp": 35387,
+    "ftp_data": 266,
+    "stats": 8
+  },
+  "ts_min": "2017-07-04T11:53:32.364079+0000",
+  "ts_max": "2017-07-04T20:00:30.396872+0000",
+  "top_25_sids": [
+    [
+      "2002383: ET SCAN Potential FTP Brute-Force attempt response",
+      2372
+    ],
+    [
+      "2210016: SURICATA STREAM CLOSEWAIT FIN out of window",
+      1209
+    ],
+    [
+      "2210038: SURICATA STREAM FIN out of window",
+      819
+    ],
+    [
+      "2226001: SURICATA Kerberos 5 weak encryption parameters",
+      636
+    ],
+    [
+      "2210044: SURICATA STREAM Packet with invalid timestamp",
+      356
+    ],
+    [
+      "2013504: ET INFO GNU/Linux APT User-Agent Outbound likely related to package management",
+      273
+    ],
+    [
+      "2210050: SURICATA STREAM reassembly overlap with different data",
+      249
+    ],
+    [
+      "2221010: SURICATA HTTP unable to match response to request",
+      245
+    ],
+    [
+      "2032987: ET INFO HTTP Request to a *.tw domain",
+      206
+    ],
+    [
+      "2260002: SURICATA Applayer Detect protocol only one direction",
+      190
+    ],
+    [
+      "2210010: SURICATA STREAM 3way handshake wrong seq wrong ack",
+      176
+    ],
+    [
+      "2210054: SURICATA STREAM excessive retransmissions",
+      157
+    ],
+    [
+      "2027390: ET USER_AGENTS Microsoft Device Metadata Retrieval Client User-Agent",
+      132
+    ],
+    [
+      "2016149: ET INFO Session Traversal Utilities for NAT (STUN Binding Request)",
+      126
+    ],
+    [
+      "2027863: ET INFO Observed DNS Query to .biz TLD",
+      109
+    ],
+    [
+      "2027757: ET DNS Query for .to TLD",
+      94
+    ],
+    [
+      "2065070: ET INFO Observed RMM Domain in DNS Lookup (pubnub .com)",
+      71
+    ],
+    [
+      "2027758: ET DNS Query for .cc TLD",
+      55
+    ],
+    [
+      "2035466: ET INFO Observed Discord Domain in DNS Lookup (discordapp .com)",
+      54
+    ],
+    [
+      "2029340: ET INFO TLS Handshake Failure",
+      53
+    ],
+    [
+      "2016778: ET DNS Query to a *.pw domain - Likely Hostile",
+      40
+    ],
+    [
+      "2210042: SURICATA STREAM TIMEWAIT ACK with wrong seq",
+      39
+    ],
+    [
+      "2072887: ET HUNTING Single NULL Byte Port 443",
+      37
+    ],
+    [
+      "2067085: ET INFO NTLM Session Setup Request - Negotiate",
+      34
+    ],
+    [
+      "2067086: ET INFO NTLMv1 Session Setup Response - Challenge",
+      34
+    ]
+  ],
+  "gz_size_mb": 49.24
+}

@@ -1,0 +1,5 @@
+dataset,exp_id,n_flows,n_features,xgb_additivity_max_err,shap_vs_pred_contribs_max_err,perturbation_pearson_r,perturbation_spearman_rho,hyb_vs_xgb_multiclass_disagree_%,hyb_vs_xgb_binary_disagree_%,hyb_vs_xgb_p_attack_mae,hyb_vs_xgb_p_attack_p95,hyb_vs_xgb_p_attack_max,w_xgb,w_rf
+CICIDS2017_Chrono,cicids_chrono_60_15_25,1000,51,2.09808349609375e-05,1.7881393432617188e-06,0.5813,0.3862,0.4,0.4,0.00465,0.02222,0.23029,0.5504,0.4496
+CICIDS2017_LODO_Fri,cicids_lodo_friday,1000,51,1.0594902038574219,0.3524726629257202,0.8749,0.5456,1.4,1.4,0.0224,0.15025,0.31885,0.5276,0.4724
+UNSW_NB15_Official,unsw_official_all10_no_smote,1000,60,9.059906005859375e-06,2.384185791015625e-06,0.4281,0.5641,9.2,3.2,0.01745,0.08124,0.22757,0.5234,0.4766
+NSL_KDD_Official_5cls,nslkdd_official_5class_smote,1000,60,0.36986494064331055,0.11751949787139893,0.518,0.4445,0.5,0.4,0.03149,0.15848,0.30527,0.505,0.495

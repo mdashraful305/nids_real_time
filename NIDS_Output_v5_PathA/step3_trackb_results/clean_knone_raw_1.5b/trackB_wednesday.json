@@ -1,0 +1,269 @@
+{
+  "generated_at": "2026-12-07T19:04:30.344697",
+  "attack_window_threshold": 0.03,
+  "dataset": "CICIDS2017",
+  "windows_total": 508,
+  "windows_with_ground_truth": 508,
+  "flows_total": 692702,
+  "uncertainty": {
+    "method": "percentile bootstrap over windows",
+    "n_resamples": 2000,
+    "seed": 42,
+    "n_windows": 508,
+    "role1_only": {
+      "accuracy": {
+        "point": 94.09,
+        "lo": 91.93,
+        "hi": 96.06,
+        "n_valid_resamples": 2000
+      },
+      "precision": {
+        "point": 70.24,
+        "lo": 60.26,
+        "hi": 80.0,
+        "n_valid_resamples": 2000
+      },
+      "recall": {
+        "point": 92.19,
+        "lo": 85.24,
+        "hi": 98.33,
+        "n_valid_resamples": 2000
+      },
+      "f1_score": {
+        "point": 79.73,
+        "lo": 71.94,
+        "hi": 86.67,
+        "n_valid_resamples": 2000
+      },
+      "fpr": {
+        "point": 5.63,
+        "lo": 3.55,
+        "hi": 7.8,
+        "n_valid_resamples": 2000
+      }
+    },
+    "role3_only": {
+      "accuracy": {
+        "point": 58.66,
+        "lo": 54.52,
+        "hi": 62.99,
+        "n_valid_resamples": 2000
+      },
+      "precision": {
+        "point": 21.92,
+        "lo": 16.78,
+        "hi": 27.24,
+        "n_valid_resamples": 2000
+      },
+      "recall": {
+        "point": 89.06,
+        "lo": 80.65,
+        "hi": 96.0,
+        "n_valid_resamples": 2000
+      },
+      "f1_score": {
+        "point": 35.19,
+        "lo": 27.99,
+        "hi": 41.98,
+        "n_valid_resamples": 2000
+      },
+      "fpr": {
+        "point": 45.72,
+        "lo": 41.11,
+        "hi": 50.34,
+        "n_valid_resamples": 2000
+      }
+    },
+    "combined": {
+      "accuracy": {
+        "point": 94.09,
+        "lo": 91.93,
+        "hi": 96.06,
+        "n_valid_resamples": 2000
+      },
+      "precision": {
+        "point": 70.24,
+        "lo": 60.26,
+        "hi": 80.0,
+        "n_valid_resamples": 2000
+      },
+      "recall": {
+        "point": 92.19,
+        "lo": 85.24,
+        "hi": 98.33,
+        "n_valid_resamples": 2000
+      },
+      "f1_score": {
+        "point": 79.73,
+        "lo": 71.94,
+        "hi": 86.67,
+        "n_valid_resamples": 2000
+      },
+      "fpr": {
+        "point": 5.63,
+        "lo": 3.55,
+        "hi": 7.8,
+        "n_valid_resamples": 2000
+      }
+    }
+  },
+  "significance": {
+    "test": "McNemar (paired, same windows)",
+    "combined_vs_role1": {
+      "p_value": 1.0,
+      "statistic": 0.0,
+      "method": "no_discordant_pairs",
+      "only_a_correct": 0,
+      "only_b_correct": 0,
+      "both_correct": 478,
+      "both_wrong": 30,
+      "significant_at_0.05": false
+    },
+    "combined_vs_role3": {
+      "p_value": 0.0,
+      "statistic": 154.0433,
+      "method": "chi2_continuity_corrected",
+      "only_a_correct": 194,
+      "only_b_correct": 14,
+      "both_correct": 284,
+      "both_wrong": 16,
+      "n_discordant": 208,
+      "significant_at_0.05": true
+    },
+    "role1_vs_role3": {
+      "p_value": 0.0,
+      "statistic": 154.0433,
+      "method": "chi2_continuity_corrected",
+      "only_a_correct": 194,
+      "only_b_correct": 14,
+      "both_correct": 284,
+      "both_wrong": 16,
+      "n_discordant": 208,
+      "significant_at_0.05": true
+    },
+    "interpretation": "'only_a_correct' counts windows the FIRST-named method got right and the second did not. A significant p with only_a_correct > only_b_correct supports the first method being better on this data."
+  },
+  "ablation": {
+    "role1_only": {
+      "accuracy": 94.09,
+      "precision": 70.24,
+      "recall": 92.19,
+      "f1_score": 79.73,
+      "fpr": 5.63,
+      "tp": 59,
+      "tn": 419,
+      "fp": 25,
+      "fn": 5
+    },
+    "role3_only": {
+      "accuracy": 58.66,
+      "precision": 21.92,
+      "recall": 89.06,
+      "f1_score": 35.19,
+      "fpr": 45.72,
+      "tp": 57,
+      "tn": 241,
+      "fp": 203,
+      "fn": 7
+    },
+    "combined": {
+      "accuracy": 94.09,
+      "precision": 70.24,
+      "recall": 92.19,
+      "f1_score": 79.73,
+      "fpr": 5.63,
+      "tp": 59,
+      "tn": 419,
+      "fp": 25,
+      "fn": 5
+    }
+  },
+  "per_family": {
+    "role1_only": [
+      {
+        "Family": "Benign",
+        "Windows": 444,
+        "Correct": 419,
+        "Accuracy %": 94.4
+      },
+      {
+        "Family": "DoS",
+        "Windows": 64,
+        "Correct": 59,
+        "Accuracy %": 92.2
+      }
+    ],
+    "role3_only": [
+      {
+        "Family": "Benign",
+        "Windows": 444,
+        "Correct": 241,
+        "Accuracy %": 54.3
+      },
+      {
+        "Family": "DoS",
+        "Windows": 64,
+        "Correct": 57,
+        "Accuracy %": 89.1
+      }
+    ],
+    "combined": [
+      {
+        "Family": "Benign",
+        "Windows": 444,
+        "Correct": 419,
+        "Accuracy %": 94.4
+      },
+      {
+        "Family": "DoS",
+        "Windows": 64,
+        "Correct": 59,
+        "Accuracy %": 92.2
+      }
+    ]
+  },
+  "llm_efficiency": {
+    "llm_calls": 508,
+    "cache_hits": 0,
+    "auto_benign": 0,
+    "total_windows": 508,
+    "llm_call_rate_pct": 100.0
+  },
+  "latency": {
+    "role1_per_window": {
+      "n": 508,
+      "mean_s": 0.106,
+      "p50_s": 0.091,
+      "p95_s": 0.151,
+      "max_s": 1.496
+    },
+    "role1_per_flow_normalised_ms": 0.0776,
+    "role3_per_llm_call": {
+      "n": 508,
+      "mean_s": 5.489,
+      "p50_s": 5.39,
+      "p95_s": 7.645,
+      "max_s": 13.38
+    }
+  },
+  "agreement": {
+    "n_conflicts": 392,
+    "n_agreements": 102,
+    "conflict_rate_pct": 77.2
+  },
+  "performance": {
+    "wall_clock_seconds": 700.0957746505737,
+    "windows_per_hour": 2612.2,
+    "flows_per_second": 989.4,
+    "peak_rss_mb": 755.3,
+    "peak_rss_method": "psutil_rss"
+  },
+  "execution_provenance": {
+    "num_workers": 4,
+    "ollama_num_parallel_env": "4",
+    "disable_sig_cache": true,
+    "skip_llm_on_benign": false,
+    "flow_attack_threshold_env": "0.00081788",
+    "role2_explainer": "exact_per_flow_TreeSHAP_xgboost"
+  }
+}

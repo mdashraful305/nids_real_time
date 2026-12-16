@@ -1,0 +1,7 @@
+{
+  "OLLAMA_NUM_PARALLEL": "4",
+  "models": {
+    "qwen2.5:1.5b": "Model\n    architecture        qwen2          \n    parameters          1.5B           \n    context length      32768          \n    embedding length    1536           \n    quantization        Q4_K_M         \n    template source     go_template    \n\n  Capabilities\n    completion    \n    tools         \n\n  System\n    You are Qwen, created by Alibaba Cloud. You are a helpful assistant.    \n\n  License\n    Apache License               \n    Version 2.0, January 2004    \n    ...",
+    "qwen2.5:7b": "Model\n    architecture        qwen2          \n    parameters          7.6B           \n    context length      32768          \n    embedding length    3584           \n    quantization        Q4_K_M         \n    template source     go_template    \n\n  Capabilities\n    completion    \n    tools         \n\n  System\n    You are Qwen, created by Alibaba Cloud. You are a helpful assistant.    \n\n  License\n    Apache License               \n    Version 2.0, January 2004    \n    ..."
+  }
+}

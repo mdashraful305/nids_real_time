@@ -1,0 +1,5 @@
+dataset,exp_id,best_iteration,num_boosted_rounds,early_stopped,add_err_all_trees,add_err_best_iter_exact,perturb_r_best_iter,perturb_rho_best_iter
+CICIDS2017_Chrono,cicids_chrono_60_15_25,599,600,False,2.1e-05,7.63e-06,0.5813,0.3862
+CICIDS2017_LODO_Fri,cicids_lodo_friday,404,455,True,1.05949,4.2e-05,0.8998,0.6412
+UNSW_NB15_Official,unsw_official_all10_no_smote,899,900,False,9.06e-06,7.15e-06,0.4281,0.5641
+NSL_KDD_Official_5cls,nslkdd_official_5class_smote,178,229,True,0.369865,5.72e-06,0.5225,0.4494

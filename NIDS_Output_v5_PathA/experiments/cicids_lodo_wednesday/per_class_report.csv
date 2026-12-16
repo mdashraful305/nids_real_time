@@ -1,0 +1,19 @@
+model,class,seen_in_train,train_support,test_support,precision,recall,f1
+xgboost,BENIGN,True,1533889,440031,64.0,99.99,78.05
+xgboost,DoS GoldenEye,False,0,10293,0.0,0.0,0.0
+xgboost,DoS Hulk,False,0,231073,0.0,0.0,0.0
+xgboost,DoS Slowhttptest,False,0,5499,0.0,0.0,0.0
+xgboost,DoS slowloris,False,0,5796,0.0,0.0,0.0
+xgboost,Heartbleed,False,0,11,0.0,0.0,0.0
+random_forest,BENIGN,True,1533889,440031,63.72,99.99,77.83
+random_forest,DoS GoldenEye,False,0,10293,0.0,0.0,0.0
+random_forest,DoS Hulk,False,0,231073,0.0,0.0,0.0
+random_forest,DoS Slowhttptest,False,0,5499,0.0,0.0,0.0
+random_forest,DoS slowloris,False,0,5796,0.0,0.0,0.0
+random_forest,Heartbleed,False,0,11,0.0,0.0,0.0
+hybrid,BENIGN,True,1533889,440031,63.84,100.0,77.93
+hybrid,DoS GoldenEye,False,0,10293,0.0,0.0,0.0
+hybrid,DoS Hulk,False,0,231073,0.0,0.0,0.0
+hybrid,DoS Slowhttptest,False,0,5499,0.0,0.0,0.0
+hybrid,DoS slowloris,False,0,5796,0.0,0.0,0.0
+hybrid,Heartbleed,False,0,11,0.0,0.0,0.0

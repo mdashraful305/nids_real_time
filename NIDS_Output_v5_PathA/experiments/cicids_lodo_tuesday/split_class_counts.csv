@@ -1,0 +1,16 @@
+class,train_core,val,test,seen_in_train,present_in_test
+BENIGN,1533443,184102,432074,True,True
+Bot,1756,197,0,True,False
+DDoS,115216,12803,0,True,False
+DoS GoldenEye,9259,1029,0,True,False
+DoS Hulk,155678,23107,0,True,False
+DoS Slowhttptest,4714,550,0,True,False
+DoS slowloris,4860,580,0,True,False
+FTP-Patator,0,0,7938,False,True
+Heartbleed,10,1,0,True,False
+Infiltration,32,4,0,True,False
+PortScan,84798,15893,0,True,False
+SSH-Patator,0,0,5897,False,True
+Web Attack � Brute Force,1325,151,0,True,False
+Web Attack � Sql Injection,19,2,0,True,False
+Web Attack � XSS,587,65,0,True,False

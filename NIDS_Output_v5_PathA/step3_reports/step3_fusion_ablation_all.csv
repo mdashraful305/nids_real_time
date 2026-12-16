@@ -1,0 +1,17 @@
+suite,configuration,tp,fp,fn,tn,prec_%,rec_%,f1_%,fpr_%,acc_%,iid_95ci,block5_95ci,block10_95ci,mcnemar_b_r1_only,mcnemar_c_cfg_only,mcnemar_p_vs_r1cal,mcnemar_method
+clean_knone_raw_1.5b,Role1_LODO_XGB_argmax,76,1,243,1644,98.7,23.82,38.38,0.06,87.58,"[32.09, 44.55]","[28.41, 47.92]","[25.11, 50.80]",189,230,0.0507,chi2_continuity_corrected
+clean_knone_raw_1.5b,Role1_LODO_XGB_val_calib,265,231,54,1414,53.43,83.07,65.03,14.04,85.49,"[61.25, 68.68]","[58.61, 71.15]","[56.09, 73.10]",0,0,-- (reference),reference
+clean_knone_raw_1.5b,Role3_clean_ungated_1.5b,261,710,58,935,26.88,81.82,40.47,43.16,60.9,"[37.07, 43.75]","[34.69, 46.44]","[32.73, 48.59]",551,68,< 0.0001,chi2_continuity_corrected
+clean_knone_raw_1.5b,Role3_clean_suri_gated,255,663,64,982,27.78,79.94,41.23,40.3,62.98,"[37.68, 44.57]","[35.29, 47.23]","[33.36, 49.31]",524,82,< 0.0001,chi2_continuity_corrected
+clean_knone_raw_1.5b,Fusion_OR,283,760,36,885,27.13,88.71,41.56,46.2,59.47,"[38.18, 44.85]","[35.82, 47.57]","[33.84, 49.76]",529,18,< 0.0001,chi2_continuity_corrected
+clean_knone_raw_1.5b,Fusion_AND,243,181,76,1464,57.31,76.18,65.41,11.0,86.91,"[61.36, 69.31]","[58.97, 71.48]","[56.18, 73.23]",22,50,0.0015,chi2_continuity_corrected
+clean_knone_raw_1.5b,Fusion_role1_gated,265,231,54,1414,53.43,83.07,65.03,14.04,85.49,"[61.25, 68.68]","[58.61, 71.15]","[56.09, 73.10]",0,0,-- (by construction),no_discordant_pairs
+clean_knone_raw_1.5b,Fusion_conf_gated_LODO_val,265,231,54,1414,53.43,83.07,65.03,14.04,85.49,"[61.25, 68.68]","[58.61, 71.15]","[56.09, 73.10]",0,0,1.0000,no_discordant_pairs
+clean_knone_threat_1.5b,Role1_LODO_XGB_argmax,76,1,243,1644,98.7,23.82,38.38,0.06,87.58,"[32.04, 44.61]","[28.34, 47.87]","[24.86, 51.05]",189,230,0.0507,chi2_continuity_corrected
+clean_knone_threat_1.5b,Role1_LODO_XGB_val_calib,265,231,54,1414,53.43,83.07,65.03,14.04,85.49,"[60.99, 68.71]","[58.57, 71.10]","[55.90, 73.06]",0,0,-- (reference),reference
+clean_knone_threat_1.5b,Role3_clean_ungated_1.5b,278,745,41,900,27.17,87.15,41.43,45.29,59.98,"[38.09, 44.68]","[35.45, 47.39]","[33.58, 49.51]",557,56,< 0.0001,chi2_continuity_corrected
+clean_knone_threat_1.5b,Role3_clean_suri_gated,148,81,171,1564,64.63,46.39,54.01,4.92,87.17,"[48.83, 59.02]","[45.94, 61.35]","[42.96, 63.60]",178,211,0.1047,chi2_continuity_corrected
+clean_knone_threat_1.5b,Fusion_OR,289,777,30,868,27.11,90.6,41.73,47.23,58.91,"[38.47, 44.91]","[35.87, 47.67]","[33.78, 49.90]",546,24,< 0.0001,chi2_continuity_corrected
+clean_knone_threat_1.5b,Fusion_AND,254,199,65,1446,56.07,79.62,65.8,12.1,86.56,"[61.74, 69.53]","[59.44, 71.77]","[56.91, 73.68]",11,32,0.0023,chi2_continuity_corrected
+clean_knone_threat_1.5b,Fusion_role1_gated,265,231,54,1414,53.43,83.07,65.03,14.04,85.49,"[60.99, 68.71]","[58.57, 71.10]","[55.90, 73.06]",0,0,-- (by construction),no_discordant_pairs
+clean_knone_threat_1.5b,Fusion_conf_gated_LODO_val,265,231,54,1414,53.43,83.07,65.03,14.04,85.49,"[60.99, 68.71]","[58.57, 71.10]","[55.90, 73.06]",0,0,1.0000,no_discordant_pairs

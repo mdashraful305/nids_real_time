@@ -1,0 +1,7 @@
+,,macro_f1_all_%,macro_f1_all_%,bin_f1_%,bin_f1_%,bin_rec_%,bin_rec_%,bin_fpr_%,bin_fpr_%,pr_auc_%,pr_auc_%,roc_auc_%,roc_auc_%
+,,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+protocol,drop_shortcuts,,,,,,,,,,,,
+chrono,False,65.4,4.82,97.12,0.03,94.67,0.06,0.03,0.0,99.42,0.02,99.91,0.01
+chrono,True,55.42,0.16,95.97,0.19,93.1,0.4,0.09,0.01,95.77,0.49,97.93,1.84
+lodo_friday,False,19.47,0.39,30.81,10.25,18.51,7.3,0.01,0.0,75.24,3.23,75.55,6.32
+lodo_friday,True,19.58,0.35,33.98,8.62,20.72,6.47,0.08,0.02,78.12,2.21,83.15,2.97

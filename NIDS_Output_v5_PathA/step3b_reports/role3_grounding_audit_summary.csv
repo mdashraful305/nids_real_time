@@ -1,0 +1,12 @@
+suite,stratum,n,mean_grounding_0_2,score2_fully_grounded_%,score1_partial_or_overalarm_%,score0_unsupported_halluc_%,hallucination_rate_%,shap_overinterp_count,fabricated_suricata_count
+clean_knone_threat_1.5b,TP,25,1.6,64.0,32.0,4.0,4.0,0,1
+clean_knone_threat_1.5b,FP,25,0.4,0.0,40.0,60.0,60.0,15,0
+clean_knone_threat_1.5b,FN,25,0.84,0.0,84.0,16.0,16.0,3,0
+clean_knone_threat_1.5b,TN,25,1.24,32.0,60.0,8.0,8.0,2,0
+clean_knone_threat_1.5b,ALL_100_STRATIFIED,100,1.02,24.0,54.0,22.0,22.0,20,1
+friday_paired_1.5b,ALL_40_PAIRED,40,1.07,32.5,42.5,25.0,25.0,10,0
+friday_paired_1.5b,ATTACK_20,20,1.35,45.0,45.0,10.0,10.0,2,0
+friday_paired_1.5b,BENIGN_20,20,0.8,20.0,40.0,40.0,40.0,8,0
+friday_paired_7b,ALL_40_PAIRED,40,1.4,40.0,60.0,0.0,0.0,0,0
+friday_paired_7b,ATTACK_20,20,1.05,5.0,95.0,0.0,0.0,0,0
+friday_paired_7b,BENIGN_20,20,1.75,75.0,25.0,0.0,0.0,0,0

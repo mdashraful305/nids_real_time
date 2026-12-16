@@ -1,0 +1,17 @@
+dataset,method,n_attack_flows,sample_mode,mean_p0,del_auc,del_auc_norm,ins_auc,ins_auc_norm,comp_at_5,suff_at_5
+CICIDS2017_Chrono,TreeSHAP_Standalone_XGB,500,random_detected_p>=0.10,0.9919,0.0447,0.045,0.6934,0.6991,0.9662,0.9789
+CICIDS2017_Chrono,v1_XGB_Surrogate_on_Hybrid,500,random_detected_p>=0.10,0.991,0.0834,0.0842,0.5976,0.603,0.8056,0.9076
+CICIDS2017_Chrono,Global_Gain_on_XGB,500,random_detected_p>=0.10,0.9919,0.1111,0.1121,0.4305,0.4341,0.716,0.9917
+CICIDS2017_Chrono,Random_5seed_on_XGB,500,random_detected_p>=0.10,0.9919,0.2468,0.2488,0.2498,0.2518,0.1685,0.9918
+CICIDS2017_LODO_Fri,TreeSHAP_Standalone_XGB,500,random_detected_p>=0.10,0.6018,0.0104,0.0172,0.5331,0.8859,0.5939,0.5598
+CICIDS2017_LODO_Fri,v1_XGB_Surrogate_on_Hybrid,500,random_detected_p>=0.10,0.5167,0.0567,0.1098,0.4022,0.7784,0.4304,0.439
+CICIDS2017_LODO_Fri,Global_Gain_on_XGB,500,random_detected_p>=0.10,0.6018,0.017,0.0282,0.445,0.7394,0.5915,0.5903
+CICIDS2017_LODO_Fri,Random_5seed_on_XGB,500,random_detected_p>=0.10,0.6018,0.1464,0.2433,0.1676,0.2786,0.1958,0.6012
+UNSW_NB15_Official,TreeSHAP_Standalone_XGB,500,random_detected_p>=0.10,0.9687,0.0395,0.0408,0.8998,0.9289,0.9531,0.3329
+UNSW_NB15_Official,v1_XGB_Surrogate_on_Hybrid,500,random_detected_p>=0.10,0.9714,0.1294,0.1332,0.859,0.8843,0.6759,0.381
+UNSW_NB15_Official,Global_Gain_on_XGB,500,random_detected_p>=0.10,0.9687,0.0336,0.0347,0.8907,0.9195,0.9096,0.1444
+UNSW_NB15_Official,Random_5seed_on_XGB,500,random_detected_p>=0.10,0.9687,0.4066,0.4197,0.3869,0.3994,0.0809,0.9375
+NSL_KDD_Official_5cls,TreeSHAP_Standalone_XGB,500,random_detected_p>=0.10,0.9184,0.0341,0.0371,0.8386,0.9131,0.9104,0.6879
+NSL_KDD_Official_5cls,v1_XGB_Surrogate_on_Hybrid,500,random_detected_p>=0.10,0.8891,0.0566,0.0636,0.793,0.8919,0.7469,0.6396
+NSL_KDD_Official_5cls,Global_Gain_on_XGB,500,random_detected_p>=0.10,0.9184,0.205,0.2233,0.596,0.6489,0.0161,0.9183
+NSL_KDD_Official_5cls,Random_5seed_on_XGB,500,random_detected_p>=0.10,0.9184,0.372,0.4051,0.3027,0.3296,0.048,0.9172

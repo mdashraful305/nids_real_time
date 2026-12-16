@@ -1,0 +1,130 @@
+{
+  "day": "wednesday",
+  "hf_file": "pcap/Wednesday-workingHours.pcap",
+  "suricata_flags": "-k none --set stream.checksum-validation=no --set vars.address-groups.HOME_NET=[192.168.10.0/24]",
+  "total_eve_lines": 1728608,
+  "kept_lines_alert_dns_http_tls": 1018158,
+  "alert_count": 17916,
+  "event_type_counts": {
+    "dns": 714068,
+    "smb": 3441,
+    "krb5": 2396,
+    "anomaly": 2074,
+    "alert": 17916,
+    "dcerpc": 476,
+    "fileinfo": 225741,
+    "http": 220222,
+    "tls": 65952,
+    "flow": 471056,
+    "ftp": 3907,
+    "ssh": 1060,
+    "ftp_data": 276,
+    "stats": 11,
+    "quic": 12
+  },
+  "ts_min": "2017-07-05T11:42:42.733909+0000",
+  "ts_max": "2017-07-05T20:09:36.279977+0000",
+  "top_25_sids": [
+    [
+      "2210044: SURICATA STREAM Packet with invalid timestamp",
+      8429
+    ],
+    [
+      "2210045: SURICATA STREAM Packet with invalid ack",
+      1552
+    ],
+    [
+      "2210046: SURICATA STREAM SHUTDOWN RST invalid ack",
+      1472
+    ],
+    [
+      "2210016: SURICATA STREAM CLOSEWAIT FIN out of window",
+      1329
+    ],
+    [
+      "2260002: SURICATA Applayer Detect protocol only one direction",
+      1163
+    ],
+    [
+      "2210038: SURICATA STREAM FIN out of window",
+      872
+    ],
+    [
+      "2226001: SURICATA Kerberos 5 weak encryption parameters",
+      530
+    ],
+    [
+      "2029340: ET INFO TLS Handshake Failure",
+      294
+    ],
+    [
+      "2221010: SURICATA HTTP unable to match response to request",
+      287
+    ],
+    [
+      "2210010: SURICATA STREAM 3way handshake wrong seq wrong ack",
+      278
+    ],
+    [
+      "2027863: ET INFO Observed DNS Query to .biz TLD",
+      207
+    ],
+    [
+      "2027758: ET DNS Query for .cc TLD",
+      198
+    ],
+    [
+      "2027757: ET DNS Query for .to TLD",
+      157
+    ],
+    [
+      "2210054: SURICATA STREAM excessive retransmissions",
+      154
+    ],
+    [
+      "2013504: ET INFO GNU/Linux APT User-Agent Outbound likely related to package management",
+      111
+    ],
+    [
+      "2210050: SURICATA STREAM reassembly overlap with different data",
+      107
+    ],
+    [
+      "2027390: ET USER_AGENTS Microsoft Device Metadata Retrieval Client User-Agent",
+      88
+    ],
+    [
+      "2210036: SURICATA STREAM FIN2 invalid ack",
+      72
+    ],
+    [
+      "2210035: SURICATA STREAM FIN2 FIN with wrong seq",
+      72
+    ],
+    [
+      "2032987: ET INFO HTTP Request to a *.tw domain",
+      70
+    ],
+    [
+      "2072887: ET HUNTING Single NULL Byte Port 443",
+      63
+    ],
+    [
+      "2016149: ET INFO Session Traversal Utilities for NAT (STUN Binding Request)",
+      35
+    ],
+    [
+      "2067085: ET INFO NTLM Session Setup Request - Negotiate",
+      33
+    ],
+    [
+      "2067086: ET INFO NTLMv1 Session Setup Response - Challenge",
+      33
+    ],
+    [
+      "2067087: ET INFO NTLM Session Setup Request - Auth",
+      33
+    ]
+  ],
+  "gz_size_mb": 59.14
+}

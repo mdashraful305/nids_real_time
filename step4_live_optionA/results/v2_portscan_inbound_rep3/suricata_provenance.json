@@ -1,0 +1,14 @@
+{
+  "suricata_version": "This is Suricata version 7.0.3 RELEASE",
+  "home_net_pinned": "[192.168.1.0/24]",
+  "target_replicates": 3,
+  "rules_loaded_line": "[12362 - Suricata-Main] 2026-12-13 13:47:18 Info: detect: 1 rule files processed. 44596 rules successfully loaded, 0 rules failed, 0",
+  "rules_loaded_count": 44596,
+  "rules_file_path": "/var/lib/suricata/rules/suricata.rules",
+  "rules_file_sha256": "54cad83d4a0d0d9b1174fb00288afafc883bf19cbcd69e7f4a1d98ba68c10030",
+  "rules_file_mtime_utc": "2025-08-15T09:58:35.256451+00:00",
+  "dumpcap_drop_summary": [
+    "Packets captured: 218907",
+    "Packets received/dropped on interface 'wlp0s20f3': 218907/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)"
+  ]
+}

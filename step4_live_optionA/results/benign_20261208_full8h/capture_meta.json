@@ -1,0 +1,18 @@
+{
+  "session": "benign_20261208_full8h",
+  "mode": "single_host_benign_only_optionA",
+  "interface": "wlp0s20f3",
+  "home_net_pinned": "[192.168.1.0/24]",
+  "bpf_filter": "not (host 127.0.0.1 or port 5000 or port 5001 or port 11434)",
+  "rotate_sec": 20,
+  "target_duration_min": 480,
+  "start_utc": "2026-12-08T16:49:06Z",
+  "end_utc": "2026-12-09T00:50:59Z",
+  "pcap_segments": 1432,
+  "cicflow_csv_files": 1391,
+  "total_flows_extracted": 5829,
+  "suricata_v2_knone_raw_alerts": 425,
+  "suricata_v1_default_kall_alerts": 349338,
+  "suricata_rules_loaded": 44596,
+  "boundary_check_csv_ready": true
+}

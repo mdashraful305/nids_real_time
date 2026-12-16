@@ -1,0 +1,130 @@
+{
+  "day": "thursday",
+  "hf_file": "pcap/Thursday-WorkingHours.pcap",
+  "suricata_flags": "-k none --set stream.checksum-validation=no --set vars.address-groups.HOME_NET=[192.168.10.0/24]",
+  "total_eve_lines": 1199365,
+  "kept_lines_alert_dns_http_tls": 788526,
+  "alert_count": 30552,
+  "event_type_counts": {
+    "dns": 644728,
+    "tls": 57085,
+    "krb5": 1915,
+    "alert": 30552,
+    "anomaly": 937,
+    "smb": 4934,
+    "dcerpc": 754,
+    "http": 56161,
+    "fileinfo": 62661,
+    "ftp": 3801,
+    "ftp_data": 282,
+    "flow": 334424,
+    "ssh": 1112,
+    "stats": 7,
+    "quic": 12
+  },
+  "ts_min": "2017-07-06T11:58:58.492265+0000",
+  "ts_max": "2017-07-06T20:04:32.228052+0000",
+  "top_25_sids": [
+    [
+      "2023207: ET MALWARE Windows Microsoft Windows DOS prompt command Error not recognized",
+      23732
+    ],
+    [
+      "2210016: SURICATA STREAM CLOSEWAIT FIN out of window",
+      1391
+    ],
+    [
+      "2009714: ET WEB_SERVER Script tag in URI Possible Cross Site Scripting Attempt",
+      891
+    ],
+    [
+      "2210038: SURICATA STREAM FIN out of window",
+      885
+    ],
+    [
+      "2226001: SURICATA Kerberos 5 weak encryption parameters",
+      341
+    ],
+    [
+      "2013504: ET INFO GNU/Linux APT User-Agent Outbound likely related to package management",
+      339
+    ],
+    [
+      "2200025: SURICATA ICMPv4 unknown code",
+      322
+    ],
+    [
+      "2027757: ET DNS Query for .to TLD",
+      271
+    ],
+    [
+      "2032987: ET INFO HTTP Request to a *.tw domain",
+      233
+    ],
+    [
+      "2225005: SURICATA SMB malformed request dialects",
+      175
+    ],
+    [
+      "2221010: SURICATA HTTP unable to match response to request",
+      174
+    ],
+    [
+      "2210054: SURICATA STREAM excessive retransmissions",
+      172
+    ],
+    [
+      "2027758: ET DNS Query for .cc TLD",
+      151
+    ],
+    [
+      "2260002: SURICATA Applayer Detect protocol only one direction",
+      145
+    ],
+    [
+      "2072887: ET HUNTING Single NULL Byte Port 443",
+      145
+    ],
+    [
+      "2027863: ET INFO Observed DNS Query to .biz TLD",
+      144
+    ],
+    [
+      "2210008: SURICATA STREAM 3way handshake SYN resend different seq on SYN recv",
+      112
+    ],
+    [
+      "2210050: SURICATA STREAM reassembly overlap with different data",
+      109
+    ],
+    [
+      "2024364: ET SCAN Possible Nmap User-Agent Observed",
+      96
+    ],
+    [
+      "2016149: ET INFO Session Traversal Utilities for NAT (STUN Binding Request)",
+      94
+    ],
+    [
+      "2067085: ET INFO NTLM Session Setup Request - Negotiate",
+      59
+    ],
+    [
+      "2067086: ET INFO NTLMv1 Session Setup Response - Challenge",
+      59
+    ],
+    [
+      "2067087: ET INFO NTLM Session Setup Request - Auth",
+      59
+    ],
+    [
+      "2027390: ET USER_AGENTS Microsoft Device Metadata Retrieval Client User-Agent",
+      56
+    ],
+    [
+      "2029340: ET INFO TLS Handshake Failure",
+      51
+    ]
+  ],
+  "gz_size_mb": 45.69
+}

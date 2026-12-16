@@ -1,0 +1,41 @@
+{
+  "recorded_at_utc": "2026-12-13T09:30:41Z",
+  "gpu": "Tesla T4, 15360 MiB, 580.82.07",
+  "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "ollama_version": "ollama version is 0.40.22",
+  "models": {
+    "qwen2.5:1.5b": {
+      "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+      "size_bytes": 986061892,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "1.5B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expected_step4_digest_prefix": "65ec06548149b04c",
+      "matches_step4_live_weights": true
+    },
+    "qwen2.5:7b": {
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "size_bytes": 4683087332,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "7.6B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expected_step4_digest_prefix": "845dbda0ea48ed74",
+      "matches_step4_live_weights": true
+    }
+  }
+}

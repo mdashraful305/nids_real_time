@@ -1,0 +1,3 @@
+Protocol,Destination Port,fp_flows,mean_p_attack,max_p_attack
+17,67,1,0.07231521606445312,0.072315216
+17,68,1,0.1712985634803772,0.17129856

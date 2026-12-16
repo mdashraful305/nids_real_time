@@ -1,0 +1,68 @@
+[
+  {
+    "suite": "clean_knone_raw_1.5b",
+    "total_windows": 1964,
+    "HIGH": 491,
+    "MEDIUM": 552,
+    "LOW": 702,
+    "NONE": 219,
+    "total_actionable_H+M+L": 1745,
+    "actionable_per_day_24h_equiv": 1279.4,
+    "suri_gated_llm_call_rate_%": 93.99,
+    "lodo_conf_fusion_params": {
+      "tuesday": {
+        "r1_frac_thr": 0.03,
+        "r3_conf_thr": 60,
+        "val_3day_f1_%": 58.95
+      },
+      "wednesday": {
+        "r1_frac_thr": 0.03,
+        "r3_conf_thr": 60,
+        "val_3day_f1_%": 61.77
+      },
+      "thursday": {
+        "r1_frac_thr": 0.03,
+        "r3_conf_thr": 60,
+        "val_3day_f1_%": 69.15
+      },
+      "friday": {
+        "r1_frac_thr": 0.03,
+        "r3_conf_thr": 60,
+        "val_3day_f1_%": 68.69
+      }
+    }
+  },
+  {
+    "suite": "clean_knone_threat_1.5b",
+    "total_windows": 1964,
+    "HIGH": 492,
+    "MEDIUM": 574,
+    "LOW": 454,
+    "NONE": 444,
+    "total_actionable_H+M+L": 1520,
+    "actionable_per_day_24h_equiv": 1114.5,
+    "suri_gated_llm_call_rate_%": 17.87,
+    "lodo_conf_fusion_params": {
+      "tuesday": {
+        "r1_frac_thr": 0.03,
+        "r3_conf_thr": 60,
+        "val_3day_f1_%": 58.95
+      },
+      "wednesday": {
+        "r1_frac_thr": 0.03,
+        "r3_conf_thr": 60,
+        "val_3day_f1_%": 61.77
+      },
+      "thursday": {
+        "r1_frac_thr": 0.03,
+        "r3_conf_thr": 60,
+        "val_3day_f1_%": 69.15
+      },
+      "friday": {
+        "r1_frac_thr": 0.03,
+        "r3_conf_thr": 60,
+        "val_3day_f1_%": 68.69
+      }
+    }
+  }
+]

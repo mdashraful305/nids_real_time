@@ -1,0 +1,17 @@
+{
+  "suricata_version": "This is Suricata version 7.0.3 RELEASE",
+  "home_net_pinned": "[192.168.1.0/24]",
+  "rules_loaded_line": "[12193 - Suricata-Main] 2026-12-08 22:49:32 Info: detect: 1 rule files processed. 44596 rules successfully loaded, 0 rules failed, 0",
+  "rules_loaded_count": 44596,
+  "step3_reference_rule_count": 53607,
+  "rules_file_path": "/var/lib/suricata/rules/suricata.rules",
+  "rules_file_sha256": "54cad83d4a0d0d9b1174fb00288afafc883bf19cbcd69e7f4a1d98ba68c10030",
+  "rules_file_mtime_utc": "2025-08-15T09:58:35.256451+00:00",
+  "v2_flags": "-k none + pcap-file.checksum-checks=no + stream.checksum-validation=no + suricata_threshold.conf",
+  "v1_replay_flags": "-k all + pcap-file.checksum-checks=yes + stream.checksum-validation=yes + NO threshold file",
+  "dumpcap_drop_summary": [
+    "Packets captured: 509518",
+    "Packets received/dropped on interface 'wlp0s20f3': 509518/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)"
+  ],
+  "build_info_excerpt": "This is Suricata version 7.0.3 RELEASE\nFeatures: NFQ PCAP_SET_BUFF AF_PACKET HAVE_PACKET_FANOUT LIBCAP_NG LIBNET1.1 HAVE_HTP_URI_NORMALIZE_HOOK PCRE_JIT HAVE_NSS HTTP2_DECOMPRESSION HAVE_LUA HAVE_LUAJIT HAVE_LIBJANSSON TLS TLS_C11 MAGIC RUST \nSIMD support: SSE_4_2 SSE_4_1 SSE_3 \nAtomic intrinsics: 1 2 4 8 16 byte(s)\n64-bits, Little-endian architecture\nGCC version 13.2.0, C version 201112\ncompiled with _FORTIFY_SOURCE=2\nL1 cache line size (CLS)=64\nthread local storage method: _Thread_local\ncompiled with LibHTP v0.5.46, linked against LibHTP v0.5.46\n\nSuricata Configuration:\n  AF_PACKET support:                       yes\n  AF_XDP support:                          yes\n  DPDK support:                            yes\n  eBPF support:                            yes\n  XDP support:                             yes\n  PF_RING support:                         no\n  NFQueue support:                         yes\n  NFLOG support:                           yes\n  IPFW support:                            no\n  Netmap support:                          no \n  DAG enabled:                             no\n  Napatech enabled:                        no\n  WinDivert enabled:                       no\n\n  Unix socket enabled:                     yes\n  Detection enabled:                       yes\n\n  Libmagic support:                        yes\n  libjansson support:                      yes\n  hiredis support:                         yes\n  hiredis async with libevent:             yes\n  PCRE jit:                    "
+}

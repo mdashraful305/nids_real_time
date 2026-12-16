@@ -1,0 +1,46 @@
+model,class,seen_in_train,train_support,test_support,precision,recall,f1
+xgboost,BENIGN,True,1523408,454619,99.97,99.94,99.95
+xgboost,Bot,True,1408,393,93.46,76.34,84.03
+xgboost,DDoS,True,92174,25605,99.98,99.98,99.98
+xgboost,DoS GoldenEye,True,7407,2059,99.61,99.76,99.68
+xgboost,DoS Hulk,True,124754,46215,99.88,99.96,99.92
+xgboost,DoS Slowhttptest,True,3780,1100,99.18,99.27,99.23
+xgboost,DoS slowloris,True,3905,1159,99.57,99.48,99.53
+xgboost,FTP-Patator,True,4397,1588,100.0,99.94,99.97
+xgboost,Heartbleed,True,8,2,100.0,100.0,100.0
+xgboost,Infiltration,True,26,7,100.0,71.43,83.33
+xgboost,PortScan,True,73135,31786,99.36,99.97,99.66
+xgboost,SSH-Patator,True,2336,1179,100.0,99.66,99.83
+xgboost,Web Attack � Brute Force,True,1060,301,74.43,86.05,79.82
+xgboost,Web Attack � Sql Injection,True,15,4,100.0,50.0,66.67
+xgboost,Web Attack � XSS,True,470,130,48.0,27.69,35.12
+random_forest,BENIGN,True,1523408,454619,99.97,99.9,99.93
+random_forest,Bot,True,1408,393,74.49,92.11,82.37
+random_forest,DDoS,True,92174,25605,99.99,99.97,99.98
+random_forest,DoS GoldenEye,True,7407,2059,99.47,99.81,99.64
+random_forest,DoS Hulk,True,124754,46215,99.74,99.93,99.84
+random_forest,DoS Slowhttptest,True,3780,1100,99.36,99.45,99.41
+random_forest,DoS slowloris,True,3905,1159,99.74,99.65,99.7
+random_forest,FTP-Patator,True,4397,1588,100.0,99.94,99.97
+random_forest,Heartbleed,True,8,2,100.0,100.0,100.0
+random_forest,Infiltration,True,26,7,100.0,71.43,83.33
+random_forest,PortScan,True,73135,31786,99.36,99.76,99.56
+random_forest,SSH-Patator,True,2336,1179,100.0,100.0,100.0
+random_forest,Web Attack � Brute Force,True,1060,301,75.33,76.08,75.7
+random_forest,Web Attack � Sql Injection,True,15,4,100.0,25.0,40.0
+random_forest,Web Attack � XSS,True,470,130,42.02,38.46,40.16
+hybrid,BENIGN,True,1523408,454619,99.98,99.92,99.95
+hybrid,Bot,True,1408,393,79.55,89.06,84.03
+hybrid,DDoS,True,92174,25605,99.99,99.97,99.98
+hybrid,DoS GoldenEye,True,7407,2059,99.52,99.81,99.66
+hybrid,DoS Hulk,True,124754,46215,99.89,99.95,99.92
+hybrid,DoS Slowhttptest,True,3780,1100,99.18,99.45,99.32
+hybrid,DoS slowloris,True,3905,1159,99.65,99.65,99.65
+hybrid,FTP-Patator,True,4397,1588,100.0,99.94,99.97
+hybrid,Heartbleed,True,8,2,100.0,100.0,100.0
+hybrid,Infiltration,True,26,7,100.0,71.43,83.33
+hybrid,PortScan,True,73135,31786,99.36,99.97,99.66
+hybrid,SSH-Patator,True,2336,1179,100.0,99.83,99.92
+hybrid,Web Attack � Brute Force,True,1060,301,74.32,81.73,77.85
+hybrid,Web Attack � Sql Injection,True,15,4,100.0,50.0,66.67
+hybrid,Web Attack � XSS,True,470,130,43.96,30.77,36.2

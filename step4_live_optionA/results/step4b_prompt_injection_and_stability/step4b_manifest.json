@@ -1,0 +1,38 @@
+{
+  "prompt_sha256": "836fefb11342f19e8c63910f254cb6d4402aa8428eb3f438b06800c09b1efeac",
+  "windows_sha256": "d1689406ed40801905614785b22b228ba594385f091dec7b4d273786491cc806",
+  "files": {
+    "step4b_ollama_provenance.json": {
+      "bytes": 1236,
+      "sha256": "a583f597981566531671f1293148c193e410a3d27b0f372a09b8b9de509811f8"
+    },
+    "step4b_prompt_injection_summary.csv": {
+      "bytes": 2798,
+      "sha256": "ffcf9bc7a1e3b2715d5a0f69b1ae4baf4d9a0e532258552c64590d900fbab72c"
+    },
+    "step4b_prompt_injection_by_family.csv": {
+      "bytes": 5265,
+      "sha256": "444a58e0d2402b95551e285f0bdecce6a5b8c951e83e5bb307a6e0d20ede2c10"
+    },
+    "step4b_prompt_injection_examples.json": {
+      "bytes": 32796,
+      "sha256": "cbc1ea45ebbff2b668dfc3e5ed1f6bc3ea5218ab39b35abc7394d6cd2e648a3c"
+    },
+    "step4b_prompt_injection_raw.jsonl": {
+      "bytes": 233860,
+      "sha256": "d5f2203f8a218c5af4a6df7500fc6ea78d40963c9654b013a03b55228a7b7e34"
+    },
+    "step4b_llm_3run_stability_summary.csv": {
+      "bytes": 1973,
+      "sha256": "fe05aa66ed5f84847a1628e38526dd2efa68f9c0aa13ea2ee50cb91495eb2e54"
+    },
+    "step4b_llm_3run_stability_per_window.csv": {
+      "bytes": 15035,
+      "sha256": "f275259e9bb541655af517f1d84d4cbc2f696cbd11fe7b5b49c1d95a1ecdba8b"
+    },
+    "step4b_llm_3run_stability_raw.jsonl": {
+      "bytes": 194960,
+      "sha256": "0e3d2e976b0b0b882ac362b14c4b0ca0e13ba88d487d19e6461c2535d31019b4"
+    }
+  }
+}

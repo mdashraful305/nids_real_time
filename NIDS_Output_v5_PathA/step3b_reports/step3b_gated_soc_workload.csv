@@ -1,0 +1,13 @@
+suite,config,n_windows,HIGH,MEDIUM,LOW,NONE,actionable_total,actionable_per_day,llm_calls,llm_call_rate_%
+clean_knone_raw_1.5b,Ungated_Role1+Role3,1964,491,552,702,219,1745,1279.4,1964,100.0
+clean_knone_raw_1.5b,Suricata_gated_Role1+Role3,1964,404,606,676,278,1686,1236.2,1846,93.99
+clean_knone_raw_1.5b,Suricata_gated_Role3_only_atk,1964,918,0,0,1046,918,673.1,1846,93.99
+clean_knone_raw_1.5b,Suricata_gated_Role3_atk+susp,1964,918,0,732,314,1650,1209.8,1846,93.99
+clean_knone_raw_1.5b,Role1_gated_LLM_on_Role1_pos,1964,424,72,0,1468,496,363.7,496,25.25
+clean_knone_raw_1.5b,Strict_AND_HIGH_only,1964,424,0,0,1540,424,310.9,496,25.25
+clean_knone_threat_1.5b,Ungated_Role1+Role3,1964,492,574,454,444,1520,1114.5,1964,100.0
+clean_knone_threat_1.5b,Suricata_gated_Role1+Role3,1964,168,389,67,1340,624,457.5,351,17.87
+clean_knone_threat_1.5b,Suricata_gated_Role3_only_atk,1964,229,0,0,1735,229,167.9,351,17.87
+clean_knone_threat_1.5b,Suricata_gated_Role3_atk+susp,1964,229,0,77,1658,306,224.4,351,17.87
+clean_knone_threat_1.5b,Role1_gated_LLM_on_Role1_pos,1964,453,43,0,1468,496,363.7,496,25.25
+clean_knone_threat_1.5b,Strict_AND_HIGH_only,1964,453,0,0,1511,453,332.1,496,25.25

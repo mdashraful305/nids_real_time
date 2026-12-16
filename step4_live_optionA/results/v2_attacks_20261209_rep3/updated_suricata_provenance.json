@@ -1,0 +1,6 @@
+{
+  "updated_rules_count": 53677,
+  "rules_loaded_line": "[21436 - Suricata-Main] 2026-12-13 14:24:11 Info: detect: 1 rule files processed. 53677 rules successfully loaded, 0 rules failed, 0",
+  "rules_file_sha256": "a7fa8f689e0ec8d49c2f7dea2de11e26bfe022687965e6d42379ea7980c17529",
+  "rules_file_mtime_utc": "2026-12-13T08:20:15.802384+00:00"
+}

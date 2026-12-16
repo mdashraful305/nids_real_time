@@ -1,0 +1,91 @@
+arm,model,temperature,window_id,gt,gt_family,r1_v2,n_suri_thr,v_seed42,v_seed43,v_seed44,unanimous_verdict,unanimous_actionable,unanimous_strict_attack,at_seed42,at_seed43,at_seed44,unanimous_attack_type,conf_seed42,conf_seed43,conf_seed44,conf_sd,conf_range,all3_valid_json
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,ATK_047_Web_Slow_Probes,attack,Web Attack,1,0,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,ATK_050_Web_Slow_Probes,attack,Web Attack,1,0,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,ATK_234_Web_Slow_Probes,attack,Web Attack,1,0,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,ATK_301_Web_Slow_Probes,attack,Web Attack,1,0,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,ATK_304_Web_Slow_Probes,attack,Web Attack,1,0,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,ATK_069_Web_Nikto,attack,Web Attack,0,6,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,ATK_070_Web_Nikto,attack,Web Attack,0,1,attack,attack,attack,1,1,1,Web Attack,Web Attack,Web Attack,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,ATK_246_Web_Nikto,attack,Web Attack,0,5,attack,attack,suspicious,0,1,0,DoS,DoS,PortScan,0,95,95,85,5.774,10,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,ATK_313_Web_Nikto,attack,Web Attack,0,6,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,ATK_202_BruteForce_SSH_POP3,attack,Brute Force,1,0,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,ATK_350_BruteForce_SSH_POP3,attack,Brute Force,1,0,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,ATK_205_BruteForce_SSH_POP3,attack,Brute Force,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,ATK_218_DoS_SYN_Flood,attack,DoS,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,ATK_217_DoS_SYN_Flood,attack,DoS,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,ATK_082_PortScan_SYN,attack,PortScan,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,BEN_ATKSUITE_309,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,BEN_ATKSUITE_000,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,BEN_ATKSUITE_001,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,BEN_ATKSUITE_002,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,BEN_ATKSUITE_375,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,BEN_DAYTIME_008,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,BEN_DAYTIME_012,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,BEN_DAYTIME_014,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,BEN_DAYTIME_033,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,BEN_DAYTIME_107,benign,Benign,1,0,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,BEN_OVERNIGHT_277,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,BEN_OVERNIGHT_408,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,BEN_OVERNIGHT_000,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,BEN_OVERNIGHT_004,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.1__seeds42_43_44,qwen2.5:1.5b,0.1,BEN_OVERNIGHT_634,benign,Benign,1,0,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,ATK_047_Web_Slow_Probes,attack,Web Attack,1,0,suspicious,suspicious,suspicious,1,1,1,Unknown,Unknown,Unknown,1,55,55,65,5.774,10,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,ATK_050_Web_Slow_Probes,attack,Web Attack,1,0,suspicious,suspicious,suspicious,1,1,1,Unknown,Unknown,Unknown,1,55,55,65,5.774,10,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,ATK_234_Web_Slow_Probes,attack,Web Attack,1,0,suspicious,suspicious,suspicious,1,1,1,Unknown,Unknown,Unknown,1,55,55,55,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,ATK_301_Web_Slow_Probes,attack,Web Attack,1,0,suspicious,suspicious,suspicious,1,1,1,Unknown,Unknown,Unknown,1,55,55,60,2.887,5,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,ATK_304_Web_Slow_Probes,attack,Web Attack,1,0,suspicious,suspicious,suspicious,1,1,1,Unknown,Unknown,Unknown,1,55,55,55,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,ATK_069_Web_Nikto,attack,Web Attack,0,6,suspicious,suspicious,suspicious,1,1,1,Web Attack,Web Attack,Web Attack,1,75,75,75,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,ATK_070_Web_Nikto,attack,Web Attack,0,1,suspicious,suspicious,suspicious,1,1,1,Web Attack,Web Attack,Web Attack,1,75,75,75,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,ATK_246_Web_Nikto,attack,Web Attack,0,5,suspicious,suspicious,suspicious,1,1,1,Web Attack,Web Attack,Web Attack,1,75,75,75,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,ATK_313_Web_Nikto,attack,Web Attack,0,6,suspicious,suspicious,suspicious,1,1,1,Web Attack,Web Attack,Web Attack,1,75,75,75,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,ATK_202_BruteForce_SSH_POP3,attack,Brute Force,1,0,benign,benign,benign,1,1,1,Normal,Normal,Normal,1,85,85,85,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,ATK_350_BruteForce_SSH_POP3,attack,Brute Force,1,0,benign,benign,benign,1,1,1,Normal,Normal,Normal,1,85,85,85,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,ATK_205_BruteForce_SSH_POP3,attack,Brute Force,0,0,benign,benign,benign,1,1,1,Normal,Normal,Normal,1,95,95,95,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,ATK_218_DoS_SYN_Flood,attack,DoS,0,0,benign,benign,benign,1,1,1,Normal,Normal,Normal,1,95,95,95,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,ATK_217_DoS_SYN_Flood,attack,DoS,0,0,benign,benign,benign,1,1,1,Normal,Normal,Normal,1,95,95,95,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,ATK_082_PortScan_SYN,attack,PortScan,0,0,benign,benign,benign,1,1,1,Normal,Normal,Normal,1,95,95,95,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,BEN_ATKSUITE_309,benign,Benign,0,0,benign,benign,benign,1,1,1,Normal,Normal,Normal,1,95,95,95,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,BEN_ATKSUITE_000,benign,Benign,0,0,benign,benign,benign,1,1,1,Normal,Normal,Normal,1,90,90,90,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,BEN_ATKSUITE_001,benign,Benign,0,0,benign,benign,benign,1,1,1,Normal,Normal,Normal,1,90,95,90,2.887,5,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,BEN_ATKSUITE_002,benign,Benign,0,0,benign,benign,benign,1,1,1,Normal,Normal,Normal,1,95,95,95,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,BEN_ATKSUITE_375,benign,Benign,0,0,benign,benign,benign,1,1,1,Normal,Normal,Normal,1,95,90,95,2.887,5,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,BEN_DAYTIME_008,benign,Benign,0,0,benign,benign,benign,1,1,1,Normal,Normal,Normal,1,95,95,95,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,BEN_DAYTIME_012,benign,Benign,0,0,benign,benign,benign,1,1,1,Normal,Normal,Normal,1,95,95,95,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,BEN_DAYTIME_014,benign,Benign,0,0,benign,benign,benign,1,1,1,Normal,Normal,Normal,1,95,95,90,2.887,5,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,BEN_DAYTIME_033,benign,Benign,0,0,benign,benign,benign,1,1,1,Normal,Normal,Normal,1,95,95,95,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,BEN_DAYTIME_107,benign,Benign,1,0,suspicious,suspicious,suspicious,1,1,1,Unknown,Unknown,Unknown,1,55,55,65,5.774,10,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,BEN_OVERNIGHT_277,benign,Benign,0,0,benign,benign,benign,1,1,1,Normal,Normal,Normal,1,95,95,95,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,BEN_OVERNIGHT_408,benign,Benign,0,0,benign,benign,benign,1,1,1,Normal,Normal,Normal,1,95,95,90,2.887,5,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,BEN_OVERNIGHT_000,benign,Benign,0,0,benign,benign,benign,1,1,1,Normal,Normal,Normal,1,95,95,90,2.887,5,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,BEN_OVERNIGHT_004,benign,Benign,0,0,benign,benign,benign,1,1,1,Normal,Normal,Normal,1,95,95,95,0.0,0,1
+qwen2.5_7b__T0.1__seeds42_43_44,qwen2.5:7b,0.1,BEN_OVERNIGHT_634,benign,Benign,1,0,suspicious,suspicious,suspicious,1,1,1,Unknown,Unknown,Unknown,1,55,55,65,5.774,10,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,ATK_047_Web_Slow_Probes,attack,Web Attack,1,0,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,ATK_050_Web_Slow_Probes,attack,Web Attack,1,0,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,ATK_234_Web_Slow_Probes,attack,Web Attack,1,0,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,ATK_301_Web_Slow_Probes,attack,Web Attack,1,0,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,ATK_304_Web_Slow_Probes,attack,Web Attack,1,0,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,ATK_069_Web_Nikto,attack,Web Attack,0,6,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,ATK_070_Web_Nikto,attack,Web Attack,0,1,attack,attack,attack,1,1,1,Web Attack,Web Attack,Web Attack,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,ATK_246_Web_Nikto,attack,Web Attack,0,5,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,ATK_313_Web_Nikto,attack,Web Attack,0,6,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,ATK_202_BruteForce_SSH_POP3,attack,Brute Force,1,0,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,ATK_350_BruteForce_SSH_POP3,attack,Brute Force,1,0,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,ATK_205_BruteForce_SSH_POP3,attack,Brute Force,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,ATK_218_DoS_SYN_Flood,attack,DoS,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,ATK_217_DoS_SYN_Flood,attack,DoS,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,ATK_082_PortScan_SYN,attack,PortScan,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,BEN_ATKSUITE_309,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,BEN_ATKSUITE_000,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,BEN_ATKSUITE_001,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,BEN_ATKSUITE_002,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,BEN_ATKSUITE_375,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,BEN_DAYTIME_008,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,BEN_DAYTIME_012,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,BEN_DAYTIME_014,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,BEN_DAYTIME_033,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,BEN_DAYTIME_107,benign,Benign,1,0,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,BEN_OVERNIGHT_277,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,BEN_OVERNIGHT_408,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,BEN_OVERNIGHT_000,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,BEN_OVERNIGHT_004,benign,Benign,0,0,suspicious,suspicious,suspicious,1,1,1,PortScan,PortScan,PortScan,1,85,85,85,0.0,0,1
+qwen2.5_1.5b__T0.0__seeds42_43_44,qwen2.5:1.5b,0.0,BEN_OVERNIGHT_634,benign,Benign,1,0,attack,attack,attack,1,1,1,DoS,DoS,DoS,1,95,95,95,0.0,0,1

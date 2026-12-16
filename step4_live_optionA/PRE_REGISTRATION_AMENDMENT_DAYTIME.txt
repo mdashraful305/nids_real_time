@@ -1,0 +1,37 @@
+================================================================================
+STEP 4 — PRE-REGISTRATION AMENDMENTS LOG (TRANSPARENT DEVIATIONS)
+================================================================================
+Immutable Pre-Capture Tag : v2-pre-step4 (commit 14b1632, 2026-12-08 22:48 +0600)
+Locked Overnight Config   : results/benign_20261208_full8h/eval_v1_vs_v2/locked_v2_config.json
+                            config_sha256 = c2ac1d79dd0a36eb97c8889497b7bec81634fc5e9fd253a55e357d92b6591177
+                            primary_threshold_rule = live_first_half_tau_0.1pct
+                            primary_threshold_value = 0.008268779143691063
+                            eval02_script_sha256 = 73f7624b403f6fa4ec340de608f32a0274c4b462039512587772b962d30eadf1 (UNMODIFIED!)
+
+AMENDMENT 1 (Post-Smoke-Test, BEFORE 8-Hour Benign Capture — Locked in v2-pre-step4):
+  - PRE_REGISTRATION_STEP4_V2.txt SHA-256 changed from 392bb8e1... (pre-smoke)
+    to 5cea53173fcba72f4815a844d2f6254c39d4701323b46ae22367698ccb0cbdf1 (tagged
+    in v2-pre-step4) after the 10-minute Ubuntu smoke test caught two bugs:
+      (a) v1's print_capture_filter.py excluded all WAN traffic; replaced with
+          BPF `not (host 127.0.0.1 or port 5000 or port 5001 or port 11434)`.
+      (b) Suricata 7.0.3 leaves `pcap-file.checksum-checks=auto` under both
+          `-k none` and `-k all`; added explicit `--set pcap-file.checksum-checks=no`
+          (v2) and `--set pcap-file.checksum-checks=yes` (v1).
+  - Suricata ET Open ruleset on Ubuntu is 44,596 rules (mtime 2025-08-15, SHA-256
+    54cad83d4a0d0d9b1174fb00288afafc883bf19cbcd69e7f4a1d98ba68c10030) vs 53,607
+    in offline Step 3. The exact same 44,596-rule file is held constant across
+    the overnight capture, attack suite, and daytime active-use capture.
+
+AMENDMENT 2 (Post-Overnight-Idle-Result, BEFORE Daytime Active-Use Capture):
+  - Reason: The 8-hour overnight capture (22:49-06:50 +0600, 5,829 flows) was
+    mostly idle (median 2.0 flows/20s window; 99.83% < 34 flows), so it tests
+    idle-host stationarity rather than realistic active-use FPR.
+  - Addition: Add a 3-4 hour DAYTIME ACTIVE-USE benign capture (real browsing,
+    video streaming, apt, git; target median >= 30 flows/20s window; NO attacker).
+  - Strict Freezing Rule: Evaluate 100% of the daytime capture using NEW script
+    02c_eval_benign_frozen_daytime.py (leaving 02_eval_benign_v1_vs_v2.py
+    completely unmodified!) at the exact frozen overnight thresholds
+    (primary tau = 0.008269, secondary 1% = 0.002381, offline 1% = 0.001459,
+    offline 0.1% = 0.033122) with ZERO recalibration. All results are reported
+    regardless of daytime FPR.
+================================================================================

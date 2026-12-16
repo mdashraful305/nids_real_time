@@ -1,0 +1,5 @@
+suite,n_windows,schema_nonempty_exp_%,schema_nonempty_action_%,cites_checksum_all_%,cites_checksum_in_FP_%,cites_shap_feature_all_%,n_TP,n_FP,n_FN,n_TN
+v1_BEFORE_checksum_flood_1.5b,1964,,,90.27,90.99,,314,1626,5,19
+clean_knone_raw_1.5b,1964,99.9,100.0,0.0,0.0,64.0,261,710,58,935
+clean_knone_threat_1.5b,1964,100.0,100.0,0.0,0.0,62.22,278,745,41,900
+clean_knone_raw_7b_friday,483,100.0,100.0,0.0,0.0,1.66,2,0,86,395

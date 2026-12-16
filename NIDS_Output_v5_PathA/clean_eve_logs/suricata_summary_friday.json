@@ -1,0 +1,129 @@
+{
+  "day": "friday",
+  "hf_file": "pcap/Friday-WorkingHours.pcap",
+  "suricata_flags": "-k none --set stream.checksum-validation=no --set vars.address-groups.HOME_NET=[192.168.10.0/24]",
+  "total_eve_lines": 1568305,
+  "kept_lines_alert_dns_http_tls": 877667,
+  "alert_count": 7913,
+  "event_type_counts": {
+    "flow": 524599,
+    "dns": 668116,
+    "krb5": 2656,
+    "smb": 3759,
+    "dcerpc": 708,
+    "alert": 7913,
+    "http": 149352,
+    "anomaly": 1068,
+    "fileinfo": 153020,
+    "tls": 52286,
+    "ssh": 1012,
+    "ftp": 3545,
+    "ftp_data": 263,
+    "stats": 8
+  },
+  "ts_min": "2017-07-07T12:00:35.215632+0000",
+  "ts_max": "2017-07-07T20:02:38.624550+0000",
+  "top_25_sids": [
+    [
+      "2210045: SURICATA STREAM Packet with invalid ack",
+      1252
+    ],
+    [
+      "2210046: SURICATA STREAM SHUTDOWN RST invalid ack",
+      1251
+    ],
+    [
+      "2210016: SURICATA STREAM CLOSEWAIT FIN out of window",
+      1144
+    ],
+    [
+      "2210038: SURICATA STREAM FIN out of window",
+      816
+    ],
+    [
+      "2226001: SURICATA Kerberos 5 weak encryption parameters",
+      568
+    ],
+    [
+      "2013504: ET INFO GNU/Linux APT User-Agent Outbound likely related to package management",
+      343
+    ],
+    [
+      "2221010: SURICATA HTTP unable to match response to request",
+      235
+    ],
+    [
+      "2210010: SURICATA STREAM 3way handshake wrong seq wrong ack",
+      211
+    ],
+    [
+      "2027390: ET USER_AGENTS Microsoft Device Metadata Retrieval Client User-Agent",
+      192
+    ],
+    [
+      "2029340: ET INFO TLS Handshake Failure",
+      186
+    ],
+    [
+      "2027757: ET DNS Query for .to TLD",
+      181
+    ],
+    [
+      "2260002: SURICATA Applayer Detect protocol only one direction",
+      164
+    ],
+    [
+      "2210050: SURICATA STREAM reassembly overlap with different data",
+      157
+    ],
+    [
+      "2210044: SURICATA STREAM Packet with invalid timestamp",
+      121
+    ],
+    [
+      "2210054: SURICATA STREAM excessive retransmissions",
+      101
+    ],
+    [
+      "2027863: ET INFO Observed DNS Query to .biz TLD",
+      98
+    ],
+    [
+      "2016149: ET INFO Session Traversal Utilities for NAT (STUN Binding Request)",
+      92
+    ],
+    [
+      "2027758: ET DNS Query for .cc TLD",
+      67
+    ],
+    [
+      "2016778: ET DNS Query to a *.pw domain - Likely Hostile",
+      56
+    ],
+    [
+      "2210007: SURICATA STREAM 3way handshake SYNACK with wrong ack",
+      45
+    ],
+    [
+      "2010935: ET SCAN Suspicious inbound to MSSQL port 1433",
+      40
+    ],
+    [
+      "2010939: ET SCAN Suspicious inbound to PostgreSQL port 5432",
+      40
+    ],
+    [
+      "2010936: ET SCAN Suspicious inbound to Oracle SQL port 1521",
+      39
+    ],
+    [
+      "2010937: ET SCAN Suspicious inbound to mySQL port 3306",
+      39
+    ],
+    [
+      "2047702: ET INFO External IP Lookup Domain (ipify .org) in DNS Lookup",
+      35
+    ]
+  ],
+  "gz_size_mb": 49.49
+}

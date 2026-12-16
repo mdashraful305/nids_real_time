@@ -1,0 +1,43 @@
+{
+  "exp_id": "cicids_lodo_wednesday_no_shortcuts_s43",
+  "split_mode": "lodo",
+  "holdout_day": "Wednesday",
+  "drop_shortcuts": true,
+  "seed": 43,
+  "n_features": 52,
+  "elapsed_sec": 458.0,
+  "bin_argmax": {
+    "tp": 1963,
+    "fp": 43,
+    "fn": 250709,
+    "tn": 439988,
+    "precision_%": 97.86,
+    "recall_%": 0.78,
+    "f1_%": 1.54,
+    "fpr_%": 0.01
+  },
+  "tau_val_1pct": 0.02111053466796875,
+  "bin_val_1pct": {
+    "tp": 12132,
+    "fp": 5227,
+    "fn": 240540,
+    "tn": 434804,
+    "precision_%": 69.89,
+    "recall_%": 4.8,
+    "f1_%": 8.99,
+    "fpr_%": 1.19
+  },
+  "tau_val_0.1pct": 0.11428644508123398,
+  "bin_val_0.1pct": {
+    "tp": 4325,
+    "fp": 75,
+    "fn": 248347,
+    "tn": 439956,
+    "precision_%": 98.3,
+    "recall_%": 1.71,
+    "f1_%": 3.36,
+    "fpr_%": 0.02
+  },
+  "pr_auc_%": 76.89,
+  "roc_auc_%": 91.54
+}

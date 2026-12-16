@@ -1,0 +1,269 @@
+{
+  "generated_at": "2026-12-07T18:51:55.154581",
+  "attack_window_threshold": 0.03,
+  "dataset": "CICIDS2017",
+  "windows_total": 487,
+  "windows_with_ground_truth": 487,
+  "flows_total": 445744,
+  "uncertainty": {
+    "method": "percentile bootstrap over windows",
+    "n_resamples": 2000,
+    "seed": 42,
+    "n_windows": 487,
+    "role1_only": {
+      "accuracy": {
+        "point": 81.52,
+        "lo": 78.02,
+        "hi": 85.01,
+        "n_valid_resamples": 2000
+      },
+      "precision": {
+        "point": 58.14,
+        "lo": 51.27,
+        "hi": 64.65,
+        "n_valid_resamples": 2000
+      },
+      "recall": {
+        "point": 100.0,
+        "lo": 100.0,
+        "hi": 100.0,
+        "n_valid_resamples": 2000
+      },
+      "f1_score": {
+        "point": 73.53,
+        "lo": 67.79,
+        "hi": 78.53,
+        "n_valid_resamples": 2000
+      },
+      "fpr": {
+        "point": 24.86,
+        "lo": 20.57,
+        "hi": 29.4,
+        "n_valid_resamples": 2000
+      }
+    },
+    "role3_only": {
+      "accuracy": {
+        "point": 68.99,
+        "lo": 64.88,
+        "hi": 73.1,
+        "n_valid_resamples": 2000
+      },
+      "precision": {
+        "point": 44.96,
+        "lo": 38.69,
+        "hi": 50.97,
+        "n_valid_resamples": 2000
+      },
+      "recall": {
+        "point": 92.8,
+        "lo": 87.96,
+        "hi": 96.9,
+        "n_valid_resamples": 2000
+      },
+      "f1_score": {
+        "point": 60.57,
+        "lo": 54.24,
+        "hi": 66.0,
+        "n_valid_resamples": 2000
+      },
+      "fpr": {
+        "point": 39.23,
+        "lo": 34.18,
+        "hi": 44.44,
+        "n_valid_resamples": 2000
+      }
+    },
+    "combined": {
+      "accuracy": {
+        "point": 81.52,
+        "lo": 78.02,
+        "hi": 85.01,
+        "n_valid_resamples": 2000
+      },
+      "precision": {
+        "point": 58.14,
+        "lo": 51.27,
+        "hi": 64.65,
+        "n_valid_resamples": 2000
+      },
+      "recall": {
+        "point": 100.0,
+        "lo": 100.0,
+        "hi": 100.0,
+        "n_valid_resamples": 2000
+      },
+      "f1_score": {
+        "point": 73.53,
+        "lo": 67.79,
+        "hi": 78.53,
+        "n_valid_resamples": 2000
+      },
+      "fpr": {
+        "point": 24.86,
+        "lo": 20.57,
+        "hi": 29.4,
+        "n_valid_resamples": 2000
+      }
+    }
+  },
+  "significance": {
+    "test": "McNemar (paired, same windows)",
+    "combined_vs_role1": {
+      "p_value": 1.0,
+      "statistic": 0.0,
+      "method": "no_discordant_pairs",
+      "only_a_correct": 0,
+      "only_b_correct": 0,
+      "both_correct": 397,
+      "both_wrong": 90,
+      "significant_at_0.05": false
+    },
+    "combined_vs_role3": {
+      "p_value": 0.0,
+      "statistic": 43.3735,
+      "method": "chi2_continuity_corrected",
+      "only_a_correct": 72,
+      "only_b_correct": 11,
+      "both_correct": 325,
+      "both_wrong": 79,
+      "n_discordant": 83,
+      "significant_at_0.05": true
+    },
+    "role1_vs_role3": {
+      "p_value": 0.0,
+      "statistic": 43.3735,
+      "method": "chi2_continuity_corrected",
+      "only_a_correct": 72,
+      "only_b_correct": 11,
+      "both_correct": 325,
+      "both_wrong": 79,
+      "n_discordant": 83,
+      "significant_at_0.05": true
+    },
+    "interpretation": "'only_a_correct' counts windows the FIRST-named method got right and the second did not. A significant p with only_a_correct > only_b_correct supports the first method being better on this data."
+  },
+  "ablation": {
+    "role1_only": {
+      "accuracy": 81.52,
+      "precision": 58.14,
+      "recall": 100.0,
+      "f1_score": 73.53,
+      "fpr": 24.86,
+      "tp": 125,
+      "tn": 272,
+      "fp": 90,
+      "fn": 0
+    },
+    "role3_only": {
+      "accuracy": 68.99,
+      "precision": 44.96,
+      "recall": 92.8,
+      "f1_score": 60.57,
+      "fpr": 39.23,
+      "tp": 116,
+      "tn": 220,
+      "fp": 142,
+      "fn": 9
+    },
+    "combined": {
+      "accuracy": 81.52,
+      "precision": 58.14,
+      "recall": 100.0,
+      "f1_score": 73.53,
+      "fpr": 24.86,
+      "tp": 125,
+      "tn": 272,
+      "fp": 90,
+      "fn": 0
+    }
+  },
+  "per_family": {
+    "role1_only": [
+      {
+        "Family": "Benign",
+        "Windows": 362,
+        "Correct": 272,
+        "Accuracy %": 75.1
+      },
+      {
+        "Family": "Brute Force",
+        "Windows": 125,
+        "Correct": 125,
+        "Accuracy %": 100.0
+      }
+    ],
+    "role3_only": [
+      {
+        "Family": "Benign",
+        "Windows": 362,
+        "Correct": 220,
+        "Accuracy %": 60.8
+      },
+      {
+        "Family": "Brute Force",
+        "Windows": 125,
+        "Correct": 116,
+        "Accuracy %": 92.8
+      }
+    ],
+    "combined": [
+      {
+        "Family": "Benign",
+        "Windows": 362,
+        "Correct": 272,
+        "Accuracy %": 75.1
+      },
+      {
+        "Family": "Brute Force",
+        "Windows": 125,
+        "Correct": 125,
+        "Accuracy %": 100.0
+      }
+    ]
+  },
+  "llm_efficiency": {
+    "llm_calls": 487,
+    "cache_hits": 0,
+    "auto_benign": 0,
+    "total_windows": 487,
+    "llm_call_rate_pct": 100.0
+  },
+  "latency": {
+    "role1_per_window": {
+      "n": 487,
+      "mean_s": 0.088,
+      "p50_s": 0.079,
+      "p95_s": 0.113,
+      "max_s": 3.009
+    },
+    "role1_per_flow_normalised_ms": 0.0964,
+    "role3_per_llm_call": {
+      "n": 487,
+      "mean_s": 6.474,
+      "p50_s": 5.36,
+      "p95_s": 7.863,
+      "max_s": 143.37
+    }
+  },
+  "agreement": {
+    "n_conflicts": 210,
+    "n_agreements": 259,
+    "conflict_rate_pct": 43.1
+  },
+  "performance": {
+    "wall_clock_seconds": 793.060932636261,
+    "windows_per_hour": 2210.7,
+    "flows_per_second": 562.1,
+    "peak_rss_mb": 622.8,
+    "peak_rss_method": "psutil_rss"
+  },
+  "execution_provenance": {
+    "num_workers": 4,
+    "ollama_num_parallel_env": "4",
+    "disable_sig_cache": true,
+    "skip_llm_on_benign": false,
+    "flow_attack_threshold_env": "0.00047505",
+    "role2_explainer": "exact_per_flow_TreeSHAP_xgboost"
+  }
+}

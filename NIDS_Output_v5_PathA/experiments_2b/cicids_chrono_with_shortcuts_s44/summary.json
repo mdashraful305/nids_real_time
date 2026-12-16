@@ -1,0 +1,45 @@
+{
+  "exp_id": "cicids_chrono_with_shortcuts_s44",
+  "split_mode": "chrono_60_15_25",
+  "holdout_day": null,
+  "drop_shortcuts": false,
+  "seed": 44,
+  "n_features": 51,
+  "elapsed_sec": 2441.2,
+  "accuracy_all_%": 99.47,
+  "macro_f1_all_%": 59.84,
+  "bin_argmax": {
+    "tp": 60689,
+    "fp": 180,
+    "fn": 3444,
+    "tn": 643377,
+    "precision_%": 99.7,
+    "recall_%": 94.63,
+    "f1_%": 97.1,
+    "fpr_%": 0.03
+  },
+  "tau_val_1pct": 0.0017166674369946122,
+  "bin_val_1pct": {
+    "tp": 63517,
+    "fp": 8021,
+    "fn": 616,
+    "tn": 635536,
+    "precision_%": 88.79,
+    "recall_%": 99.04,
+    "f1_%": 93.63,
+    "fpr_%": 1.25
+  },
+  "tau_val_0.1pct": 0.031127437949180603,
+  "bin_val_0.1pct": {
+    "tp": 60879,
+    "fp": 708,
+    "fn": 3254,
+    "tn": 642849,
+    "precision_%": 98.85,
+    "recall_%": 94.93,
+    "f1_%": 96.85,
+    "fpr_%": 0.11
+  },
+  "pr_auc_%": 99.42,
+  "roc_auc_%": 99.92
+}

@@ -1,0 +1,10 @@
+model,class,seen_in_train,train_support,test_support,precision,recall,f1
+xgboost,BENIGN,True,1533443,432074,97.23,99.97,98.58
+xgboost,FTP-Patator,False,0,7938,0.0,0.0,0.0
+xgboost,SSH-Patator,False,0,5897,0.0,0.0,0.0
+random_forest,BENIGN,True,1533443,432074,96.93,99.88,98.38
+random_forest,FTP-Patator,False,0,7938,0.0,0.0,0.0
+random_forest,SSH-Patator,False,0,5897,0.0,0.0,0.0
+hybrid,BENIGN,True,1533443,432074,97.0,99.97,98.46
+hybrid,FTP-Patator,False,0,7938,0.0,0.0,0.0
+hybrid,SSH-Patator,False,0,5897,0.0,0.0,0.0

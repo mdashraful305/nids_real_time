@@ -1,0 +1,11 @@
+system,heldout_flows,fp_flows,fpr_%,wilson_ci95_lo_%_desc_iid,wilson_ci95_hi_%_desc_iid,fp_per_hour
+v1_Hybrid_argmax_ML_only,2109,0,0.0,0.0,0.1818,0.0
+v1_Hybrid_argmax_PLUS_Guard,2109,0,0.0,0.0,0.1818,0.0
+v2_XGB_argmax_ML_only,2109,0,0.0,0.0,0.1818,0.0
+v2_XGB_offline_val1%_ML_only,2109,71,3.3665,2.6776,4.225,17.74
+v2_XGB_offline_val0.1%_ML_only,2109,2,0.0948,0.026,0.3451,0.5
+v2_XGB_live_cal1%_ML_only,2109,71,3.3665,2.6776,4.225,17.74
+v2_XGB_live_cal0.1%_ML_only,2109,2,0.0948,0.026,0.3451,0.5
+v2_PRIMARY_ML_only(live_first_half_tau_0.1pct),2109,2,0.0948,0.026,0.3451,0.5
+Behavioral_Guard_ApproachA_alone,2109,0,0.0,0.0,0.1818,0.0
+v2_PRIMARY_ML_PLUS_Guard,2109,2,0.0948,0.026,0.3451,0.5

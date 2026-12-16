@@ -1,0 +1,6 @@
+bundle,size_mb,n_features,n_classes,treeshap_max_additivity_err
+universal_xgb_cicids_lodo_tuesday.pkl,1.25,50,13,6.198883056640625e-06
+universal_xgb_cicids_lodo_wednesday.pkl,1.75,55,10,4.76837158203125e-06
+universal_xgb_cicids_lodo_thursday.pkl,1.4,50,11,7.62939453125e-06
+universal_xgb_cicids_lodo_friday.pkl,1.23,51,12,6.9141387939453125e-06
+universal_xgb_cicids_chrono_60_15_25.pkl,4.24,51,14,7.62939453125e-06

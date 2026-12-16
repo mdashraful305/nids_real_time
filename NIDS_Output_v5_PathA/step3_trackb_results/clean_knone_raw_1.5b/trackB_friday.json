@@ -1,0 +1,305 @@
+{
+  "generated_at": "2026-12-07T19:28:51.312017",
+  "attack_window_threshold": 0.03,
+  "dataset": "CICIDS2017",
+  "windows_total": 483,
+  "windows_with_ground_truth": 483,
+  "flows_total": 703086,
+  "uncertainty": {
+    "method": "percentile bootstrap over windows",
+    "n_resamples": 2000,
+    "seed": 42,
+    "n_windows": 483,
+    "role1_only": {
+      "accuracy": {
+        "point": 83.64,
+        "lo": 80.33,
+        "hi": 86.96,
+        "n_valid_resamples": 2000
+      },
+      "precision": {
+        "point": 56.52,
+        "lo": 44.29,
+        "hi": 68.18,
+        "n_valid_resamples": 2000
+      },
+      "recall": {
+        "point": 44.32,
+        "lo": 34.28,
+        "hi": 54.84,
+        "n_valid_resamples": 2000
+      },
+      "f1_score": {
+        "point": 49.68,
+        "lo": 39.68,
+        "hi": 58.62,
+        "n_valid_resamples": 2000
+      },
+      "fpr": {
+        "point": 7.59,
+        "lo": 5.12,
+        "hi": 10.33,
+        "n_valid_resamples": 2000
+      }
+    },
+    "role3_only": {
+      "accuracy": {
+        "point": 57.76,
+        "lo": 53.21,
+        "hi": 62.32,
+        "n_valid_resamples": 2000
+      },
+      "precision": {
+        "point": 22.64,
+        "lo": 16.82,
+        "hi": 28.72,
+        "n_valid_resamples": 2000
+      },
+      "recall": {
+        "point": 54.55,
+        "lo": 44.18,
+        "hi": 64.77,
+        "n_valid_resamples": 2000
+      },
+      "f1_score": {
+        "point": 32.0,
+        "lo": 24.55,
+        "hi": 39.02,
+        "n_valid_resamples": 2000
+      },
+      "fpr": {
+        "point": 41.52,
+        "lo": 36.39,
+        "hi": 46.62,
+        "n_valid_resamples": 2000
+      }
+    },
+    "combined": {
+      "accuracy": {
+        "point": 83.64,
+        "lo": 80.33,
+        "hi": 86.96,
+        "n_valid_resamples": 2000
+      },
+      "precision": {
+        "point": 56.52,
+        "lo": 44.29,
+        "hi": 68.18,
+        "n_valid_resamples": 2000
+      },
+      "recall": {
+        "point": 44.32,
+        "lo": 34.28,
+        "hi": 54.84,
+        "n_valid_resamples": 2000
+      },
+      "f1_score": {
+        "point": 49.68,
+        "lo": 39.68,
+        "hi": 58.62,
+        "n_valid_resamples": 2000
+      },
+      "fpr": {
+        "point": 7.59,
+        "lo": 5.12,
+        "hi": 10.33,
+        "n_valid_resamples": 2000
+      }
+    }
+  },
+  "significance": {
+    "test": "McNemar (paired, same windows)",
+    "combined_vs_role1": {
+      "p_value": 1.0,
+      "statistic": 0.0,
+      "method": "no_discordant_pairs",
+      "only_a_correct": 0,
+      "only_b_correct": 0,
+      "both_correct": 404,
+      "both_wrong": 79,
+      "significant_at_0.05": false
+    },
+    "combined_vs_role3": {
+      "p_value": 0.0,
+      "statistic": 87.8629,
+      "method": "chi2_continuity_corrected",
+      "only_a_correct": 150,
+      "only_b_correct": 25,
+      "both_correct": 254,
+      "both_wrong": 54,
+      "n_discordant": 175,
+      "significant_at_0.05": true
+    },
+    "role1_vs_role3": {
+      "p_value": 0.0,
+      "statistic": 87.8629,
+      "method": "chi2_continuity_corrected",
+      "only_a_correct": 150,
+      "only_b_correct": 25,
+      "both_correct": 254,
+      "both_wrong": 54,
+      "n_discordant": 175,
+      "significant_at_0.05": true
+    },
+    "interpretation": "'only_a_correct' counts windows the FIRST-named method got right and the second did not. A significant p with only_a_correct > only_b_correct supports the first method being better on this data."
+  },
+  "ablation": {
+    "role1_only": {
+      "accuracy": 83.64,
+      "precision": 56.52,
+      "recall": 44.32,
+      "f1_score": 49.68,
+      "fpr": 7.59,
+      "tp": 39,
+      "tn": 365,
+      "fp": 30,
+      "fn": 49
+    },
+    "role3_only": {
+      "accuracy": 57.76,
+      "precision": 22.64,
+      "recall": 54.55,
+      "f1_score": 32.0,
+      "fpr": 41.52,
+      "tp": 48,
+      "tn": 231,
+      "fp": 164,
+      "fn": 40
+    },
+    "combined": {
+      "accuracy": 83.64,
+      "precision": 56.52,
+      "recall": 44.32,
+      "f1_score": 49.68,
+      "fpr": 7.59,
+      "tp": 39,
+      "tn": 365,
+      "fp": 30,
+      "fn": 49
+    }
+  },
+  "per_family": {
+    "role1_only": [
+      {
+        "Family": "Benign",
+        "Windows": 395,
+        "Correct": 365,
+        "Accuracy %": 92.4
+      },
+      {
+        "Family": "Bot",
+        "Windows": 49,
+        "Correct": 10,
+        "Accuracy %": 20.4
+      },
+      {
+        "Family": "DDoS",
+        "Windows": 21,
+        "Correct": 21,
+        "Accuracy %": 100.0
+      },
+      {
+        "Family": "PortScan",
+        "Windows": 18,
+        "Correct": 8,
+        "Accuracy %": 44.4
+      }
+    ],
+    "role3_only": [
+      {
+        "Family": "Benign",
+        "Windows": 395,
+        "Correct": 231,
+        "Accuracy %": 58.5
+      },
+      {
+        "Family": "Bot",
+        "Windows": 49,
+        "Correct": 12,
+        "Accuracy %": 24.5
+      },
+      {
+        "Family": "DDoS",
+        "Windows": 21,
+        "Correct": 21,
+        "Accuracy %": 100.0
+      },
+      {
+        "Family": "PortScan",
+        "Windows": 18,
+        "Correct": 15,
+        "Accuracy %": 83.3
+      }
+    ],
+    "combined": [
+      {
+        "Family": "Benign",
+        "Windows": 395,
+        "Correct": 365,
+        "Accuracy %": 92.4
+      },
+      {
+        "Family": "Bot",
+        "Windows": 49,
+        "Correct": 10,
+        "Accuracy %": 20.4
+      },
+      {
+        "Family": "DDoS",
+        "Windows": 21,
+        "Correct": 21,
+        "Accuracy %": 100.0
+      },
+      {
+        "Family": "PortScan",
+        "Windows": 18,
+        "Correct": 8,
+        "Accuracy %": 44.4
+      }
+    ]
+  },
+  "llm_efficiency": {
+    "llm_calls": 483,
+    "cache_hits": 0,
+    "auto_benign": 0,
+    "total_windows": 483,
+    "llm_call_rate_pct": 100.0
+  },
+  "latency": {
+    "role1_per_window": {
+      "n": 483,
+      "mean_s": 0.099,
+      "p50_s": 0.082,
+      "p95_s": 0.208,
+      "max_s": 1.683
+    },
+    "role1_per_flow_normalised_ms": 0.068,
+    "role3_per_llm_call": {
+      "n": 483,
+      "mean_s": 5.3,
+      "p50_s": 5.33,
+      "p95_s": 7.281,
+      "max_s": 9.36
+    }
+  },
+  "agreement": {
+    "n_conflicts": 363,
+    "n_agreements": 105,
+    "conflict_rate_pct": 75.2
+  },
+  "performance": {
+    "wall_clock_seconds": 643.2446646690369,
+    "windows_per_hour": 2703.2,
+    "flows_per_second": 1093.0,
+    "peak_rss_mb": 721.0,
+    "peak_rss_method": "psutil_rss"
+  },
+  "execution_provenance": {
+    "num_workers": 4,
+    "ollama_num_parallel_env": "4",
+    "disable_sig_cache": true,
+    "skip_llm_on_benign": false,
+    "flow_attack_threshold_env": "0.00017542",
+    "role2_explainer": "exact_per_flow_TreeSHAP_xgboost"
+  }
+}

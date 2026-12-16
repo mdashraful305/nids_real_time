@@ -1,0 +1,16 @@
+model,class,seen_in_train,train_support,test_support,precision,recall,f1
+xgboost,BENIGN,True,1537819,456752,99.82,99.63,99.73
+xgboost,Infiltration,False,0,36,0.0,0.0,0.0
+xgboost,Web Attack � Brute Force,False,0,1507,0.0,0.0,0.0
+xgboost,Web Attack � Sql Injection,False,0,21,0.0,0.0,0.0
+xgboost,Web Attack � XSS,False,0,652,0.0,0.0,0.0
+random_forest,BENIGN,True,1537819,456752,99.53,99.64,99.59
+random_forest,Infiltration,False,0,36,0.0,0.0,0.0
+random_forest,Web Attack � Brute Force,False,0,1507,0.0,0.0,0.0
+random_forest,Web Attack � Sql Injection,False,0,21,0.0,0.0,0.0
+random_forest,Web Attack � XSS,False,0,652,0.0,0.0,0.0
+hybrid,BENIGN,True,1537819,456752,99.61,99.67,99.64
+hybrid,Infiltration,False,0,36,0.0,0.0,0.0
+hybrid,Web Attack � Brute Force,False,0,1507,0.0,0.0,0.0
+hybrid,Web Attack � Sql Injection,False,0,21,0.0,0.0,0.0
+hybrid,Web Attack � XSS,False,0,652,0.0,0.0,0.0

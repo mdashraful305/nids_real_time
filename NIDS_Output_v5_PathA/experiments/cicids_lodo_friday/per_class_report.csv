@@ -1,0 +1,13 @@
+model,class,seen_in_train,train_support,test_support,precision,recall,f1
+xgboost,BENIGN,True,1553477,414322,61.98,99.99,76.53
+xgboost,Bot,False,0,1966,0.0,0.0,0.0
+xgboost,DDoS,False,0,128027,0.0,0.0,0.0
+xgboost,PortScan,False,0,158930,0.0,0.0,0.0
+random_forest,BENIGN,True,1553477,414322,60.76,99.95,75.58
+random_forest,Bot,False,0,1966,0.0,0.0,0.0
+random_forest,DDoS,False,0,128027,0.0,0.0,0.0
+random_forest,PortScan,False,0,158930,0.0,0.0,0.0
+hybrid,BENIGN,True,1553477,414322,61.5,99.99,76.15
+hybrid,Bot,False,0,1966,0.0,0.0,0.0
+hybrid,DDoS,False,0,128027,0.0,0.0,0.0
+hybrid,PortScan,False,0,158930,0.0,0.0,0.0

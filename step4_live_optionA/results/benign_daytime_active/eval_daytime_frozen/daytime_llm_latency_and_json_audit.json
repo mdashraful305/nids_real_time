@@ -1,0 +1,19 @@
+{
+  "frozen_config_sha256": "c2ac1d79dd0a36eb97c8889497b7bec81634fc5e9fd253a55e357d92b6591177",
+  "window_s": 20,
+  "n_windows_queried": 300,
+  "total_active_windows": 626,
+  "sampled_fraction": 0.4792,
+  "v1_valid_json_%": 99.67,
+  "v1_latency_ms": {
+    "p50": 1186.4,
+    "p95": 1385.1
+  },
+  "v2_valid_json_%": 99.67,
+  "v2_latency_ms": {
+    "p50": 1476.3,
+    "p95": 1739.3
+  },
+  "v2_role1_ms_per_flow": 0.0192,
+  "v2_live_treeshap_additivity_max_err": 9.5367431640625e-06
+}

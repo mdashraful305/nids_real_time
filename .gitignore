@@ -80,3 +80,44 @@ ollama_dns_cache.json
 
 # Root legacy logs directory
 /logs/
+
+# --- Path A Manuscript Drafts, Large Checkpoints & Private Live PCAPs ---
+# Excludes Word manuscript/Title Page drafts, 2.85 GB pickled offline models
+# (>100 MB GitHub limit), private live PCAPs, and internal capture checklists,
+# while preserving all clean notebooks, scripts, prompts, SHA-256 locks,
+# non-PCAP CSV/JSON/JSONL results, the 16 MB JSON live model, and 300-DPI figures.
+/submission_v2_PathA/
+/NIDS_Output_v5_PathA/**/*.pkl
+/step4_live_optionA/**/*.pcap
+/step4_live_optionA/**/*.pcapng
+/step4_live_optionA/UBUNTU_NEXT_STEPS.md
+
+# --- Internal Handoff Notes, Stdout/Host Logs, Superseded Drafts & Blank Templates ---
+# Keeps the peer-review replication repo free of internal notes, local hostnames/paths,
+# redundant dry-runs, superseded pre-reconciliation CSVs, and blank audit templates.
+/step4_live_optionA/results/STEP4_HANDOFF_STATUS.md
+/step4_live_optionA/results/**/eval_*_stdout.log
+/step4_live_optionA/results/benign_20261208_full8h/host_hardware_provenance.json
+/step4_live_optionA/results/v2_attacks_20261209_rep3/eval_v2_attacks_nollm/
+/step4_live_optionA/results/v2_attacks_20261209_rep3/updated_suricata_all4_captures_sensitivity.csv
+/step4_live_optionA/results/v2_attacks_20261209_rep3/updated_suricata_sensitivity_check.csv
+/step4_live_optionA/results/v2_portscan_inbound_rep3/updated_suricata_sensitivity_check.csv
+/step4_live_optionA/results/benign_20261208_full8h/role3_live_v2_30sample_hand_audit.csv
+/NIDS_Output_v5_PathA/clean_eve_logs/*.log
+/NIDS_Output_v5_PathA/step3b_reports/role3_100sample_audit_sheet.csv
+/NIDS_Output_v5_PathA/step3b_reports/role3_100sample_audit_SCORED.csv
+/NIDS_Output_v5_PathA/step3b_reports/role3_friday_1.5b_vs_7b_paired_audit.csv
+# Keep the 5 executed *_with_data.ipynb notebooks (code + rendered outputs); skip unexecuted duplicates
+/NIDS_Model_Train_v5_PathA.ipynb
+/NIDS_Step2b_Calibration_and_Shortcuts.ipynb
+/NIDS_Step3_Clean_Suricata_and_TrackB.ipynb
+/NIDS_Step3b_Seeds_and_SHAP_Faithfulness.ipynb
+/NIDS_Step4b_PromptInjection_and_LLM_Stability.ipynb
+
+# --- Extra Internal Analysis Markdowns & Global Private PCAP Exclusion ---
+/REPLICATION_PATH_A.md
+/step4_live_optionA/results/v2_attacks_20261209_rep3/eval_v2_attacks/figure7_v2_live_cards.md
+/realtime_file/realtime_data/reports/*.md
+/realtime_file/realtime_data/pcaps/
+**/*.pcap
+**/*.pcapng

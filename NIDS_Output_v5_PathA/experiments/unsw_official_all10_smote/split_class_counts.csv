@@ -1,0 +1,11 @@
+class,train_core,val,test,seen_in_train,present_in_test
+Analysis,1461,200,677,True,True
+Backdoor,1389,175,583,True,True
+DoS,3545,1226,4089,True,True
+Exploits,18098,3339,11132,True,True
+Fuzzers,14633,1818,6062,True,True
+Generic,4074,4000,18871,True,True
+Normal,46878,5600,37000,True,True
+Reconnaissance,6867,1049,3496,True,True
+Shellcode,988,113,378,True,True
+Worms,114,13,44,True,True

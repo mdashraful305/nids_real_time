@@ -1,0 +1,12 @@
+{
+  "win_20s": {
+    "active_windows": 587,
+    "median_flows_per_window": 2.0,
+    "pct_windows_lt_34_flows": 99.83
+  },
+  "win_60s": {
+    "active_windows": 241,
+    "median_flows_per_window": 7.0,
+    "pct_windows_lt_34_flows": 99.59
+  }
+}

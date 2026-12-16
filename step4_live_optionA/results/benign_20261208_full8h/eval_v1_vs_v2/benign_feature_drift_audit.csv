@@ -1,0 +1,52 @@
+feature,cicids_train_median,cicids_iqr_scale,live_benign_median,iqr_shift_z
+Init_Win_bytes_backward,0.0,236.0,1043.0,4.419
+ACK Flag Count,0.0,1.0,3.0,3.0
+Min Packet Length,0.0,34.0,66.0,1.941
+Fwd Packet Length Min,0.0,35.0,66.0,1.886
+Bwd Packet Length Min,0.0,62.0,66.0,1.065
+Destination Port,80.0,390.0,443.0,0.931
+Fwd Packet Length Mean,41.0,50.6667,86.0,0.888
+Down/Up Ratio,1.0,1.0,0.5,0.5
+Bwd Packets/s,3.8518,59.7919,26.5449,0.38
+Total Length of Fwd Packets,72.0,359.0,200.0,0.357
+act_data_pkt_fwd,1.0,3.0,2.0,0.333
+Total Backward Packets,2.0,5.0,1.0,0.2
+Total Fwd Packets,3.0,5.0,2.0,0.2
+Fwd Header Length,64.0,160.0,40.0,0.15
+Flow Bytes/s,2218.8584,40309.4492,7797.4878,0.138
+Fwd Packet Length Max,46.0,322.0,90.0,0.137
+Packet Length Mean,70.8,267.4079,97.3333,0.099
+Flow IAT Min,4.0,87.0,0.0,0.046
+Bwd IAT Min,2.0,48.0,0.0,0.042
+Fwd IAT Min,3.0,105.0,0.0,0.029
+Bwd Packet Length Mean,101.0,439.2,90.0,0.025
+Init_Win_bytes_forward,256.0,8193.0,60.0,0.024
+Flow IAT Mean,37841.6992,1712597.375,0.0183,0.022
+Max Packet Length,124.0,1429.0,153.0,0.02
+Flow Duration,105966.0,12169948.0,0.0395,0.009
+Flow Packets/s,41.5541,4783.9536,78.4027,0.008
+Flow IAT Max,72717.5,9996736.0,0.0392,0.007
+Packet Length Variance,1757.95,275227.9375,174.2222,0.006
+Total Length of Bwd Packets,170.0,4337.0,198.0,0.006
+Flow IAT Std,17826.5566,3246094.0,0.019,0.005
+Bwd Packet Length Max,114.0,1454.0,120.0,0.004
+Fwd IAT Mean,5509.0,2558316.5,0.0,0.002
+Fwd Packet Length Std,0.0,117.7667,0.0,0.0
+Bwd IAT Mean,4.0,75886.25,0.0,0.0
+Bwd IAT Max,4.0,256272.0,0.0,0.0
+Fwd URG Flags,0.0,1.0,0.0,0.0
+Fwd PSH Flags,0.0,1.0,0.0,0.0
+Bwd IAT Std,0.0,65081.043,0.0,0.0
+Fwd IAT Std,16.9706,3109190.0,0.0,0.0
+Bwd IAT Total,4.0,438643.25,0.0,0.0
+RST Flag Count,0.0,1.0,0.0,0.0
+PSH Flag Count,0.0,1.0,0.0,0.0
+FIN Flag Count,0.0,1.0,0.0,0.0
+URG Flag Count,0.0,1.0,0.0,0.0
+CWE Flag Count,0.0,1.0,0.0,0.0
+min_seg_size_forward,20.0,12.0,20.0,0.0
+Active Mean,0.0,991.0,0.0,0.0
+Active Std,0.0,1.0,0.0,0.0
+Active Max,0.0,991.0,0.0,0.0
+Active Min,0.0,986.0,0.0,0.0
+Idle Std,0.0,1.0,0.0,0.0

@@ -1,0 +1,25 @@
+model,class,seen_in_train,train_support,test_support,precision,recall,f1
+xgboost,BENIGN,True,1205116,643557,99.3,99.91,99.61
+xgboost,Bot,True,1286,404,0.0,0.0,0.0
+xgboost,DDoS,True,86725,17872,99.92,99.63,99.77
+xgboost,DoS GoldenEye,True,1122,8932,100.0,63.68,77.81
+xgboost,Heartbleed,False,0,11,0.0,0.0,0.0
+xgboost,Infiltration,True,28,2,0.0,0.0,0.0
+xgboost,PortScan,True,55822,34997,99.99,99.74,99.87
+xgboost,SSH-Patator,True,1685,1915,100.0,48.67,65.47
+random_forest,BENIGN,True,1205116,643557,99.34,89.64,94.24
+random_forest,Bot,True,1286,404,0.0,0.0,0.0
+random_forest,DDoS,True,86725,17872,99.85,99.65,99.75
+random_forest,DoS GoldenEye,True,1122,8932,100.0,63.52,77.69
+random_forest,Heartbleed,False,0,11,0.0,0.0,0.0
+random_forest,Infiltration,True,28,2,0.0,0.0,0.0
+random_forest,PortScan,True,55822,34997,99.99,99.73,99.86
+random_forest,SSH-Patator,True,1685,1915,10.39,67.36,18.0
+hybrid,BENIGN,True,1205116,643557,99.29,99.9,99.59
+hybrid,Bot,True,1286,404,0.0,0.0,0.0
+hybrid,DDoS,True,86725,17872,99.9,99.64,99.77
+hybrid,DoS GoldenEye,True,1122,8932,100.0,63.73,77.84
+hybrid,Heartbleed,False,0,11,0.0,0.0,0.0
+hybrid,Infiltration,True,28,2,0.0,0.0,0.0
+hybrid,PortScan,True,55822,34997,99.99,99.74,99.86
+hybrid,SSH-Patator,True,1685,1915,100.0,48.67,65.47

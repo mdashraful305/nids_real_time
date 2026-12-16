@@ -1,0 +1,379 @@
+window_idx,window_start_utc,phase,attack_type,gt_family,replicate,win_gt_label,n_flows,attacker_flows,v1_r1_hybrid_argmax_w,v1_suri_default_alerts,v1_r3_verdict,v1_r3_lat_ms,v2_r1_ml_argmax_w,v2_r1_ml_primary_w,guard_approachB_w,guard_label,v2_r1_primary_plus_guard_w,v2_suri_raw_alerts,v2_suri_threat_alerts,v2_r3_verdict,v2_r3_attack_type,v2_r3_conf,v2_r3_lat_ms,v2_r3_locked_gated(Role1_cal_gated),v2_r3_guard_combined_gated
+0,2026-12-09T11:11:53+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,10,0,0,422,suspicious,1613.4,0,0,0,,0,0,0,suspicious,PortScan,85,1912.9,0,0
+1,2026-12-09T11:12:13+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,6,0,0,104,suspicious,1322.2,0,0,0,,0,0,0,suspicious,PortScan,85,1515.9,0,0
+2,2026-12-09T11:12:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,8,0,0,359,suspicious,1322.3,0,0,0,,0,0,0,suspicious,PortScan,85,1811.4,0,0
+3,2026-12-09T11:12:53+00:00,Benign_Pre,Benign_Pre,Benign,1,benign,16,0,0,528,suspicious,1117.0,0,0,0,,0,0,0,suspicious,PortScan,85,1806.5,0,0
+4,2026-12-09T11:13:13+00:00,Benign_Pre,Benign_Pre,Benign,1,benign,13,0,0,271,suspicious,1318.1,0,0,0,,0,0,0,suspicious,PortScan,85,1302.5,0,0
+5,2026-12-09T11:13:33+00:00,Benign_Pre,Benign_Pre,Benign,1,benign,16,0,0,263,suspicious,1174.3,0,0,0,,0,0,0,suspicious,PortScan,85,1189.7,0,0
+6,2026-12-09T11:13:53+00:00,Benign_Pre,Benign_Pre,Benign,1,benign,15,0,0,565,suspicious,1630.1,0,0,0,,0,0,0,suspicious,PortScan,85,1784.7,0,0
+7,2026-12-09T11:14:13+00:00,Benign_Pre,Benign_Pre,Benign,1,benign,8,0,0,134,suspicious,1322.3,0,0,0,,0,0,0,suspicious,PortScan,85,1808.9,0,0
+8,2026-12-09T11:14:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,26,0,0,177,suspicious,1268.1,0,0,0,,0,0,0,suspicious,PortScan,85,1665.3,0,0
+9,2026-12-09T11:14:53+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,attack,7,1,0,349,suspicious,1438.5,0,0,0,,0,0,0,suspicious,PortScan,85,1799.6,0,0
+10,2026-12-09T11:15:13+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,9,0,0,336,suspicious,1515.9,0,0,0,,0,0,0,suspicious,PortScan,85,1209.8,0,0
+11,2026-12-09T11:15:33+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,47,0,0,2444,suspicious,1110.5,0,0,1,Web Attack (Heuristics),1,0,0,suspicious,PortScan,85,1304.3,0,0
+12,2026-12-09T11:15:53+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,17,0,0,967,suspicious,1241.5,0,0,0,,0,0,0,suspicious,PortScan,85,1720.9,0,0
+13,2026-12-09T11:16:13+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,67,0,0,1943,suspicious,1642.0,0,0,1,Web Attack (Heuristics),1,0,0,suspicious,PortScan,85,1764.6,0,0
+14,2026-12-09T11:16:33+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,31,0,0,413,suspicious,1616.7,0,0,0,,0,0,0,suspicious,PortScan,85,1424.4,0,0
+15,2026-12-09T11:16:53+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,12,0,0,217,suspicious,1627.6,0,0,0,,0,0,0,suspicious,PortScan,85,1604.3,0,0
+16,2026-12-09T11:17:13+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,23,0,0,291,suspicious,1320.6,0,0,0,,0,0,0,suspicious,PortScan,85,2028.1,0,0
+17,2026-12-09T11:17:33+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,31,0,0,167,suspicious,1215.7,0,0,0,,0,0,0,suspicious,PortScan,90,1410.2,0,0
+18,2026-12-09T11:17:53+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,11,0,0,41,suspicious,1281.1,0,0,0,,0,0,0,suspicious,PortScan,85,1763.6,0,0
+19,2026-12-09T11:18:13+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,13,0,0,80,suspicious,1193.3,0,0,0,,0,0,0,suspicious,PortScan,95,1838.1,0,0
+20,2026-12-09T11:18:33+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,18,0,0,78,suspicious,1420.5,0,0,0,,0,0,0,suspicious,PortScan,85,1908.9,0,0
+21,2026-12-09T11:18:53+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,10,0,0,57,suspicious,1219.5,0,0,0,,0,0,0,suspicious,PortScan,85,1896.1,0,0
+22,2026-12-09T11:19:13+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,16,0,0,141,suspicious,1454.4,0,0,0,,0,0,0,suspicious,PortScan,85,1795.7,0,0
+23,2026-12-09T11:19:33+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,36,0,0,217,suspicious,1325.3,0,0,0,,0,0,0,suspicious,PortScan,85,1811.7,0,0
+24,2026-12-09T11:19:53+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,9,0,0,56,suspicious,1496.1,0,0,0,,0,0,0,suspicious,PortScan,85,1725.9,0,0
+25,2026-12-09T11:20:13+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,12,0,0,34,suspicious,1345.2,0,0,0,,0,0,0,suspicious,PortScan,85,1888.2,0,0
+26,2026-12-09T11:20:33+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,15,0,0,54,suspicious,1344.3,0,0,0,,0,0,0,suspicious,PortScan,85,1922.3,0,0
+27,2026-12-09T11:20:53+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,11,0,0,37,suspicious,1252.7,0,0,0,,0,0,0,suspicious,PortScan,85,1692.0,0,0
+28,2026-12-09T11:21:13+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,19,0,0,139,suspicious,1338.6,0,0,0,,0,0,0,suspicious,PortScan,85,1740.7,0,0
+29,2026-12-09T11:21:33+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,10,0,0,37,suspicious,1096.4,0,0,0,,0,0,0,error,Unknown,0,2555.7,0,0
+30,2026-12-09T11:21:53+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,5,0,0,23,suspicious,1303.2,0,0,0,,0,0,0,suspicious,PortScan,85,1126.6,0,0
+31,2026-12-09T11:22:13+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,18,0,0,70,suspicious,1527.5,0,0,0,,0,0,0,suspicious,PortScan,85,1500.1,0,0
+32,2026-12-09T11:22:33+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,8,0,0,35,suspicious,1116.2,0,0,0,,0,0,0,suspicious,PortScan,85,1814.4,0,0
+33,2026-12-09T11:22:53+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,5,0,0,12,suspicious,1375.2,0,0,0,,0,0,0,suspicious,PortScan,85,1664.7,0,0
+34,2026-12-09T11:23:13+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,9,0,0,54,suspicious,1723.5,0,0,0,,0,0,0,suspicious,PortScan,95,1157.3,0,0
+35,2026-12-09T11:23:33+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,35,0,0,203,suspicious,1179.0,0,0,0,,0,0,0,suspicious,PortScan,85,1731.5,0,0
+36,2026-12-09T11:23:53+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,9,0,0,20,suspicious,1431.5,0,0,0,,0,0,0,suspicious,PortScan,85,1747.8,0,0
+37,2026-12-09T11:24:13+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,12,0,0,59,suspicious,1582.4,0,0,0,,0,0,0,suspicious,PortScan,85,1294.9,0,0
+38,2026-12-09T11:24:33+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,38,0,0,235,suspicious,1320.4,0,0,0,,0,0,0,suspicious,PortScan,85,1640.3,0,0
+39,2026-12-09T11:24:53+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,2,0,0,12,suspicious,1231.3,0,0,0,,0,0,0,suspicious,PortScan,85,1912.0,0,0
+40,2026-12-09T11:25:13+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,17,0,0,65,suspicious,1083.5,0,0,0,,0,0,0,suspicious,PortScan,90,1315.4,0,0
+41,2026-12-09T11:25:33+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,13,0,0,47,suspicious,1345.1,0,0,0,,0,0,0,suspicious,PortScan,85,1409.2,0,0
+42,2026-12-09T11:25:53+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,7,0,0,19,suspicious,1416.9,0,0,0,,0,0,0,suspicious,PortScan,90,1274.7,0,0
+43,2026-12-09T11:26:13+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,10,0,0,33,suspicious,1393.8,0,0,0,,0,0,0,suspicious,PortScan,85,1826.2,0,0
+44,2026-12-09T11:26:33+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,28,0,0,110,suspicious,1327.1,0,0,0,,0,0,0,suspicious,PortScan,85,1335.7,0,0
+45,2026-12-09T11:26:53+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,9,0,0,34,suspicious,1272.8,0,0,0,,0,0,0,suspicious,PortScan,85,1575.9,0,0
+46,2026-12-09T11:27:13+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,11,0,0,105,suspicious,1117.6,0,0,0,,0,0,0,suspicious,PortScan,85,1711.3,0,0
+47,2026-12-09T11:27:33+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,attack,12,3,0,54,suspicious,1316.1,0,1,0,,1,0,0,attack,DoS,95,1216.9,1,1
+48,2026-12-09T11:27:53+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,attack,15,10,0,74,suspicious,1323.3,0,1,0,,1,0,0,attack,DoS,95,1311.9,1,1
+49,2026-12-09T11:28:13+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,attack,16,7,0,66,suspicious,2347.3,0,1,0,,1,0,0,attack,DoS,95,1311.4,1,1
+50,2026-12-09T11:28:33+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,attack,27,18,0,137,suspicious,1578.2,0,1,0,,1,0,0,attack,DoS,95,1314.3,1,1
+51,2026-12-09T11:28:53+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,attack,26,18,0,130,suspicious,1526.2,0,1,0,,1,0,0,attack,DoS,95,1262.3,1,1
+52,2026-12-09T11:29:13+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,attack,35,19,0,208,suspicious,1317.0,0,1,0,,1,0,0,attack,DoS,95,1307.8,1,1
+53,2026-12-09T11:29:33+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,attack,51,18,0,291,suspicious,1090.5,0,1,0,,1,0,0,attack,DoS,95,1515.1,1,1
+54,2026-12-09T11:29:53+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,attack,19,11,0,95,suspicious,1354.5,0,1,0,,1,0,0,attack,DoS,95,1322.8,1,1
+55,2026-12-09T11:30:13+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,13,0,0,464,suspicious,1402.8,0,0,0,,0,0,0,suspicious,PortScan,85,1588.6,0,0
+56,2026-12-09T11:30:33+00:00,Web_Slow_Probes_rep1,Web_Slow_Probes,Web Attack,1,excluded_empty_attack_phase,11,0,0,155,suspicious,1119.3,0,0,0,,0,0,0,suspicious,PortScan,85,1849.4,0,0
+57,2026-12-09T11:30:53+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,7,0,0,54,suspicious,1425.2,0,0,0,,0,0,0,suspicious,PortScan,85,1826.5,0,0
+58,2026-12-09T11:31:13+00:00,Web_Nikto_rep1,Web_Nikto,Web Attack,1,excluded_empty_attack_phase,9,0,0,411,suspicious,1218.6,0,0,0,,0,0,0,suspicious,PortScan,85,1920.6,0,0
+59,2026-12-09T11:31:33+00:00,Web_Nikto_rep1,Web_Nikto,Web Attack,1,excluded_empty_attack_phase,16,0,0,275,suspicious,1311.4,0,0,0,,0,0,0,suspicious,PortScan,85,1611.6,0,0
+60,2026-12-09T11:31:53+00:00,Web_Nikto_rep1,Web_Nikto,Web Attack,1,attack,5,1,0,16,suspicious,1319.6,0,0,0,,0,0,0,suspicious,PortScan,90,1201.6,0,0
+61,2026-12-09T11:32:13+00:00,Web_Nikto_rep1,Web_Nikto,Web Attack,1,excluded_empty_attack_phase,10,0,0,48,suspicious,1682.5,0,0,0,,0,0,0,suspicious,PortScan,85,1670.6,0,0
+62,2026-12-09T11:32:33+00:00,Web_Nikto_rep1,Web_Nikto,Web Attack,1,excluded_empty_attack_phase,13,0,0,48,suspicious,1296.0,0,0,0,,0,0,0,suspicious,PortScan,85,1146.9,0,0
+63,2026-12-09T11:32:53+00:00,Web_Nikto_rep1,Web_Nikto,Web Attack,1,excluded_empty_attack_phase,5,0,0,27,suspicious,1530.4,0,0,0,,0,0,0,suspicious,PortScan,85,1792.2,0,0
+64,2026-12-09T11:33:13+00:00,Web_Nikto_rep1,Web_Nikto,Web Attack,1,excluded_empty_attack_phase,11,0,0,86,suspicious,1413.3,0,0,0,,0,0,0,suspicious,PortScan,85,1519.7,0,0
+65,2026-12-09T11:33:33+00:00,Web_Nikto_rep1,Web_Nikto,Web Attack,1,excluded_empty_attack_phase,6,0,0,29,suspicious,1319.9,0,0,0,,0,0,0,suspicious,PortScan,85,1738.2,0,0
+66,2026-12-09T11:33:53+00:00,Web_Nikto_rep1,Web_Nikto,Web Attack,1,excluded_empty_attack_phase,7,0,0,19,suspicious,1316.4,0,0,0,,0,0,0,suspicious,PortScan,85,1833.7,0,0
+67,2026-12-09T11:34:13+00:00,Web_Nikto_rep1,Web_Nikto,Web Attack,1,excluded_empty_attack_phase,14,0,0,79,suspicious,1410.3,0,0,0,,0,0,0,suspicious,PortScan,85,1310.3,0,0
+68,2026-12-09T11:34:33+00:00,Web_Nikto_rep1,Web_Nikto,Web Attack,1,excluded_empty_attack_phase,26,0,0,164,suspicious,1526.2,0,0,0,,0,0,0,suspicious,PortScan,85,1825.0,0,0
+69,2026-12-09T11:34:53+00:00,Web_Nikto_rep1,Web_Nikto,Web Attack,1,attack,119,117,0,3909,suspicious,1215.1,0,0,1,Web Attack (Heuristics),1,9,6,attack,DoS,95,1304.6,0,1
+70,2026-12-09T11:35:13+00:00,Web_Nikto_rep1,Web_Nikto,Web Attack,1,attack,56,43,0,3107,suspicious,1323.5,0,0,1,Web Attack (Heuristics),1,2,1,attack,Web Attack,95,2018.9,0,1
+71,2026-12-09T11:35:33+00:00,Web_Nikto_rep1,Web_Nikto,Web Attack,1,excluded_empty_attack_phase,13,0,0,314,suspicious,1213.1,0,0,0,,0,0,0,suspicious,PortScan,85,1915.5,0,0
+72,2026-12-09T11:35:53+00:00,Web_Nikto_rep1,Web_Nikto,Web Attack,1,excluded_empty_attack_phase,6,0,0,115,suspicious,1741.1,0,0,0,,0,0,0,suspicious,PortScan,90,1826.0,0,0
+73,2026-12-09T11:36:13+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,6,0,0,125,suspicious,1414.6,0,0,0,,0,0,0,suspicious,PortScan,90,1202.7,0,0
+74,2026-12-09T11:36:33+00:00,PortScan_SYN_rep1,PortScan_SYN,PortScan,1,excluded_empty_attack_phase,9,0,0,367,suspicious,1180.1,0,0,0,,0,0,0,suspicious,PortScan,85,1847.2,0,0
+75,2026-12-09T11:36:53+00:00,PortScan_SYN_rep1,PortScan_SYN,PortScan,1,excluded_empty_attack_phase,3,0,0,98,suspicious,1343.8,0,0,0,,0,0,0,suspicious,PortScan,85,1730.0,0,0
+76,2026-12-09T11:37:13+00:00,PortScan_SYN_rep1,PortScan_SYN,PortScan,1,excluded_empty_attack_phase,8,0,0,37,suspicious,1519.5,0,0,0,,0,0,0,suspicious,PortScan,85,1490.2,0,0
+77,2026-12-09T11:37:33+00:00,PortScan_SYN_rep1,PortScan_SYN,PortScan,1,excluded_empty_attack_phase,6,0,0,53,suspicious,1077.8,0,0,0,,0,0,0,suspicious,PortScan,85,1822.6,0,0
+78,2026-12-09T11:37:53+00:00,PortScan_SYN_rep1,PortScan_SYN,PortScan,1,excluded_empty_attack_phase,7,0,0,18,suspicious,1238.5,0,0,0,,0,0,0,suspicious,PortScan,85,1350.2,0,0
+79,2026-12-09T11:38:13+00:00,PortScan_SYN_rep1,PortScan_SYN,PortScan,1,excluded_empty_attack_phase,5,0,0,37,suspicious,1328.1,0,0,0,,0,0,0,suspicious,PortScan,85,1589.2,0,0
+80,2026-12-09T11:38:33+00:00,PortScan_SYN_rep1,PortScan_SYN,PortScan,1,attack,7013,7000,0,75,suspicious,1117.9,0,0,1,PortScan (Heuristics),1,0,0,suspicious,PortScan,85,1561.4,0,0
+81,2026-12-09T11:38:53+00:00,PortScan_SYN_rep1,PortScan_SYN,PortScan,1,attack,7342,7337,0,51,suspicious,1186.7,0,0,1,PortScan (Heuristics),1,0,0,suspicious,PortScan,90,1716.6,0,0
+82,2026-12-09T11:39:13+00:00,PortScan_SYN_rep1,PortScan_SYN,PortScan,1,attack,7720,7663,0,441,suspicious,1351.5,0,0,1,PortScan (Heuristics),1,0,0,suspicious,PortScan,85,1680.4,0,0
+83,2026-12-09T11:39:33+00:00,PortScan_SYN_rep1,PortScan_SYN,PortScan,1,excluded_empty_attack_phase,22,0,0,187,suspicious,1173.7,0,0,0,,0,0,0,suspicious,PortScan,85,1367.2,0,0
+84,2026-12-09T11:39:53+00:00,PortScan_SYN_rep1,PortScan_SYN,PortScan,1,excluded_empty_attack_phase,8,0,0,26,suspicious,1435.2,0,0,0,,0,0,0,suspicious,PortScan,85,1887.6,0,0
+85,2026-12-09T11:40:13+00:00,PortScan_SYN_rep1,PortScan_SYN,PortScan,1,excluded_empty_attack_phase,16,0,0,66,suspicious,1612.5,0,0,0,,0,0,0,suspicious,PortScan,85,1818.7,0,0
+86,2026-12-09T11:40:33+00:00,PortScan_SYN_rep1,PortScan_SYN,PortScan,1,excluded_empty_attack_phase,14,0,0,173,suspicious,1412.9,0,0,0,,0,0,0,suspicious,PortScan,85,1608.5,0,0
+87,2026-12-09T11:40:53+00:00,PortScan_SYN_rep1,PortScan_SYN,PortScan,1,excluded_empty_attack_phase,10,0,0,282,suspicious,1181.1,0,0,0,,0,0,0,suspicious,PortScan,85,1722.6,0,0
+88,2026-12-09T11:41:13+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,10,0,0,60,suspicious,1426.9,0,0,0,,0,0,0,error,Unknown,0,2250.8,0,0
+89,2026-12-09T11:41:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,14,0,0,253,suspicious,1425.0,0,0,0,,0,0,0,suspicious,PortScan,85,1620.9,0,0
+90,2026-12-09T11:41:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,7,0,0,280,suspicious,1415.4,0,0,0,,0,0,0,suspicious,PortScan,85,1614.6,0,0
+91,2026-12-09T11:42:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,11,0,0,38,suspicious,1403.0,0,0,0,,0,0,0,suspicious,PortScan,85,1438.9,0,0
+92,2026-12-09T11:42:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,5,0,0,32,suspicious,1100.7,0,0,0,,0,0,0,suspicious,PortScan,85,1926.6,0,0
+93,2026-12-09T11:42:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,6,0,0,12,suspicious,1238.1,0,0,0,,0,0,0,suspicious,PortScan,85,1632.4,0,0
+94,2026-12-09T11:43:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,5,0,0,30,suspicious,1477.4,0,0,0,,0,0,0,suspicious,PortScan,85,2455.0,0,0
+95,2026-12-09T11:43:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,19,0,0,146,suspicious,1423.8,0,0,0,,0,0,0,suspicious,PortScan,85,2129.1,0,0
+96,2026-12-09T11:43:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,9,0,0,20,suspicious,1427.7,0,0,0,,0,0,0,suspicious,PortScan,85,1312.8,0,0
+97,2026-12-09T11:44:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,8,0,0,50,suspicious,1166.0,0,0,0,,0,0,0,suspicious,PortScan,85,1110.4,0,0
+98,2026-12-09T11:44:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,10,0,0,40,suspicious,1389.0,0,0,0,,0,0,0,suspicious,PortScan,85,1261.2,0,0
+99,2026-12-09T11:44:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,17,0,0,139,suspicious,1325.0,0,0,0,,0,0,0,suspicious,PortScan,85,1747.7,0,0
+100,2026-12-09T11:45:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,12,0,0,85,suspicious,1425.0,0,0,0,,0,0,0,suspicious,PortScan,85,1824.6,0,0
+101,2026-12-09T11:45:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,13,0,0,40,suspicious,1208.2,0,0,0,,0,0,0,suspicious,PortScan,85,1720.0,0,0
+102,2026-12-09T11:45:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,4,0,0,12,suspicious,1472.5,0,0,0,,0,0,0,suspicious,PortScan,85,1817.3,0,0
+103,2026-12-09T11:46:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,8,0,0,25,suspicious,1112.0,0,0,0,,0,0,0,suspicious,PortScan,85,1867.1,0,0
+104,2026-12-09T11:46:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,9,0,0,30,suspicious,1349.4,0,0,0,,0,0,0,suspicious,PortScan,85,1788.2,0,0
+105,2026-12-09T11:46:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,5,0,0,13,suspicious,1358.7,0,0,0,,0,0,0,suspicious,PortScan,85,1870.3,0,0
+106,2026-12-09T11:47:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,5,0,0,42,suspicious,1318.2,0,0,0,,0,0,0,suspicious,PortScan,85,2653.9,0,0
+107,2026-12-09T11:47:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,14,0,0,95,suspicious,1416.8,0,0,0,,0,0,0,suspicious,PortScan,85,1828.6,0,0
+108,2026-12-09T11:47:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,6,0,0,17,suspicious,1321.3,0,0,0,,0,0,0,suspicious,PortScan,85,1718.1,0,0
+109,2026-12-09T11:48:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,10,0,0,32,suspicious,1417.7,0,0,0,,0,0,0,suspicious,PortScan,85,1729.8,0,0
+110,2026-12-09T11:48:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,8,0,0,37,suspicious,1075.6,0,0,0,,0,0,0,suspicious,PortScan,85,1648.3,0,0
+111,2026-12-09T11:48:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,4,0,0,14,suspicious,1342.2,0,0,0,,0,0,0,suspicious,PortScan,85,1603.5,0,0
+112,2026-12-09T11:49:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,16,0,0,118,suspicious,1151.4,0,0,0,,0,0,0,suspicious,PortScan,85,1399.3,0,0
+113,2026-12-09T11:49:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,23,0,0,148,suspicious,1425.2,0,0,0,,0,0,0,suspicious,PortScan,85,1780.6,0,0
+114,2026-12-09T11:49:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,6,0,0,13,suspicious,1514.0,0,0,0,,0,0,0,suspicious,PortScan,85,1423.0,0,0
+115,2026-12-09T11:50:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,9,0,0,28,suspicious,1344.9,0,0,0,,0,0,0,suspicious,PortScan,85,1614.7,0,0
+116,2026-12-09T11:50:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,10,0,0,37,suspicious,1119.5,0,0,0,,0,0,0,suspicious,PortScan,85,2710.7,0,0
+117,2026-12-09T11:50:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,1,0,0,6,suspicious,1119.8,0,0,0,,0,0,0,suspicious,PortScan,85,1621.5,0,0
+118,2026-12-09T11:51:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,9,0,0,73,suspicious,1397.9,0,0,0,,0,0,0,suspicious,PortScan,85,1738.7,0,0
+119,2026-12-09T11:51:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,11,0,0,26,suspicious,1219.5,0,0,0,,0,0,0,suspicious,PortScan,85,1829.0,0,0
+120,2026-12-09T11:51:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,4,0,0,13,suspicious,1405.3,0,0,0,,0,0,0,suspicious,PortScan,85,1735.8,0,0
+121,2026-12-09T11:52:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,7,0,0,29,suspicious,1116.9,0,0,0,,0,0,0,suspicious,PortScan,90,1306.5,0,0
+122,2026-12-09T11:52:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,5,0,0,18,suspicious,1425.4,0,0,0,,0,0,0,suspicious,PortScan,85,1828.6,0,0
+123,2026-12-09T11:52:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,3,0,0,11,suspicious,1210.9,0,0,0,,0,0,0,suspicious,PortScan,85,1211.3,0,0
+124,2026-12-09T11:53:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,5,0,0,49,suspicious,1363.2,0,0,0,,0,0,0,suspicious,PortScan,85,1520.6,0,0
+125,2026-12-09T11:53:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,10,0,0,38,suspicious,1559.6,0,0,0,,0,0,0,suspicious,PortScan,85,1647.8,0,0
+126,2026-12-09T11:53:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,5,0,0,15,suspicious,1083.2,0,0,0,,0,0,0,suspicious,PortScan,85,1930.4,0,0
+127,2026-12-09T11:54:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,11,0,0,53,suspicious,1211.8,0,0,0,,0,0,0,suspicious,PortScan,85,1335.7,0,0
+128,2026-12-09T11:54:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,23,0,0,159,suspicious,1307.1,0,0,0,,0,0,0,suspicious,PortScan,90,2122.3,0,0
+129,2026-12-09T11:54:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,8,0,0,16,suspicious,1194.3,0,0,0,,0,0,0,suspicious,PortScan,85,1736.6,0,0
+130,2026-12-09T11:55:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,8,0,0,37,suspicious,1127.8,0,0,0,,0,0,0,error,Unknown,0,2159.0,0,0
+131,2026-12-09T11:55:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,14,0,0,55,suspicious,1515.7,0,0,0,,0,0,0,suspicious,PortScan,85,1435.5,0,0
+132,2026-12-09T11:55:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,5,0,0,13,suspicious,1117.3,0,0,0,,0,0,0,suspicious,PortScan,85,1721.4,0,0
+133,2026-12-09T11:56:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,10,0,0,31,suspicious,1424.7,0,0,0,,0,0,0,suspicious,PortScan,85,1724.4,0,0
+134,2026-12-09T11:56:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,25,0,0,124,suspicious,2141.3,0,0,0,,0,0,0,suspicious,PortScan,85,1109.3,0,0
+135,2026-12-09T11:56:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,8,0,0,20,suspicious,1305.2,0,0,0,,0,0,0,suspicious,PortScan,85,1226.3,0,0
+136,2026-12-09T11:57:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,12,0,0,101,suspicious,1093.3,0,0,0,,0,0,0,suspicious,PortScan,85,1718.0,0,0
+137,2026-12-09T11:57:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,14,0,0,44,suspicious,1432.4,0,0,0,,0,0,0,suspicious,PortScan,85,1928.2,0,0
+138,2026-12-09T11:57:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,4,0,0,10,suspicious,1554.5,0,0,0,,0,0,0,suspicious,PortScan,85,1664.3,0,0
+139,2026-12-09T11:58:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,10,0,0,48,suspicious,1527.1,0,0,0,,0,0,0,suspicious,PortScan,85,1388.6,0,0
+140,2026-12-09T11:58:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,5,0,0,15,suspicious,1342.3,0,0,0,,0,0,0,suspicious,PortScan,85,1800.9,0,0
+141,2026-12-09T11:58:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,8,0,0,22,suspicious,1176.2,0,0,0,,0,0,0,suspicious,PortScan,85,1328.1,0,0
+142,2026-12-09T11:59:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,16,0,0,117,suspicious,1365.6,0,0,0,,0,0,0,suspicious,PortScan,85,1361.8,0,0
+143,2026-12-09T11:59:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,47,0,0,82,suspicious,1302.0,0,0,0,,0,0,0,suspicious,PortScan,85,1934.8,0,0
+144,2026-12-09T11:59:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,80,0,0,82,suspicious,1536.7,0,0,0,,0,0,0,suspicious,PortScan,85,1598.5,0,0
+145,2026-12-09T12:00:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,91,0,0,115,suspicious,1397.9,0,0,0,,0,0,0,suspicious,PortScan,85,1716.0,0,0
+146,2026-12-09T12:00:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,88,0,0,110,suspicious,1407.5,0,0,0,,0,0,0,suspicious,PortScan,85,1655.3,0,0
+147,2026-12-09T12:00:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,107,0,0,123,suspicious,1482.8,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1295.5,0,0
+148,2026-12-09T12:01:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,128,0,0,142,suspicious,1408.3,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1760.4,0,0
+149,2026-12-09T12:01:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,136,0,0,139,suspicious,1583.0,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,2069.5,0,0
+150,2026-12-09T12:01:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,92,0,0,98,suspicious,1420.0,0,0,0,,0,0,0,suspicious,PortScan,85,1626.3,0,0
+151,2026-12-09T12:02:13+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,50,0,0,166,suspicious,1406.4,0,0,0,,0,0,0,suspicious,PortScan,85,1394.4,0,0
+152,2026-12-09T12:02:33+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,22,0,0,351,suspicious,1212.7,0,0,0,,0,0,0,suspicious,PortScan,85,2011.8,0,0
+153,2026-12-09T12:02:53+00:00,PortScan_Service_rep1,PortScan_Service,PortScan,1,excluded_empty_attack_phase,6,0,0,95,suspicious,1128.8,0,0,0,,0,0,0,suspicious,PortScan,85,1693.3,0,0
+154,2026-12-09T12:03:13+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,10,0,0,55,suspicious,1305.7,0,0,0,,0,0,0,suspicious,PortScan,85,1812.4,0,0
+155,2026-12-09T12:03:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,30,0,0,630,suspicious,1415.3,0,0,0,,0,0,0,suspicious,PortScan,85,1736.4,0,0
+156,2026-12-09T12:03:53+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,10,0,0,338,suspicious,1419.5,0,0,0,,0,0,0,suspicious,PortScan,85,1309.6,0,0
+157,2026-12-09T12:04:13+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,9,0,0,157,suspicious,1389.2,0,0,0,,0,0,0,suspicious,PortScan,85,1444.4,0,0
+158,2026-12-09T12:04:33+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,45,0,0,97,suspicious,1458.7,0,0,0,,0,0,0,suspicious,PortScan,85,1769.2,0,0
+159,2026-12-09T12:04:53+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,82,0,0,107,suspicious,1323.2,0,0,0,,0,0,0,suspicious,PortScan,85,1925.8,0,0
+160,2026-12-09T12:05:13+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,92,0,0,134,suspicious,1138.3,0,0,0,,0,0,0,suspicious,PortScan,85,1420.4,0,0
+161,2026-12-09T12:05:33+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,99,0,0,140,suspicious,1613.0,0,0,0,,0,0,0,suspicious,PortScan,85,1895.8,0,0
+162,2026-12-09T12:05:53+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,attack,86,1,0,89,suspicious,1403.0,0,0,0,,0,0,0,suspicious,PortScan,85,1734.4,0,0
+163,2026-12-09T12:06:13+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,93,0,0,107,suspicious,1509.9,0,0,0,,0,0,0,suspicious,PortScan,85,1611.2,0,0
+164,2026-12-09T12:06:33+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,61,0,0,154,suspicious,1326.6,0,0,0,,0,0,0,suspicious,PortScan,85,1599.1,0,0
+165,2026-12-09T12:06:53+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,14,0,0,83,suspicious,1425.9,0,0,0,,0,0,0,suspicious,PortScan,85,1382.2,0,0
+166,2026-12-09T12:07:13+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,14,0,0,50,suspicious,1424.2,0,0,0,,0,0,0,suspicious,PortScan,85,1913.0,0,0
+167,2026-12-09T12:07:33+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,4,0,0,14,suspicious,1413.5,0,0,0,,0,0,0,suspicious,PortScan,85,1722.9,0,0
+168,2026-12-09T12:07:53+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,6,0,0,12,suspicious,1730.1,0,0,0,,0,0,0,suspicious,PortScan,85,1810.4,0,0
+169,2026-12-09T12:08:13+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,6,0,0,44,suspicious,1295.8,0,0,0,,0,0,0,suspicious,PortScan,95,1825.8,0,0
+170,2026-12-09T12:08:33+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,11,0,0,42,suspicious,1207.4,0,0,0,,0,0,0,suspicious,PortScan,85,1608.4,0,0
+171,2026-12-09T12:08:53+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,9,0,0,20,suspicious,1220.5,0,0,0,,0,0,0,suspicious,PortScan,85,1313.2,0,0
+172,2026-12-09T12:09:13+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,23,0,0,49,suspicious,2535.4,0,0,0,,0,0,0,suspicious,PortScan,85,1635.5,0,0
+173,2026-12-09T12:09:33+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,104,0,0,109,suspicious,1413.1,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1503.2,0,0
+174,2026-12-09T12:09:53+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,154,0,0,165,suspicious,1376.6,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1769.3,0,0
+175,2026-12-09T12:10:13+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,154,0,0,165,suspicious,1431.8,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,2021.5,0,0
+176,2026-12-09T12:10:33+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,75,0,0,319,suspicious,1267.8,0,0,0,,0,0,0,suspicious,PortScan,85,1993.9,0,0
+177,2026-12-09T12:10:53+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,8,0,0,25,suspicious,1357.4,0,0,0,,0,0,0,suspicious,PortScan,90,1248.0,0,0
+178,2026-12-09T12:11:13+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,15,0,0,43,suspicious,1353.5,0,0,0,,0,0,0,suspicious,PortScan,85,1372.4,0,0
+179,2026-12-09T12:11:33+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,21,0,0,78,suspicious,1414.9,0,0,0,,0,0,0,suspicious,PortScan,85,1899.3,0,0
+180,2026-12-09T12:11:53+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,11,0,0,638,suspicious,1369.1,0,0,0,,0,0,0,suspicious,PortScan,85,1728.1,0,0
+181,2026-12-09T12:12:13+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,15,0,0,330,suspicious,2244.8,0,0,0,,0,0,0,suspicious,PortScan,85,1765.4,0,0
+182,2026-12-09T12:12:33+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,12,0,0,160,suspicious,2500.5,0,0,0,,0,0,0,suspicious,PortScan,85,1335.1,0,0
+183,2026-12-09T12:12:53+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,12,0,0,33,suspicious,1519.1,0,0,0,,0,0,0,suspicious,PortScan,85,1723.7,0,0
+184,2026-12-09T12:13:13+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,8,0,0,43,suspicious,1425.3,0,0,0,,0,0,0,suspicious,PortScan,95,1416.2,0,0
+185,2026-12-09T12:13:33+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,8,0,0,22,suspicious,1353.4,0,0,0,,0,0,0,suspicious,PortScan,85,1276.1,0,0
+186,2026-12-09T12:13:53+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,8,0,0,11,suspicious,1370.0,0,0,0,,0,0,0,suspicious,PortScan,85,1861.2,0,0
+187,2026-12-09T12:14:13+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,11,0,0,32,suspicious,1321.4,0,0,0,,0,0,0,suspicious,PortScan,85,1708.3,0,0
+188,2026-12-09T12:14:33+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,48,0,0,220,suspicious,1258.6,0,0,0,,0,0,0,suspicious,PortScan,85,1707.8,0,0
+189,2026-12-09T12:14:53+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,9,0,0,100,suspicious,1308.9,0,0,0,,0,0,0,suspicious,PortScan,85,1585.3,0,0
+190,2026-12-09T12:15:13+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,9,0,0,28,suspicious,1319.7,0,0,0,,0,0,0,suspicious,PortScan,85,1737.6,0,0
+191,2026-12-09T12:15:33+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,9,0,0,18,suspicious,1352.6,0,0,0,,0,0,0,suspicious,PortScan,90,1192.8,0,0
+192,2026-12-09T12:15:53+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,9,0,0,15,suspicious,1311.1,0,0,0,,0,0,0,suspicious,PortScan,95,1795.3,0,0
+193,2026-12-09T12:16:13+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,7,0,0,21,suspicious,1426.7,0,0,0,,0,0,0,suspicious,PortScan,85,1413.9,0,0
+194,2026-12-09T12:16:33+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,10,0,0,29,suspicious,1407.8,0,0,0,,0,0,0,suspicious,PortScan,85,1808.3,0,0
+195,2026-12-09T12:16:53+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,11,0,0,12,suspicious,1312.7,0,0,0,,0,0,0,suspicious,PortScan,85,1614.6,0,0
+196,2026-12-09T12:17:13+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,24,0,0,39,suspicious,1423.3,0,0,0,,0,0,0,suspicious,PortScan,85,1910.7,0,0
+197,2026-12-09T12:17:33+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,52,0,0,57,suspicious,1344.3,0,0,0,,0,0,0,suspicious,PortScan,85,1693.6,0,0
+198,2026-12-09T12:17:53+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,46,0,0,57,suspicious,1189.1,0,0,0,,0,0,0,suspicious,PortScan,85,1241.9,0,0
+199,2026-12-09T12:18:13+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,56,0,0,63,suspicious,1212.5,0,0,0,,0,0,0,suspicious,PortScan,85,1719.9,0,0
+200,2026-12-09T12:18:33+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,22,0,0,82,suspicious,1330.4,0,0,0,,0,0,0,suspicious,PortScan,85,1618.0,0,0
+201,2026-12-09T12:18:53+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,6,0,0,7,suspicious,1329.7,0,0,0,,0,0,0,suspicious,PortScan,85,1684.5,0,0
+202,2026-12-09T12:19:13+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,attack,23,5,0,190,suspicious,2551.8,0,1,0,,1,0,0,attack,DoS,95,1495.5,1,1
+203,2026-12-09T12:19:33+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,attack,33,4,0,190,suspicious,1184.4,0,0,0,,0,0,0,suspicious,PortScan,85,1554.1,0,0
+204,2026-12-09T12:19:53+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,8,0,0,21,suspicious,1539.6,0,0,0,,0,0,0,suspicious,PortScan,85,1255.2,0,0
+205,2026-12-09T12:20:13+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,attack,71,63,0,395,suspicious,1527.3,0,0,1,Brute Force (Heuristics),1,53,0,suspicious,PortScan,85,1715.3,0,0
+206,2026-12-09T12:20:33+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,13,0,0,38,suspicious,1432.4,0,1,0,,1,0,0,attack,DoS,95,1398.4,1,1
+207,2026-12-09T12:20:53+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,7,0,0,107,suspicious,1396.1,0,0,0,,0,0,0,suspicious,PortScan,85,1712.0,0,0
+208,2026-12-09T12:21:13+00:00,BruteForce_SSH_POP3_rep1,BruteForce_SSH_POP3,Brute Force,1,excluded_empty_attack_phase,17,0,0,148,suspicious,1557.0,0,0,0,,0,0,0,suspicious,PortScan,85,1644.5,0,0
+209,2026-12-09T12:21:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,24,0,0,25,suspicious,1227.5,0,0,0,,0,0,0,suspicious,PortScan,85,1660.1,0,0
+210,2026-12-09T12:21:53+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,30,0,0,39,suspicious,1310.3,0,0,0,,0,0,0,suspicious,PortScan,85,1821.5,0,0
+211,2026-12-09T12:22:13+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,27,0,0,203,suspicious,1411.7,0,0,0,,0,0,0,suspicious,PortScan,85,1403.1,0,0
+212,2026-12-09T12:22:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,5,0,0,259,suspicious,1425.1,0,0,0,,0,0,0,suspicious,PortScan,85,1718.4,0,0
+213,2026-12-09T12:22:53+00:00,DoS_SYN_Flood_rep1,DoS_SYN_Flood,DoS,1,excluded_empty_attack_phase,8,0,0,174,suspicious,1312.1,0,0,0,,0,0,0,suspicious,PortScan,85,1208.1,0,0
+214,2026-12-09T12:23:13+00:00,DoS_SYN_Flood_rep1,DoS_SYN_Flood,DoS,1,excluded_empty_attack_phase,5,0,0,80,suspicious,1307.0,0,0,0,,0,0,0,suspicious,PortScan,85,1720.6,0,0
+215,2026-12-09T12:23:33+00:00,DoS_SYN_Flood_rep1,DoS_SYN_Flood,DoS,1,excluded_empty_attack_phase,31,0,0,166,suspicious,1395.2,0,0,0,,0,0,0,suspicious,PortScan,85,1712.0,0,0
+216,2026-12-09T12:23:53+00:00,DoS_SYN_Flood_rep1,DoS_SYN_Flood,DoS,1,attack,5711,5705,0,5722,suspicious,1719.9,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,95,1404.5,0,0
+217,2026-12-09T12:24:13+00:00,DoS_SYN_Flood_rep1,DoS_SYN_Flood,DoS,1,attack,15976,15968,0,16009,suspicious,1513.7,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1836.3,0,0
+218,2026-12-09T12:24:33+00:00,DoS_SYN_Flood_rep1,DoS_SYN_Flood,DoS,1,attack,16076,16032,0,16083,suspicious,1383.3,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,2039.4,0,0
+219,2026-12-09T12:24:53+00:00,DoS_SYN_Flood_rep1,DoS_SYN_Flood,DoS,1,attack,2345,2262,0,2356,suspicious,1409.8,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1728.8,0,0
+220,2026-12-09T12:25:13+00:00,DoS_SYN_Flood_rep1,DoS_SYN_Flood,DoS,1,excluded_empty_attack_phase,101,0,0,116,suspicious,1322.4,0,0,0,,0,0,0,suspicious,PortScan,85,1824.3,0,0
+221,2026-12-09T12:25:33+00:00,DoS_SYN_Flood_rep1,DoS_SYN_Flood,DoS,1,excluded_empty_attack_phase,93,0,0,169,suspicious,1398.8,0,0,0,,0,0,0,suspicious,PortScan,85,1423.8,0,0
+222,2026-12-09T12:25:53+00:00,DoS_SYN_Flood_rep1,DoS_SYN_Flood,DoS,1,excluded_empty_attack_phase,106,0,0,112,suspicious,1393.1,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1620.0,0,0
+223,2026-12-09T12:26:13+00:00,DoS_SYN_Flood_rep1,DoS_SYN_Flood,DoS,1,excluded_empty_attack_phase,110,0,0,121,suspicious,1423.2,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1732.0,0,0
+224,2026-12-09T12:26:33+00:00,DoS_SYN_Flood_rep1,DoS_SYN_Flood,DoS,1,excluded_empty_attack_phase,116,0,0,116,suspicious,1514.8,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1823.8,0,0
+225,2026-12-09T12:26:53+00:00,DoS_SYN_Flood_rep1,DoS_SYN_Flood,DoS,1,excluded_empty_attack_phase,82,0,0,81,suspicious,1314.8,0,0,0,,0,0,0,suspicious,PortScan,85,1823.2,0,0
+226,2026-12-09T12:27:13+00:00,DoS_SYN_Flood_rep1,DoS_SYN_Flood,DoS,1,excluded_empty_attack_phase,87,0,0,151,suspicious,1554.8,0,0,0,,0,0,0,suspicious,PortScan,85,1405.7,0,0
+227,2026-12-09T12:27:33+00:00,DoS_SYN_Flood_rep1,DoS_SYN_Flood,DoS,1,excluded_empty_attack_phase,17,0,0,287,suspicious,1120.4,0,1,0,,1,0,0,attack,DoS,95,1269.4,1,1
+228,2026-12-09T12:27:53+00:00,DoS_SYN_Flood_rep1,DoS_SYN_Flood,DoS,1,excluded_empty_attack_phase,39,0,0,707,suspicious,1423.5,0,0,0,,0,0,0,suspicious,PortScan,85,1813.8,0,0
+229,2026-12-09T12:28:13+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,33,0,0,221,suspicious,1514.4,0,0,1,Web Attack (Heuristics),1,0,0,suspicious,PortScan,85,1918.3,0,0
+230,2026-12-09T12:28:33+00:00,Web_Slow_Probes_rep2,Web_Slow_Probes,Web Attack,2,excluded_empty_attack_phase,18,0,0,600,suspicious,1319.7,0,0,0,,0,0,0,suspicious,PortScan,85,1911.4,0,0
+231,2026-12-09T12:28:53+00:00,Web_Slow_Probes_rep2,Web_Slow_Probes,Web Attack,2,excluded_empty_attack_phase,20,0,0,156,suspicious,1492.1,0,0,0,,0,0,0,suspicious,PortScan,85,1829.3,0,0
+232,2026-12-09T12:29:13+00:00,Web_Slow_Probes_rep2,Web_Slow_Probes,Web Attack,2,excluded_empty_attack_phase,17,0,0,100,suspicious,1411.3,0,0,0,,0,0,0,suspicious,PortScan,95,1720.9,0,0
+233,2026-12-09T12:29:33+00:00,Web_Slow_Probes_rep2,Web_Slow_Probes,Web Attack,2,attack,57,11,0,120,suspicious,1309.3,0,1,0,,1,0,0,attack,DoS,95,1309.0,1,1
+234,2026-12-09T12:29:53+00:00,Web_Slow_Probes_rep2,Web_Slow_Probes,Web Attack,2,attack,105,18,0,191,suspicious,1342.6,0,1,0,,1,0,0,attack,DoS,95,1275.4,1,1
+235,2026-12-09T12:30:13+00:00,Web_Slow_Probes_rep2,Web_Slow_Probes,Web Attack,2,attack,106,18,0,188,suspicious,1351.7,0,1,0,,1,0,0,attack,DoS,95,1253.4,1,1
+236,2026-12-09T12:30:33+00:00,Web_Slow_Probes_rep2,Web_Slow_Probes,Web Attack,2,attack,90,19,0,232,suspicious,1218.2,0,1,0,,1,0,0,attack,DoS,90,1510.0,1,1
+237,2026-12-09T12:30:53+00:00,Web_Slow_Probes_rep2,Web_Slow_Probes,Web Attack,2,attack,25,18,0,131,suspicious,1197.0,0,1,0,,1,0,0,attack,DoS,95,1225.3,1,1
+238,2026-12-09T12:31:13+00:00,Web_Slow_Probes_rep2,Web_Slow_Probes,Web Attack,2,attack,19,7,0,365,suspicious,1451.0,0,1,0,,1,0,0,attack,DoS,95,1278.2,1,1
+239,2026-12-09T12:31:33+00:00,Web_Slow_Probes_rep2,Web_Slow_Probes,Web Attack,2,excluded_empty_attack_phase,8,0,0,310,suspicious,1411.4,0,0,0,,0,0,0,suspicious,PortScan,85,1717.1,0,0
+240,2026-12-09T12:31:53+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,5,0,0,68,suspicious,1350.2,0,0,0,,0,0,0,suspicious,PortScan,85,1142.2,0,0
+241,2026-12-09T12:32:13+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,11,0,0,435,suspicious,1143.8,0,0,0,,0,0,0,suspicious,PortScan,90,1845.5,0,0
+242,2026-12-09T12:32:33+00:00,Web_Nikto_rep2,Web_Nikto,Web Attack,2,excluded_empty_attack_phase,4,0,0,258,suspicious,1503.7,0,0,0,,0,0,0,suspicious,PortScan,85,1094.9,0,0
+243,2026-12-09T12:32:53+00:00,Web_Nikto_rep2,Web_Nikto,Web Attack,2,excluded_empty_attack_phase,20,0,0,72,suspicious,1422.5,0,0,0,,0,0,0,suspicious,PortScan,85,1705.2,0,0
+244,2026-12-09T12:33:13+00:00,Web_Nikto_rep2,Web_Nikto,Web Attack,2,excluded_empty_attack_phase,32,0,0,118,suspicious,1512.3,0,0,0,,0,0,0,suspicious,PortScan,90,1304.4,0,0
+245,2026-12-09T12:33:33+00:00,Web_Nikto_rep2,Web_Nikto,Web Attack,2,excluded_empty_attack_phase,79,0,0,86,suspicious,1396.3,0,0,0,,0,0,0,suspicious,PortScan,85,1224.9,0,0
+246,2026-12-09T12:33:53+00:00,Web_Nikto_rep2,Web_Nikto,Web Attack,2,attack,184,113,0,3518,suspicious,1526.8,0,0,1,Web Attack (Heuristics),1,8,5,attack,DoS,95,1187.3,0,1
+247,2026-12-09T12:34:13+00:00,Web_Nikto_rep2,Web_Nikto,Web Attack,2,attack,137,47,0,3610,suspicious,1337.0,0,0,1,Web Attack (Heuristics),1,3,2,attack,Brute Force,95,1791.7,0,1
+248,2026-12-09T12:34:33+00:00,Web_Nikto_rep2,Web_Nikto,Web Attack,2,excluded_empty_attack_phase,111,0,0,118,suspicious,1314.3,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1805.3,0,0
+249,2026-12-09T12:34:53+00:00,Web_Nikto_rep2,Web_Nikto,Web Attack,2,excluded_empty_attack_phase,89,0,0,3233,suspicious,1237.6,0,0,0,,0,0,0,suspicious,PortScan,85,2124.3,0,0
+250,2026-12-09T12:35:13+00:00,Web_Nikto_rep2,Web_Nikto,Web Attack,2,excluded_empty_attack_phase,11,0,0,345,suspicious,1209.7,0,0,0,,0,0,0,suspicious,PortScan,85,1694.6,0,0
+251,2026-12-09T12:35:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,10,0,0,155,suspicious,1410.1,0,0,0,,0,0,0,suspicious,PortScan,85,1734.9,0,0
+252,2026-12-09T12:35:53+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,8,0,0,278,suspicious,1467.1,0,0,0,,0,0,0,suspicious,PortScan,85,1870.7,0,0
+253,2026-12-09T12:36:13+00:00,PortScan_SYN_rep2,PortScan_SYN,PortScan,2,excluded_empty_attack_phase,17,0,0,549,suspicious,1310.8,0,0,0,,0,0,0,suspicious,PortScan,85,1935.4,0,0
+254,2026-12-09T12:36:33+00:00,PortScan_SYN_rep2,PortScan_SYN,PortScan,2,excluded_empty_attack_phase,6,0,0,73,suspicious,1224.4,0,0,0,,0,0,0,suspicious,PortScan,85,1802.9,0,0
+255,2026-12-09T12:36:53+00:00,PortScan_SYN_rep2,PortScan_SYN,PortScan,2,excluded_empty_attack_phase,5,0,0,8,suspicious,1424.4,0,0,0,,0,0,0,suspicious,PortScan,85,1801.5,0,0
+256,2026-12-09T12:37:13+00:00,PortScan_SYN_rep2,PortScan_SYN,PortScan,2,excluded_empty_attack_phase,7,0,0,31,suspicious,1325.3,0,0,0,,0,0,0,suspicious,PortScan,85,1820.2,0,0
+257,2026-12-09T12:37:33+00:00,PortScan_SYN_rep2,PortScan_SYN,PortScan,2,excluded_empty_attack_phase,8,0,0,89,suspicious,1320.9,0,0,0,,0,0,0,suspicious,PortScan,85,1756.4,0,0
+258,2026-12-09T12:37:53+00:00,PortScan_SYN_rep2,PortScan_SYN,PortScan,2,excluded_empty_attack_phase,13,0,0,430,suspicious,1183.6,0,0,0,,0,0,0,suspicious,PortScan,85,1793.5,0,0
+259,2026-12-09T12:38:13+00:00,PortScan_SYN_rep2,PortScan_SYN,PortScan,2,excluded_empty_attack_phase,7,0,0,35,suspicious,1404.1,0,0,0,,0,0,0,suspicious,PortScan,85,1621.4,0,0
+260,2026-12-09T12:38:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,18,0,0,28,suspicious,1271.4,0,0,0,,0,0,0,suspicious,PortScan,85,1924.0,0,0
+261,2026-12-09T12:38:53+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,25,0,0,801,suspicious,1504.0,0,0,0,,0,0,0,suspicious,PortScan,90,1785.6,0,0
+262,2026-12-09T12:39:13+00:00,PortScan_Service_rep2,PortScan_Service,PortScan,2,excluded_empty_attack_phase,24,0,0,975,suspicious,1312.1,0,0,0,,0,0,0,suspicious,PortScan,85,1821.8,0,0
+263,2026-12-09T12:39:33+00:00,PortScan_Service_rep2,PortScan_Service,PortScan,2,excluded_empty_attack_phase,24,0,0,413,suspicious,1314.2,0,0,0,,0,0,0,suspicious,PortScan,85,1267.6,0,0
+264,2026-12-09T12:39:53+00:00,PortScan_Service_rep2,PortScan_Service,PortScan,2,excluded_empty_attack_phase,9,0,0,38,suspicious,1158.5,0,0,0,,0,0,0,suspicious,PortScan,85,1291.3,0,0
+265,2026-12-09T12:40:13+00:00,PortScan_Service_rep2,PortScan_Service,PortScan,2,excluded_empty_attack_phase,7,0,0,22,suspicious,1253.3,0,0,0,,0,0,0,suspicious,PortScan,85,1560.7,0,0
+266,2026-12-09T12:40:33+00:00,PortScan_Service_rep2,PortScan_Service,PortScan,2,excluded_empty_attack_phase,13,0,0,39,suspicious,1423.9,0,0,0,,0,0,0,suspicious,PortScan,85,1823.9,0,0
+267,2026-12-09T12:40:53+00:00,PortScan_Service_rep2,PortScan_Service,PortScan,2,excluded_empty_attack_phase,7,0,0,89,suspicious,1279.0,0,0,0,,0,0,0,suspicious,PortScan,85,2038.7,0,0
+268,2026-12-09T12:41:13+00:00,PortScan_Service_rep2,PortScan_Service,PortScan,2,excluded_empty_attack_phase,11,0,0,68,suspicious,1278.0,0,0,0,,0,0,0,suspicious,PortScan,85,1792.9,0,0
+269,2026-12-09T12:41:33+00:00,PortScan_Service_rep2,PortScan_Service,PortScan,2,excluded_empty_attack_phase,15,0,0,359,suspicious,1219.5,0,0,0,,0,0,0,suspicious,PortScan,85,1764.5,0,0
+270,2026-12-09T12:41:53+00:00,PortScan_Service_rep2,PortScan_Service,PortScan,2,excluded_empty_attack_phase,17,0,0,415,suspicious,1423.8,0,0,0,,0,0,0,suspicious,PortScan,85,1868.9,0,0
+271,2026-12-09T12:42:13+00:00,PortScan_Service_rep2,PortScan_Service,PortScan,2,excluded_empty_attack_phase,15,0,0,35,suspicious,1213.5,0,0,0,,0,0,0,suspicious,PortScan,85,2023.4,0,0
+272,2026-12-09T12:42:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,11,0,0,270,suspicious,1293.3,0,0,0,,0,0,0,suspicious,PortScan,85,1844.9,0,0
+273,2026-12-09T12:42:53+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,10,0,0,423,suspicious,1424.8,0,0,0,,0,0,0,suspicious,PortScan,85,1618.2,0,0
+274,2026-12-09T12:43:13+00:00,BruteForce_SSH_POP3_rep2,BruteForce_SSH_POP3,Brute Force,2,excluded_empty_attack_phase,12,0,0,693,suspicious,1331.5,0,0,0,,0,0,0,suspicious,PortScan,85,1811.8,0,0
+275,2026-12-09T12:43:33+00:00,BruteForce_SSH_POP3_rep2,BruteForce_SSH_POP3,Brute Force,2,excluded_empty_attack_phase,19,0,0,231,suspicious,1274.5,0,0,0,,0,0,0,suspicious,PortScan,85,1672.4,0,0
+276,2026-12-09T12:43:53+00:00,BruteForce_SSH_POP3_rep2,BruteForce_SSH_POP3,Brute Force,2,excluded_empty_attack_phase,5,0,0,8,suspicious,1386.5,0,0,0,,0,0,0,suspicious,PortScan,85,1695.7,0,0
+277,2026-12-09T12:44:13+00:00,BruteForce_SSH_POP3_rep2,BruteForce_SSH_POP3,Brute Force,2,attack,18,5,0,157,suspicious,1334.5,0,1,0,,1,0,0,attack,DoS,95,1161.2,1,1
+278,2026-12-09T12:44:33+00:00,BruteForce_SSH_POP3_rep2,BruteForce_SSH_POP3,Brute Force,2,attack,22,4,0,176,suspicious,1205.0,0,0,0,,0,0,0,suspicious,PortScan,85,1712.9,0,0
+279,2026-12-09T12:44:53+00:00,BruteForce_SSH_POP3_rep2,BruteForce_SSH_POP3,Brute Force,2,attack,83,63,0,340,suspicious,1318.7,0,0,1,Brute Force (Heuristics),1,60,0,suspicious,PortScan,85,1709.3,0,0
+280,2026-12-09T12:45:13+00:00,BruteForce_SSH_POP3_rep2,BruteForce_SSH_POP3,Brute Force,2,attack,33,15,0,187,suspicious,1360.7,0,0,1,Brute Force (Heuristics),1,10,0,suspicious,PortScan,85,1655.8,0,0
+281,2026-12-09T12:45:33+00:00,BruteForce_SSH_POP3_rep2,BruteForce_SSH_POP3,Brute Force,2,excluded_empty_attack_phase,27,0,0,48,suspicious,1439.8,0,0,0,,0,0,0,suspicious,PortScan,85,1697.0,0,0
+282,2026-12-09T12:45:53+00:00,BruteForce_SSH_POP3_rep2,BruteForce_SSH_POP3,Brute Force,2,excluded_empty_attack_phase,28,0,0,449,suspicious,1370.4,0,0,0,,0,0,0,suspicious,PortScan,85,1314.4,0,0
+283,2026-12-09T12:46:13+00:00,BruteForce_SSH_POP3_rep2,BruteForce_SSH_POP3,Brute Force,2,excluded_empty_attack_phase,28,0,0,40,suspicious,1162.1,0,0,0,,0,0,0,suspicious,PortScan,85,1653.0,0,0
+284,2026-12-09T12:46:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,30,0,0,35,suspicious,1217.6,0,0,0,,0,0,0,suspicious,PortScan,85,1761.4,0,0
+285,2026-12-09T12:46:53+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,13,0,0,325,suspicious,1410.3,0,0,0,,0,0,0,suspicious,PortScan,85,1288.4,0,0
+286,2026-12-09T12:47:13+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,8,0,0,712,suspicious,1824.2,0,0,0,,0,0,0,suspicious,PortScan,85,1813.6,0,0
+287,2026-12-09T12:47:33+00:00,DoS_SYN_Flood_rep2,DoS_SYN_Flood,DoS,2,excluded_empty_attack_phase,5,0,0,413,error,4377.4,0,0,0,,0,0,0,suspicious,PortScan,85,1191.5,0,0
+288,2026-12-09T12:47:53+00:00,DoS_SYN_Flood_rep2,DoS_SYN_Flood,DoS,2,attack,14415,14412,0,14442,suspicious,1782.8,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1773.6,0,0
+289,2026-12-09T12:48:13+00:00,DoS_SYN_Flood_rep2,DoS_SYN_Flood,DoS,2,attack,14491,14484,0,14509,suspicious,1450.9,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1648.5,0,0
+290,2026-12-09T12:48:33+00:00,DoS_SYN_Flood_rep2,DoS_SYN_Flood,DoS,2,attack,7339,7334,0,7342,suspicious,1468.7,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1977.3,0,0
+291,2026-12-09T12:48:53+00:00,DoS_SYN_Flood_rep2,DoS_SYN_Flood,DoS,2,excluded_empty_attack_phase,7,0,0,496,suspicious,1527.9,0,0,0,,0,0,0,suspicious,PortScan,85,1863.8,0,0
+292,2026-12-09T12:49:13+00:00,DoS_SYN_Flood_rep2,DoS_SYN_Flood,DoS,2,excluded_empty_attack_phase,19,0,0,175,suspicious,1304.7,0,0,0,,0,0,0,suspicious,PortScan,85,1599.8,0,0
+293,2026-12-09T12:49:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,73,0,0,101,suspicious,1413.0,0,0,0,,0,0,0,suspicious,PortScan,85,1293.6,0,0
+294,2026-12-09T12:49:53+00:00,Web_Slow_Probes_rep3,Web_Slow_Probes,Web Attack,3,excluded_empty_attack_phase,105,0,0,836,suspicious,1515.2,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1810.6,0,0
+295,2026-12-09T12:50:13+00:00,Web_Slow_Probes_rep3,Web_Slow_Probes,Web Attack,3,excluded_empty_attack_phase,104,0,0,121,suspicious,1220.7,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1622.5,0,0
+296,2026-12-09T12:50:33+00:00,Web_Slow_Probes_rep3,Web_Slow_Probes,Web Attack,3,excluded_empty_attack_phase,104,0,0,110,suspicious,1249.8,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1927.3,0,0
+297,2026-12-09T12:50:53+00:00,Web_Slow_Probes_rep3,Web_Slow_Probes,Web Attack,3,excluded_empty_attack_phase,82,0,0,85,suspicious,1220.5,0,0,0,,0,0,0,suspicious,PortScan,85,1691.8,0,0
+298,2026-12-09T12:51:13+00:00,Web_Slow_Probes_rep3,Web_Slow_Probes,Web Attack,3,excluded_empty_attack_phase,91,0,0,126,suspicious,1209.4,0,0,0,,0,0,0,suspicious,PortScan,85,1716.4,0,0
+299,2026-12-09T12:51:33+00:00,Web_Slow_Probes_rep3,Web_Slow_Probes,Web Attack,3,excluded_empty_attack_phase,9,0,0,63,suspicious,1423.6,0,0,0,,0,0,0,suspicious,PortScan,85,1832.3,0,0
+300,2026-12-09T12:51:53+00:00,Web_Slow_Probes_rep3,Web_Slow_Probes,Web Attack,3,attack,15,13,0,67,suspicious,1218.4,0,1,0,,1,0,0,attack,DoS,95,1400.3,1,1
+301,2026-12-09T12:52:13+00:00,Web_Slow_Probes_rep3,Web_Slow_Probes,Web Attack,3,attack,27,18,0,444,suspicious,1118.3,0,1,0,,1,0,0,attack,DoS,95,1209.6,1,1
+302,2026-12-09T12:52:33+00:00,Web_Slow_Probes_rep3,Web_Slow_Probes,Web Attack,3,attack,26,19,0,292,suspicious,1314.6,0,1,0,,1,0,0,attack,DoS,95,1407.9,1,1
+303,2026-12-09T12:52:53+00:00,Web_Slow_Probes_rep3,Web_Slow_Probes,Web Attack,3,attack,19,17,0,91,suspicious,1333.4,0,1,0,,1,0,0,attack,DoS,95,1310.2,1,1
+304,2026-12-09T12:53:13+00:00,Web_Slow_Probes_rep3,Web_Slow_Probes,Web Attack,3,attack,30,18,0,131,suspicious,1308.1,0,1,0,,1,0,0,attack,DoS,95,1299.8,1,1
+305,2026-12-09T12:53:33+00:00,Web_Slow_Probes_rep3,Web_Slow_Probes,Web Attack,3,attack,22,5,0,193,suspicious,1460.9,0,1,0,,1,0,0,attack,DoS,95,1463.4,1,1
+306,2026-12-09T12:53:53+00:00,Web_Slow_Probes_rep3,Web_Slow_Probes,Web Attack,3,excluded_empty_attack_phase,14,0,0,235,suspicious,1418.5,0,0,0,,0,0,0,suspicious,PortScan,85,1612.3,0,0
+307,2026-12-09T12:54:13+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,21,0,0,41,suspicious,1425.9,0,0,0,,0,0,0,suspicious,PortScan,85,1822.5,0,0
+308,2026-12-09T12:54:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,75,0,0,90,suspicious,1258.4,0,0,0,,0,0,0,suspicious,PortScan,85,1723.6,0,0
+309,2026-12-09T12:54:53+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,107,0,0,108,suspicious,1292.1,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1367.0,0,0
+310,2026-12-09T12:55:13+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,101,0,0,138,suspicious,1162.6,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1631.9,0,0
+311,2026-12-09T12:55:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,17,0,0,963,suspicious,1207.0,0,0,0,,0,0,0,suspicious,PortScan,85,1368.4,0,0
+312,2026-12-09T12:55:53+00:00,Web_Nikto_rep3,Web_Nikto,Web Attack,3,excluded_empty_attack_phase,4,0,0,511,suspicious,1423.4,0,0,0,,0,0,0,suspicious,PortScan,85,1722.1,0,0
+313,2026-12-09T12:56:13+00:00,Web_Nikto_rep3,Web_Nikto,Web Attack,3,attack,133,125,0,4695,suspicious,1421.3,0,0,1,Web Attack (Heuristics),1,9,6,attack,DoS,95,1410.5,0,1
+314,2026-12-09T12:56:33+00:00,Web_Nikto_rep3,Web_Nikto,Web Attack,3,attack,50,35,0,2407,suspicious,1332.2,0,0,1,Web Attack (Heuristics),1,2,1,attack,Web Attack,95,1612.7,0,1
+315,2026-12-09T12:56:53+00:00,Web_Nikto_rep3,Web_Nikto,Web Attack,3,excluded_empty_attack_phase,5,0,0,8,suspicious,1254.4,0,0,0,,0,0,0,suspicious,PortScan,85,1670.6,0,0
+316,2026-12-09T12:57:13+00:00,Web_Nikto_rep3,Web_Nikto,Web Attack,3,excluded_empty_attack_phase,7,0,0,287,suspicious,1591.4,0,0,0,,0,0,0,suspicious,PortScan,85,1723.3,0,0
+317,2026-12-09T12:57:33+00:00,Web_Nikto_rep3,Web_Nikto,Web Attack,3,excluded_empty_attack_phase,9,0,0,382,suspicious,1339.4,0,0,0,,0,0,0,suspicious,PortScan,85,1840.1,0,0
+318,2026-12-09T12:57:53+00:00,Web_Nikto_rep3,Web_Nikto,Web Attack,3,excluded_empty_attack_phase,28,0,0,141,suspicious,1577.9,0,0,0,,0,0,0,suspicious,PortScan,85,1797.4,0,0
+319,2026-12-09T12:58:13+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,35,0,0,66,suspicious,1281.0,0,0,0,,0,0,0,suspicious,PortScan,85,1881.7,0,0
+320,2026-12-09T12:58:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,49,0,0,68,suspicious,1422.4,0,0,0,,0,0,0,suspicious,PortScan,85,1844.0,0,0
+321,2026-12-09T12:58:53+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,8,0,0,537,suspicious,1313.7,0,0,0,,0,0,0,suspicious,PortScan,85,1747.2,0,0
+322,2026-12-09T12:59:13+00:00,PortScan_SYN_rep3,PortScan_SYN,PortScan,3,excluded_empty_attack_phase,14,0,0,371,suspicious,1115.1,0,0,0,,0,0,0,suspicious,PortScan,85,1879.9,0,0
+323,2026-12-09T12:59:33+00:00,PortScan_SYN_rep3,PortScan_SYN,PortScan,3,excluded_empty_attack_phase,23,0,0,242,suspicious,1111.9,0,0,0,,0,0,0,suspicious,PortScan,85,1808.2,0,0
+324,2026-12-09T12:59:53+00:00,PortScan_SYN_rep3,PortScan_SYN,PortScan,3,excluded_empty_attack_phase,4,0,0,33,suspicious,1356.0,0,0,0,,0,0,0,suspicious,PortScan,90,1270.4,0,0
+325,2026-12-09T13:00:13+00:00,PortScan_SYN_rep3,PortScan_SYN,PortScan,3,excluded_empty_attack_phase,12,0,0,38,suspicious,1210.4,0,0,0,,0,0,0,suspicious,PortScan,85,1211.5,0,0
+326,2026-12-09T13:00:33+00:00,PortScan_SYN_rep3,PortScan_SYN,PortScan,3,excluded_empty_attack_phase,4,0,0,23,suspicious,1213.1,0,0,0,,0,0,0,suspicious,PortScan,85,1320.7,0,0
+327,2026-12-09T13:00:53+00:00,PortScan_SYN_rep3,PortScan_SYN,PortScan,3,excluded_empty_attack_phase,9,0,0,493,suspicious,1770.4,0,0,0,,0,0,0,suspicious,PortScan,85,1473.8,0,0
+328,2026-12-09T13:01:13+00:00,PortScan_SYN_rep3,PortScan_SYN,PortScan,3,excluded_empty_attack_phase,8,0,0,206,suspicious,1502.5,0,0,0,,0,0,0,suspicious,PortScan,85,1834.1,0,0
+329,2026-12-09T13:01:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,19,0,0,172,suspicious,1117.4,0,0,0,,0,0,0,suspicious,PortScan,85,1921.8,0,0
+330,2026-12-09T13:01:53+00:00,PortScan_Service_rep3,PortScan_Service,PortScan,3,excluded_empty_attack_phase,24,0,0,491,suspicious,1137.7,0,0,0,,0,0,0,suspicious,PortScan,90,1512.3,0,0
+331,2026-12-09T13:02:13+00:00,PortScan_Service_rep3,PortScan_Service,PortScan,3,excluded_empty_attack_phase,30,0,0,99,suspicious,1207.3,0,0,0,,0,0,0,suspicious,PortScan,85,1680.3,0,0
+332,2026-12-09T13:02:33+00:00,PortScan_Service_rep3,PortScan_Service,PortScan,3,excluded_empty_attack_phase,41,0,0,50,suspicious,1356.6,0,0,0,,0,0,0,suspicious,PortScan,85,1677.8,0,0
+333,2026-12-09T13:02:53+00:00,PortScan_Service_rep3,PortScan_Service,PortScan,3,excluded_empty_attack_phase,37,0,0,41,suspicious,1315.1,0,0,0,,0,0,0,suspicious,PortScan,85,1621.5,0,0
+334,2026-12-09T13:03:13+00:00,PortScan_Service_rep3,PortScan_Service,PortScan,3,excluded_empty_attack_phase,33,0,0,45,suspicious,1309.7,0,0,0,,0,0,0,suspicious,PortScan,85,1816.0,0,0
+335,2026-12-09T13:03:33+00:00,PortScan_Service_rep3,PortScan_Service,PortScan,3,excluded_empty_attack_phase,92,0,0,219,suspicious,1522.2,0,0,0,,0,0,0,suspicious,PortScan,85,2208.9,0,0
+336,2026-12-09T13:03:53+00:00,PortScan_Service_rep3,PortScan_Service,PortScan,3,excluded_empty_attack_phase,10,0,0,400,suspicious,1395.3,0,0,0,,0,0,0,suspicious,PortScan,85,1929.7,0,0
+337,2026-12-09T13:04:13+00:00,PortScan_Service_rep3,PortScan_Service,PortScan,3,excluded_empty_attack_phase,12,0,0,454,suspicious,1391.9,0,0,0,,0,0,0,suspicious,PortScan,85,1953.0,0,0
+338,2026-12-09T13:04:33+00:00,PortScan_Service_rep3,PortScan_Service,PortScan,3,excluded_empty_attack_phase,12,0,0,127,suspicious,1458.6,0,0,0,,0,0,0,suspicious,PortScan,85,1743.2,0,0
+339,2026-12-09T13:04:53+00:00,PortScan_Service_rep3,PortScan_Service,PortScan,3,excluded_empty_attack_phase,8,0,0,21,suspicious,1336.2,0,0,0,,0,0,0,suspicious,PortScan,85,1755.5,0,0
+340,2026-12-09T13:05:13+00:00,PortScan_Service_rep3,PortScan_Service,PortScan,3,excluded_empty_attack_phase,8,0,0,35,suspicious,1653.3,0,0,0,,0,0,0,suspicious,PortScan,85,1553.6,0,0
+341,2026-12-09T13:05:33+00:00,PortScan_Service_rep3,PortScan_Service,PortScan,3,excluded_empty_attack_phase,7,0,0,398,suspicious,1626.8,0,0,0,,0,0,0,suspicious,PortScan,85,2030.1,0,0
+342,2026-12-09T13:05:53+00:00,PortScan_Service_rep3,PortScan_Service,PortScan,3,attack,10,1,0,422,suspicious,1393.4,0,0,0,,0,0,0,suspicious,PortScan,85,1954.6,0,0
+343,2026-12-09T13:06:13+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,3,0,0,180,suspicious,1254.9,0,0,0,,0,0,0,suspicious,PortScan,85,1585.9,0,0
+344,2026-12-09T13:06:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,21,0,0,33,suspicious,1117.2,0,0,0,,0,0,0,suspicious,PortScan,85,1813.6,0,0
+345,2026-12-09T13:06:53+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,15,0,0,26,suspicious,1376.7,0,0,0,,0,0,0,suspicious,PortScan,85,1926.2,0,0
+346,2026-12-09T13:07:13+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,14,0,0,258,suspicious,1292.0,0,0,0,,0,0,0,suspicious,PortScan,85,1657.6,0,0
+347,2026-12-09T13:07:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,7,0,0,751,suspicious,1435.3,0,0,0,,0,0,0,suspicious,PortScan,85,1423.1,0,0
+348,2026-12-09T13:07:53+00:00,BruteForce_SSH_POP3_rep3,BruteForce_SSH_POP3,Brute Force,3,excluded_empty_attack_phase,5,0,0,309,suspicious,1603.1,0,0,0,,0,0,0,suspicious,PortScan,85,1629.4,0,0
+349,2026-12-09T13:08:13+00:00,BruteForce_SSH_POP3_rep3,BruteForce_SSH_POP3,Brute Force,3,excluded_empty_attack_phase,12,0,0,208,suspicious,1305.6,0,0,0,,0,0,0,suspicious,PortScan,85,1733.0,0,0
+350,2026-12-09T13:08:33+00:00,BruteForce_SSH_POP3_rep3,BruteForce_SSH_POP3,Brute Force,3,attack,15,9,0,114,suspicious,1484.3,0,1,0,,1,0,0,attack,DoS,95,1149.3,1,1
+351,2026-12-09T13:08:53+00:00,BruteForce_SSH_POP3_rep3,BruteForce_SSH_POP3,Brute Force,3,excluded_empty_attack_phase,8,0,0,30,suspicious,1317.4,0,0,0,,0,0,0,suspicious,PortScan,85,1095.8,0,0
+352,2026-12-09T13:09:13+00:00,BruteForce_SSH_POP3_rep3,BruteForce_SSH_POP3,Brute Force,3,attack,82,62,0,389,suspicious,1423.9,0,0,1,Brute Force (Heuristics),1,52,0,suspicious,PortScan,95,1819.3,0,0
+353,2026-12-09T13:09:33+00:00,BruteForce_SSH_POP3_rep3,BruteForce_SSH_POP3,Brute Force,3,excluded_empty_attack_phase,65,0,0,338,suspicious,1107.2,0,0,0,,0,0,0,suspicious,PortScan,85,1923.9,0,0
+354,2026-12-09T13:09:53+00:00,BruteForce_SSH_POP3_rep3,BruteForce_SSH_POP3,Brute Force,3,excluded_empty_attack_phase,90,0,0,543,suspicious,1198.3,0,0,0,,0,0,0,suspicious,PortScan,85,1825.9,0,0
+355,2026-12-09T13:10:13+00:00,BruteForce_SSH_POP3_rep3,BruteForce_SSH_POP3,Brute Force,3,excluded_empty_attack_phase,92,0,0,212,suspicious,1423.1,0,0,0,,0,0,0,suspicious,PortScan,90,1843.1,0,0
+356,2026-12-09T13:10:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,73,0,0,84,suspicious,1249.9,0,0,0,,0,0,0,suspicious,PortScan,85,1844.9,0,0
+357,2026-12-09T13:10:53+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,92,0,0,98,suspicious,1322.1,0,0,0,,0,0,0,suspicious,PortScan,85,1876.4,0,0
+358,2026-12-09T13:11:13+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,88,0,0,94,suspicious,1457.0,0,0,0,,0,0,0,suspicious,PortScan,85,1717.1,0,0
+359,2026-12-09T13:11:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,52,0,0,52,suspicious,1423.5,0,0,0,,0,0,0,suspicious,PortScan,85,1887.4,0,0
+360,2026-12-09T13:11:53+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,19,0,0,766,suspicious,1321.2,0,0,0,,0,0,0,suspicious,PortScan,85,1308.5,0,0
+361,2026-12-09T13:12:13+00:00,DoS_SYN_Flood_rep3,DoS_SYN_Flood,DoS,3,excluded_empty_attack_phase,5,0,0,338,error,2233.2,0,0,0,,0,0,0,suspicious,PortScan,85,2025.6,0,0
+362,2026-12-09T13:12:33+00:00,DoS_SYN_Flood_rep3,DoS_SYN_Flood,DoS,3,excluded_empty_attack_phase,8,0,0,234,suspicious,1186.0,0,0,0,,0,0,0,suspicious,PortScan,85,1410.5,0,0
+363,2026-12-09T13:12:53+00:00,DoS_SYN_Flood_rep3,DoS_SYN_Flood,DoS,3,attack,5894,5891,0,5891,suspicious,1199.9,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1840.0,0,0
+364,2026-12-09T13:13:13+00:00,DoS_SYN_Flood_rep3,DoS_SYN_Flood,DoS,3,attack,14772,14759,0,14831,suspicious,1408.8,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1964.8,0,0
+365,2026-12-09T13:13:33+00:00,DoS_SYN_Flood_rep3,DoS_SYN_Flood,DoS,3,attack,14951,14943,0,14954,suspicious,1262.4,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1485.5,0,0
+366,2026-12-09T13:13:53+00:00,DoS_SYN_Flood_rep3,DoS_SYN_Flood,DoS,3,attack,1573,1562,0,1814,suspicious,1360.7,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,95,1771.2,0,0
+367,2026-12-09T13:14:13+00:00,DoS_SYN_Flood_rep3,DoS_SYN_Flood,DoS,3,excluded_empty_attack_phase,16,0,0,218,suspicious,1248.8,0,0,0,,0,0,0,suspicious,PortScan,85,1743.3,0,0
+368,2026-12-09T13:14:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,68,0,0,77,suspicious,1417.5,0,0,0,,0,0,0,suspicious,PortScan,85,1661.8,0,0
+369,2026-12-09T13:14:53+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,102,0,0,116,suspicious,1277.9,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1620.1,0,0
+370,2026-12-09T13:15:13+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,106,0,0,280,suspicious,1380.8,0,0,1,DoS/Flood (Heuristics),1,0,0,suspicious,PortScan,85,1941.0,0,0
+371,2026-12-09T13:15:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,7,0,0,472,suspicious,1290.8,0,0,0,,0,0,0,suspicious,PortScan,85,1131.7,0,0
+372,2026-12-09T13:15:53+00:00,Benign_Post,Benign_Post,Benign,1,benign,18,0,0,474,suspicious,1407.5,0,0,0,,0,0,0,suspicious,PortScan,85,1656.7,0,0
+373,2026-12-09T13:16:13+00:00,Benign_Post,Benign_Post,Benign,1,benign,23,0,0,664,suspicious,1424.3,0,0,0,,0,0,0,suspicious,PortScan,85,1414.0,0,0
+374,2026-12-09T13:16:33+00:00,Benign_Post,Benign_Post,Benign,1,benign,21,0,0,590,suspicious,1220.3,0,0,0,,0,0,0,suspicious,PortScan,85,1823.0,0,0
+375,2026-12-09T13:16:53+00:00,Benign_Post,Benign_Post,Benign,1,benign,10,0,0,692,suspicious,1322.5,0,0,0,,0,0,0,suspicious,PortScan,85,1822.4,0,0
+376,2026-12-09T13:17:13+00:00,Benign_Post,Benign_Post,Benign,1,benign,8,0,0,277,suspicious,1272.5,0,0,0,,0,0,0,suspicious,PortScan,85,1302.7,0,0
+377,2026-12-09T13:17:33+00:00,Inter_Phase_Quiet,Inter_Phase_Quiet,Benign,0,benign,7,0,0,294,suspicious,1230.0,0,0,0,,0,0,0,suspicious,PortScan,85,1260.9,0,0

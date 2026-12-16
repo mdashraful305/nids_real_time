@@ -1,0 +1,8 @@
+{
+  "continuous_merged_flows": 202,
+  "segmented_20s_flows_same_span": 420,
+  "merged_median_flow_duration": 8.74,
+  "segmented_median_flow_duration": 0.05,
+  "merged_v2_primary_fpr_%": 0.0,
+  "segmented_v2_primary_fpr_%": 0.2381
+}

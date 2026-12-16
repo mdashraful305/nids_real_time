@@ -1,0 +1,5 @@
+day,raw_knone_alerts,threat_only_alerts,dropped_noise_alerts,retained_pct,protocol_meta_events
+tuesday,8127,2767,5360,34.05,812770
+wednesday,17916,531,17385,2.96,1000242
+thursday,30552,25383,5169,83.08,757974
+friday,7913,727,7186,9.19,869754

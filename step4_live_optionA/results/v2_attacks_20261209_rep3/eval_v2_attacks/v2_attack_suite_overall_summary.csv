@@ -1,0 +1,14 @@
+summary_role,system,attack_phases,attack_windows,tp_windows,pooled_recall_%,pooled_recall_b5_ci95,pooled_recall_phase_cluster_ci95,macro_phase_recall_%,macro_phase_cluster_ci95,benign_windows,fp_windows,benign_fpr_%,benign_fpr_b5_ci95,excluded_empty_attack_windows
+SECONDARY_duration_weighted_pooled,v1_Suricata_default_kall,14,53,53,100.0,"[73.4, 100.0]","[100.0, 100.0]",100.0,"[100.0, 100.0]",61,61,100.0,"[76.0, 100.0]",264
+SECONDARY_duration_weighted_pooled,v1_Role1_Hybrid_argmax,14,53,0,0.0,"[0.0, 26.6]","[0.0, 0.0]",0.0,"[0.0, 0.0]",61,0,0.0,"[0.0, 23.9]",264
+SECONDARY_duration_weighted_pooled,v1_sysprompt_common_format_atk,14,53,0,0.0,"[0.0, 26.6]","[0.0, 0.0]",0.0,"[0.0, 0.0]",61,0,0.0,"[0.0, 23.9]",264
+SECONDARY_duration_weighted_pooled,v2_Role1_ML_argmax,14,53,0,0.0,"[0.0, 26.6]","[0.0, 0.0]",0.0,"[0.0, 0.0]",61,0,0.0,"[0.0, 23.9]",264
+SECONDARY_duration_weighted_pooled,v2_Role1_ML_PRIMARY(live_first_half_tau_0.1pct),14,53,23,43.4,"[24.5, 67.9]","[12.8, 66.7]",27.78,"[8.9, 49.4]",61,0,0.0,"[0.0, 23.9]",264
+SECONDARY_duration_weighted_pooled,Behavioral_Guard_ApproachB,14,53,24,45.28,"[24.5, 64.2]","[22.0, 73.9]",56.55,"[32.1, 76.8]",61,5,8.2,"[1.6, 18.0]",264
+SECONDARY_duration_weighted_pooled,v2_Role1_PRIMARY_PLUS_Guard,14,53,47,88.68,"[81.1, 96.2]","[78.3, 96.6]",84.33,"[68.2, 96.8]",61,5,8.2,"[1.6, 18.0]",264
+SECONDARY_duration_weighted_pooled,v2_Suricata_knone_raw,14,53,10,18.87,"[9.4, 32.1]","[6.7, 37.0]",27.98,"[10.1, 48.8]",61,0,0.0,"[0.0, 23.9]",264
+SECONDARY_duration_weighted_pooled,v2_Suricata_Step3_threat,14,53,6,11.32,"[1.9, 22.6]","[0.0, 27.3]",19.05,"[0.0, 40.5]",61,0,0.0,"[0.0, 23.9]",264
+SECONDARY_duration_weighted_pooled,v2_Role3_ungated_atk,14,53,29,54.72,"[34.0, 77.4]","[28.1, 75.7]",46.83,"[25.4, 67.7]",61,0,0.0,"[0.0, 23.9]",264
+SECONDARY_duration_weighted_pooled,v2_Role3_ungated_atk+susp,14,53,53,100.0,"[73.4, 100.0]","[100.0, 100.0]",100.0,"[100.0, 100.0]",61,60,98.36,"[73.6, 100.0]",264
+SECONDARY_duration_weighted_pooled,v2_Role3_LOCKED(Role1_cal_gated),14,53,23,43.4,"[24.5, 67.9]","[12.8, 66.7]",27.78,"[8.9, 49.4]",61,0,0.0,"[0.0, 23.9]",264
+SECONDARY_duration_weighted_pooled,v2_Role3_GuardCombined_gated,14,53,29,54.72,"[34.0, 77.4]","[28.1, 75.7]",46.83,"[25.4, 67.7]",61,0,0.0,"[0.0, 23.9]",264

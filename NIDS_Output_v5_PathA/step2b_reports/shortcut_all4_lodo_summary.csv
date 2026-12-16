@@ -1,0 +1,9 @@
+day,setting,bin_f1_%,bin_rec_%,bin_fpr_%,pr_auc_%,roc_auc_%
+Tuesday,with_shortcuts,19.54,10.93,0.03,71.35,98.94
+Tuesday,no_shortcuts,0.26,0.14,0.19,9.3,85.91
+Wednesday,with_shortcuts,3.99,2.04,0.01,98.88,99.53
+Wednesday,no_shortcuts,1.64,0.83,0.01,83.34,93.24
+Thursday,with_shortcuts,52.98,63.18,0.37,31.01,97.75
+Thursday,no_shortcuts,0.0,0.05,8.97,1.4,82.7
+Friday,with_shortcuts,21.51,12.06,0.01,71.51,68.26
+Friday,no_shortcuts,29.26,17.16,0.08,77.38,82.2

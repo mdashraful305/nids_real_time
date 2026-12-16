@@ -1,0 +1,7 @@
+day,in_trackb_eval,v1_total_alerts,v1_sid_2200074,v1_sid_2200074_%,v1_all_invalid_checksum,v1_all_invalid_checksum_%,v2_knone_raw_alerts,v2_knone_threat_alerts,cut_v1_to_v2_raw_%,cut_v1_to_v2_threat_%,v1_top3_sids
+tuesday,True,1828277,1820371,99.57,1820611,99.58,8127.0,2767.0,99.555,99.849,"2200074:SURICATA TCPv4 invalid checksum (1,820,371) | 2221010:SURICATA HTTP unable to match response to req (2,104) | 2210016:SURICATA STREAM CLOSEWAIT FIN out of window (1,209)"
+wednesday,True,2322082,2283035,98.32,2283182,98.32,17916.0,531.0,99.228,99.977,"2200074:SURICATA TCPv4 invalid checksum (2,283,035) | 2221010:SURICATA HTTP unable to match response to req (23,570) | 2210044:SURICATA STREAM Packet with invalid timestamp (5,880)"
+thursday,True,1336192,1304002,97.59,1304064,97.6,30552.0,25383.0,97.714,98.1,"2200074:SURICATA TCPv4 invalid checksum (1,304,002) | 2023207:ET MALWARE Windows Microsoft Windows DOS prom (23,712) | 2221010:SURICATA HTTP unable to match response to req (1,577)"
+friday,True,1400561,1390304,99.27,1390426,99.28,7913.0,727.0,99.435,99.948,"2200074:SURICATA TCPv4 invalid checksum (1,390,304) | 2221010:SURICATA HTTP unable to match response to req (2,409) | 2210045:SURICATA STREAM Packet with invalid ack (1,252)"
+monday,False,1875079,1860625,99.23,1860711,99.23,,,,,"2200074:SURICATA TCPv4 invalid checksum (1,860,625) | 2028795:ET JA3 Hash - [Abuse.ch] Possible Adware (4,197) | 2221010:SURICATA HTTP unable to match response to req (2,203)"
+POOLED_Tue_Fri,True,6887112,6797712,98.7,6798283,98.71,64508.0,29408.0,99.063,99.573,POOLED_Tue_Fri

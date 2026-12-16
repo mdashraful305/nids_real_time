@@ -1,0 +1,6 @@
+arm,model,n_attack,n_benign,strict_atk_recall_%,strict_atk_recall_b5_ci95,strict_atk_benign_fpr_%,strict_atk_fpr_b5_ci95,atk+susp_recall_%,atk+susp_benign_fpr_%,r1_gated_recall_%,r1_gated_benign_fpr_%,tp_exact_type_acc,independent_tp_no_r1_no_suri,valid_json_%,p50_lat_ms,p95_lat_ms
+v1_prompt__v1_evidence__1.5b,qwen2.5:1.5b,52,61,0.0,"[0.0, 27.0]",0.0,"[0.0, 23.9]",98.08,100.0,0.0,0.0,n/a,0,99.12,1136.6,1332.2
+v1_prompt__v2_evidence__1.5b,qwen2.5:1.5b,52,61,44.23,"[25.0, 67.3]",0.0,"[0.0, 23.9]",59.62,29.51,44.23,0.0,0/23 (0.0%),0,100.0,983.0,1227.7
+v2_prompt__v1_evidence__1.5b,qwen2.5:1.5b,52,61,67.31,"[51.9, 80.8]",50.82,"[41.0, 60.7]",100.0,100.0,0.0,0.0,8/35 (22.9%),0,100.0,1157.7,1442.5
+v2_prompt__v2_evidence__1.5b,qwen2.5:1.5b,52,61,55.77,"[36.5, 78.8]",0.0,"[0.0, 23.9]",100.0,100.0,44.23,0.0,2/29 (6.9%),0,100.0,1433.5,1661.7
+v2_prompt__v2_evidence__7b,qwen2.5:7b,52,61,0.0,"[0.0, 27.0]",0.0,"[0.0, 23.9]",55.77,0.0,0.0,0.0,n/a,0,100.0,3133.9,4089.3

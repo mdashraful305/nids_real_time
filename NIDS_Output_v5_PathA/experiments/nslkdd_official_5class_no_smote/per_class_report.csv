@@ -1,0 +1,16 @@
+model,class,seen_in_train,train_support,test_support,precision,recall,f1
+xgboost,DoS,True,41334,7458,96.43,82.5,88.92
+xgboost,Normal,True,60609,9711,67.03,97.2,79.34
+xgboost,Probe,True,10482,2421,82.48,64.19,72.2
+xgboost,R2L,True,895,2754,98.92,6.64,12.45
+xgboost,U2R,True,47,200,66.67,4.0,7.55
+random_forest,DoS,True,41334,7458,96.21,76.68,85.35
+random_forest,Normal,True,60609,9711,63.34,97.41,76.77
+random_forest,Probe,True,10482,2421,87.73,59.07,70.6
+random_forest,R2L,True,895,2754,91.43,1.16,2.29
+random_forest,U2R,True,47,200,0.0,0.0,0.0
+hybrid,DoS,True,41334,7458,96.39,81.27,88.19
+hybrid,Normal,True,60609,9711,66.08,97.25,78.69
+hybrid,Probe,True,10482,2421,83.77,61.83,71.15
+hybrid,R2L,True,895,2754,98.22,6.03,11.36
+hybrid,U2R,True,47,200,62.5,2.5,4.81
