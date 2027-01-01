@@ -1,9 +1,8 @@
 """
-Items 1 & 2 Figure Updater (Post Hoc / Exploratory):
-Regenerates Figure 2 with 5-seed Mean ± SD error bars on Official NSL-KDD
-(5-Class, SMOTE) and Official UNSW-NB15 (10-Class, no SMOTE), plus a companion
-panel comparing all 7 models (XGBoost, Random Forest, Hybrid, LightGBM, CatBoost,
-Small MLP, and Isolation Forest [Binary PR-AUC]).
+Supporting Figure S3 (Post Hoc / Exploratory): five-seed version of the benchmark figure.
+Macro-F1 and binary PR-AUC of XGBoost, Random Forest and the hybrid, with error bars of one
+standard deviation on NSL-KDD (5-class) and UNSW-NB15. CICIDS2017 uses seed 42.
+Supporting Figure S4 (added baselines) is drawn by tuned_baselines/build_S19_S4_replacement.py.
 """
 import os
 import numpy as np
@@ -111,94 +110,10 @@ def main():
     ax.set_title("All-Class Macro-F1 (Bars) and Binary PR-AUC (Diamonds) With 5-Seed Error Bars (±1 SD)", fontweight="bold", pad=8)
 
     for ext in ("pdf", "svg", "png"):
-        fig.savefig(os.path.join(OUT_FIG, f"Figure_2_Updated_5Seed_ErrorBars.{ext}"),
+        fig.savefig(os.path.join(OUT_FIG, f"Figure_S3_Five_Seed_ErrorBars.{ext}"),
                     dpi=300 if ext == "png" else None, bbox_inches="tight")
     plt.close(fig)
-
-    # ── Companion Figure: All 7 Models Baseline Comparison (Item 2) ──
-    all_models = [
-        ("XGBoost", "#1F4E79"),
-        ("LightGBM", "#2563EB"),
-        ("CatBoost", "#7C3AED"),
-        ("Random Forest", "#0F8B78"),
-        ("Hybrid (Val-F1)", "#D9820B"),
-        ("Small MLP (128-64)", "#DB2777"),
-        ("Isolation Forest (binary)", "#64748B"),
-    ]
-    fig2, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.0, 4.8), constrained_layout=True)
-
-    reg_list = [
-        ("NSL-KDD Official\n(5-Class, 5 seeds)", "nslkdd_official_5class_smote", True),
-        ("UNSW-NB15 Official\n(10-Class, 5 seeds)", "unsw_official_all10_no_smote", True),
-        ("CICIDS2017 Chrono (60/15/25,\nseed 42; added baselines use\ndifferent preprocessing)", "cicids_chrono_60_15_25", False),
-    ]
-    x2 = np.arange(len(reg_list))
-
-    # Panel (a): All-Class Macro-F1 (6 supervised models)
-    sup_models = all_models[:6]
-    bw = 0.13
-    for i, (mlbl, col) in enumerate(sup_models):
-        mus, sds = [], []
-        for _, eid, has_5s in reg_list:
-            sub = df_c[(df_c["exp_id"] == eid) & (df_c["model"] == mlbl)]
-            if len(sub):
-                r = sub.iloc[0]
-                mus.append(float(r["mf1_all_%_mean"]))
-                sds.append(float(r["mf1_all_%_sd"]) if pd.notna(r["mf1_all_%_sd"]) else 0.0)
-            else:
-                # Fallback to step2_master_results for CICIDS core models
-                kmap = {"XGBoost": "xgboost", "Random Forest": "random_forest", "Hybrid (Val-F1)": "hybrid"}
-                r = df_s2[(df_s2["exp_id"] == eid) & (df_s2["model"] == kmap[mlbl])].iloc[0]
-                mus.append(float(r["mf1_all_%"]))
-                sds.append(0.0)
-        xp = x2 + (i - 2.5) * bw
-        ax1.bar(xp, mus, width=bw, color=col, alpha=0.92,
-                yerr=[s if s > 0 else np.nan for s in sds], capsize=2.5,
-                error_kw={"elinewidth": 1.0, "ecolor": "#111"}, label=mlbl)
-
-    ax1.set_xticks(x2)
-    ax1.set_xticklabels([r[0] for r in reg_list])
-    ax1.set_ylabel("All-Class Macro-F1 (%)")
-    ax1.set_ylim(0, 78)
-    ax1.set_title("(a) Multiclass Macro-F1 Across 6 Supervised Models", fontweight="bold")
-    ax1.grid(axis="y", linestyle=":", alpha=0.4)
-
-    # Panel (b): Binary PR-AUC (all 7 models including unsupervised Isolation Forest)
-    bw7 = 0.115
-    for i, (mlbl, col) in enumerate(all_models):
-        mus, sds = [], []
-        for _, eid, has_5s in reg_list:
-            sub = df_c[(df_c["exp_id"] == eid) & (df_c["model"] == mlbl)]
-            if len(sub):
-                r = sub.iloc[0]
-                mus.append(float(r["pr_auc_%_mean"]))
-                sds.append(float(r["pr_auc_%_sd"]) if pd.notna(r["pr_auc_%_sd"]) else 0.0)
-            else:
-                kmap = {"XGBoost": "xgboost", "Random Forest": "random_forest", "Hybrid (Val-F1)": "hybrid"}
-                r = df_s2[(df_s2["exp_id"] == eid) & (df_s2["model"] == kmap[mlbl])].iloc[0]
-                mus.append(float(r["pr_auc_%"]))
-                sds.append(0.0)
-        xp = x2 + (i - 3.0) * bw7
-        ax2.bar(xp, mus, width=bw7, color=col, alpha=0.92,
-                yerr=[s if s > 0 else np.nan for s in sds], capsize=2.5,
-                error_kw={"elinewidth": 1.0, "ecolor": "#111"}, label=mlbl)
-
-    ax2.set_xticks(x2)
-    ax2.set_xticklabels([r[0] for r in reg_list])
-    ax2.set_ylabel("Binary PR-AUC (%)")
-    ax2.set_ylim(0, 108)
-    ax2.set_title("(b) Binary PR-AUC Across All 7 Models (Incl. Isolation Forest)", fontweight="bold")
-    ax2.grid(axis="y", linestyle=":", alpha=0.4)
-
-    handles, labels = ax2.get_legend_handles_labels()
-    fig2.legend(handles, labels, loc="upper center", bbox_to_anchor=(0.5, 1.09),
-                ncol=4, frameon=True, framealpha=0.95, fontsize=8.2)
-
-    for ext in ("pdf", "svg", "png"):
-        fig2.savefig(os.path.join(OUT_FIG, f"Figure_B_Extra_Baselines_Comparison.{ext}"),
-                     dpi=300 if ext == "png" else None, bbox_inches="tight")
-    plt.close(fig2)
-    print("✓ Generated Figure 2 (5-seed error bars) and Extra Baselines Comparison figures!")
+    print("Generated Supporting Figure S3 (five-seed error bars)")
 
 
 if __name__ == "__main__":

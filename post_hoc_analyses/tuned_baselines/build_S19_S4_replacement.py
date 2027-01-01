@@ -6,7 +6,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-H = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(H, "results"); F = os.path.join(H, "figures")
+H = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(H, "results"); F = os.path.join(H, "figures"); os.makedirs(F, exist_ok=True)
 new = pd.read_csv(os.path.join(R, "full", "tuned_baselines_raw.csv"))
 old = pd.read_csv(os.path.join(H, "..", "results", "item1_item2_combined_table2_summary.csv")).set_index(["exp_id", "model"])
 EXPS = [("nslkdd_official_5class_smote", "NSL-KDD\n5 classes"), ("nslkdd_official_native_all23_smote", "NSL-KDD\n23 classes"),

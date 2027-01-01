@@ -5,7 +5,7 @@ These analyses were added after the primary results and were not pre-registered.
 | Script | Purpose | Inputs not in this repository |
 |---|---|---|
 | `01_run_5seed_nslkdd_unsw.py`, `01_02_unified_5seed_and_baselines.py` | Five-seed runs | Public datasets; model pickles |
-| `02_run_extra_baselines.py`, `02b_lightgbm_23class_diagnostic.py` | Added baselines with fixed settings (superseded) | Public datasets |
+| `02_run_extra_baselines.py` | Added baselines with fixed settings (superseded) | Public datasets |
 | `tuned_baselines/tune_baselines_colab.py` | The same baselines tuned with Optuna, used in the paper | Public datasets; run on Colab |
 | `03_sensitivity_sweeps.py`, `03a_exact_validation_quantiles.py` | Quantile and window-rule sweep on the replay | CICIDS2017 flows; model pickles |
 | `04_complexity_and_memory_audit.py` | Per-role memory and disk use | Model pickles |
@@ -15,7 +15,7 @@ These analyses were added after the primary results and were not pre-registered.
 | `linux_testbed_scripts/06_tcpreplay_stress_test.py` | Replay stress test | Attack-suite packet capture |
 | `linux_testbed_scripts/09_*.py`, `10_*.py` | Live window-size sweep and per-window scores | Live flow records |
 
-`results/item2_*` holds the baseline runs with fixed settings. They were replaced in the paper by `tuned_baselines/results/full/` and are kept as a record. The tuning rules were written before the tuning run (`tuned_baselines/PROTOCOL.md`), but after the fixed-setting results had been seen.
+`results/item2_*` holds the baseline runs with fixed settings. One LightGBM setting (`min_child_weight`) was changed after test scores had been seen, because the default was unstable on 23-class NSL-KDD. These runs were replaced in the paper by `tuned_baselines/results/full/` and are kept as a record. The tuning rules were written before the tuning run (`tuned_baselines/PROTOCOL.md`), but after the fixed-setting results had been seen.
 
 Scripts 09 and 10 stop without writing if they do not reproduce the published window counts.
 

@@ -56,7 +56,7 @@ m2 = _load_mod("m2", "02_run_extra_baselines.py")
 RAW_UNIFIED_CSV = os.path.join(OUT_DIR, "item1_item2_unified_raw.csv")
 SEEDS_5 = [42, 43, 44, 45, 46]
 # LightGBM's default (0.001) stops early with an unstable fit on SMOTE-balanced multiclass data.
-# 1.0 is XGBoost's default and gives a much lower validation loss: see 02b_lightgbm_23class_diagnostic.py.
+# 1.0 is XGBoost's default and gives a much lower validation loss. Changed after test scores had been seen.
 LGB_MIN_CHILD_WEIGHT = 1.0
 SKIP_CATBOOST = "--skip-catboost" in sys.argv  # quick pass; rerun without the flag to add CatBoost
 
