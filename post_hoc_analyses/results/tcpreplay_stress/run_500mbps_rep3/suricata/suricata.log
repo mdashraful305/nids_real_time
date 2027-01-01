@@ -1,0 +1,19 @@
+[30068 - Suricata-Main] 2026-12-30 22:47:10 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[30068 - Suricata-Main] 2026-12-30 22:47:10 Info: cpu: CPUs/cores online: 8
+[30068 - Suricata-Main] 2026-12-30 22:47:10 Info: suricata: Setting engine mode to IDS mode by default
+[30068 - Suricata-Main] 2026-12-30 22:47:10 Info: exception-policy: master exception-policy set to: auto
+[30068 - Suricata-Main] 2026-12-30 22:47:10 Info: ioctl: veth_rx: MTU 64452
+[30068 - Suricata-Main] 2026-12-30 22:47:10 Info: logopenfile: fast output device (regular) initialized: fast.log
+[30068 - Suricata-Main] 2026-12-30 22:47:10 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[30068 - Suricata-Main] 2026-12-30 22:47:10 Info: logopenfile: stats output device (regular) initialized: stats.log
+[30068 - Suricata-Main] 2026-12-30 22:47:14 Info: detect: 1 rule files processed. 53677 rules successfully loaded, 0 rules failed, 0
+[30068 - Suricata-Main] 2026-12-30 22:47:14 Info: threshold-config: Threshold config parsed: 5 rule(s) found
+[30068 - Suricata-Main] 2026-12-30 22:47:14 Info: detect: 53682 signatures processed. 1317 are IP-only rules, 4555 are inspecting packet payload, 47577 inspect application layer, 108 are decoder event only
+[30068 - Suricata-Main] 2026-12-30 22:47:24 Info: runmodes: veth_rx: creating 8 threads
+[30068 - Suricata-Main] 2026-12-30 22:47:24 Notice: threads: Threads created -> W: 8 FM: 1 FR: 1   Engine started.
+[30168 - FM#01] 2026-12-30 22:48:02 Notice: flow-manager: Flow emergency mode entered...
+[30168 - FM#01] 2026-12-30 22:48:10 Notice: flow-manager: Flow emergency mode over, back to normal... unsetting FLOW_EMERGENCY bit (ts.tv_sec: 1798649290, ts.tv_usec:353224) flow_spare_q status(): 452% flows at the queue
+[30068 - Suricata-Main] 2026-12-30 22:48:29 Notice: suricata: Signal Received.  Stopping engine.
+[30068 - Suricata-Main] 2026-12-30 22:48:32 Info: suricata: time elapsed 68.513s
+[30068 - Suricata-Main] 2026-12-30 22:48:34 Info: counters: Alerts: 194529
+[30068 - Suricata-Main] 2026-12-30 22:48:34 Notice: device: veth_rx: packets: 6823683, drops: 2329 (0.03%), invalid chksum: 0

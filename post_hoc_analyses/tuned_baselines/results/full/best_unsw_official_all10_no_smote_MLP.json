@@ -1,0 +1,16 @@
+{
+  "exp_id": "unsw_official_all10_no_smote",
+  "model": "MLP",
+  "best_params": {
+    "hidden1": 256,
+    "hidden2": 64,
+    "learning_rate": 0.0007855036998782425,
+    "weight_decay": 0.0005739270418808404,
+    "dropout": 0.21015504509789565,
+    "batch_size": 1024
+  },
+  "best_val_score": 0.5736497617038213,
+  "trials_finished": 30,
+  "search_rows": 98047,
+  "search_seconds": 206
+}

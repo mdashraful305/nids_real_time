@@ -1,0 +1,11 @@
+# Versions of the primary offline experiments (Python 3.13.16).
+# Post hoc runs used other versions: see post_hoc_analyses/README.md.
+# Deployed software: see realtime_file/requirements.txt.
+xgboost==3.4.1
+scikit-learn==1.6.1
+imbalanced-learn==0.14.2
+optuna==5.1.0
+shap==0.54.1
+numpy==2.4.6
+pandas==2.2.3
+matplotlib

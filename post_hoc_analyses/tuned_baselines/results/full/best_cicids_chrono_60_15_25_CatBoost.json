@@ -1,0 +1,16 @@
+{
+  "exp_id": "cicids_chrono_60_15_25",
+  "model": "CatBoost",
+  "best_params": {
+    "iterations": 800,
+    "learning_rate": 0.1125600283266007,
+    "depth": 7,
+    "l2_leaf_reg": 5.183466508906887,
+    "random_strength": 0.09291595524377597,
+    "bagging_temperature": 0.4367101326841955
+  },
+  "best_val_score": 0.6191953661332563,
+  "trials_finished": 30,
+  "search_rows": 100006,
+  "search_seconds": 522
+}

@@ -1,0 +1,11 @@
+File Cache is enabled
+Actual: 3376456 packets (1875026920 bytes) sent in 60.00 seconds
+Rated: 31250448.6 Bps, 250.00 Mbps, 56274.26 pps
+Failed write attempts: 2363
+Flows: 804240 flows, 13403.80 fps, 3888354 unique flow packets, 7440 unique non-flow packets
+Statistics for network device: veth_tx
+	Successful packets:        3376456
+	Failed packets:            0
+	Truncated packets:         0
+	Retried packets (ENOBUFS): 0
+	Retried packets (EAGAIN):  0

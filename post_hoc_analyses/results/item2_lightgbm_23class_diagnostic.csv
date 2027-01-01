@@ -1,0 +1,6 @@
+setting,best_iteration,val_logloss,acc_%,macro_f1_%,pr_auc_%,binary_f1_%,fpr_%,attack_flows_p_below_1e-6_%,benign_flows_p_above_0.999_%,seconds
+Table 2 settings,46,0.06627,69.25,20.55,87.32,78.18,7.38,3.44,5.334,41.7
+31 leaves,50,0.06399,69.5,19.51,85.66,74.22,7.12,0.65,6.014,26.9
+learning rate 0.03,97,0.04375,71.62,22.92,91.59,78.72,2.88,2.94,2.018,56.5
+min child weight 1,122,0.00778,72.41,22.37,96.5,77.18,2.48,0.0,2.338,45.9
+"min child weight 1, L2 = 5, 31 leaves",498,0.00717,72.23,22.3,96.22,77.59,2.46,0.0,2.348,104.0

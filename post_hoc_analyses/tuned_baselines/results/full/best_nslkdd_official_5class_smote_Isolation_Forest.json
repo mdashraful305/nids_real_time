@@ -1,0 +1,13 @@
+{
+  "exp_id": "nslkdd_official_5class_smote",
+  "model": "Isolation Forest",
+  "best_params": {
+    "n_estimators": 200,
+    "max_samples": 7877,
+    "max_features": 0.9237019484265476
+  },
+  "best_val_score": 0.9904399238452998,
+  "trials_finished": 30,
+  "search_rows": 100001,
+  "search_seconds": 50
+}

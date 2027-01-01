@@ -1,0 +1,19 @@
+{
+  "exp_id": "cicids_chrono_60_15_25",
+  "model": "LightGBM",
+  "best_params": {
+    "n_estimators": 500,
+    "learning_rate": 0.17254716573280354,
+    "num_leaves": 118,
+    "min_child_weight": 6,
+    "min_child_samples": 19,
+    "subsample": 0.662397808134481,
+    "colsample_bytree": 0.6232334448672797,
+    "reg_alpha": 0.8661761457749352,
+    "reg_lambda": 1.2022300234864176
+  },
+  "best_val_score": 0.6336079784656365,
+  "trials_finished": 30,
+  "search_rows": 100006,
+  "search_seconds": 1306
+}

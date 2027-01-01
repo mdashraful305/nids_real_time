@@ -1,0 +1,16 @@
+{
+  "exp_id": "nslkdd_official_native_all23_smote",
+  "model": "CatBoost",
+  "best_params": {
+    "iterations": 900,
+    "learning_rate": 0.14819592831675502,
+    "depth": 5,
+    "l2_leaf_reg": 6.401864254349368,
+    "random_strength": 0.7542674111112546,
+    "bagging_temperature": 0.24554583273650424
+  },
+  "best_val_score": 0.8081549853617452,
+  "trials_finished": 30,
+  "search_rows": 99999,
+  "search_seconds": 523
+}

@@ -1,0 +1,16 @@
+{
+  "exp_id": "unsw_official_all10_no_smote",
+  "model": "CatBoost",
+  "best_params": {
+    "iterations": 300,
+    "learning_rate": 0.1289415265233892,
+    "depth": 10,
+    "l2_leaf_reg": 3.2227504258384774,
+    "random_strength": 0.49471248826664926,
+    "bagging_temperature": 0.17828808588312461
+  },
+  "best_val_score": 0.597047049265982,
+  "trials_finished": 30,
+  "search_rows": 98047,
+  "search_seconds": 416
+}

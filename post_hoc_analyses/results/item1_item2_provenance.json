@@ -1,0 +1,19 @@
+{
+  "generated_utc": "2026-12-30T14:58:52.397230+00:00",
+  "post_hoc_exploratory": true,
+  "elapsed_sec_last_invocation": 2343.0,
+  "python": "3.13.0",
+  "xgboost": "3.3.0",
+  "lightgbm": "4.7.0",
+  "catboost": "1.2.10",
+  "sklearn": "1.9.0",
+  "torch": "2.13.0+cpu",
+  "seeds_official": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "lightgbm_min_child_weight": 1.0
+}

@@ -1,7 +1,7 @@
 {
   "recorded_at_utc": "2026-12-11T06:07:09.088568+00:00",
   "eval_endpoint": {
-    "url": "https://needle-facilities-house-bay.trycloudflare.com",
+    "url": "temporary HTTPS tunnel to Colab (address removed)",
     "reachable": true,
     "tags": {
       "qwen2.5:7b": {
@@ -71,7 +71,7 @@
     }
   },
   "laptop_endpoint": {
-    "url": "http://localhost:11434",
+    "url": "temporary HTTPS tunnel to Colab (address removed)",
     "reachable": true,
     "tags": {
       "qwen2.5:1.5b": {

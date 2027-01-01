@@ -1,0 +1,33 @@
+{
+  "experiment": "tcpreplay_stress",
+  "post_hoc_exploratory": true,
+  "started_utc": "2026-12-30T16:06:55.981116+00:00",
+  "capture": "step4_live_optionA/captures/v2_attacks_20261209_rep3/capture_full.pcap",
+  "capture_sha256": "d3bfe09f9b6171b4d09b6b4fafdf292819f873e74a384f5e604a5ea99c966bf0",
+  "capture_packets": 649299,
+  "capture_mb": 354.08,
+  "mean_frame_bytes": 545.3,
+  "largest_frame_bytes": 64466,
+  "veth_mtu": 64452,
+  "rates_mbps": [
+    10,
+    25,
+    50,
+    100,
+    250,
+    500,
+    1000
+  ],
+  "repetitions": 3,
+  "replay_seconds": 60,
+  "segment_seconds": 20,
+  "drain_seconds": 60,
+  "suricata_rules_in_file": 53677,
+  "suricata_rules_sha256": "a7fa8f689e0ec8d49c2f7dea2de11e26bfe022687965e6d42379ea7980c17529",
+  "frozen_threshold": 0.008268779143691063,
+  "kernel": "7.0.0-44-generic",
+  "cpu_threads": 8,
+  "ram_gib": 7.44,
+  "cpu_governor": "powersave",
+  "idle_cpu_pct": 1.2
+}

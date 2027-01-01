@@ -1,6 +1,6 @@
 # Live configuration for Approach B (unprivileged dumpcap + Suricata continuous + main_unified.py)
 ollama:
-  url: "https://presenting-characteristics-kathy-anybody.trycloudflare.com"
+  url: "http://localhost:11434"
   model: "qwen2.5:1.5b"
   temperature: 0.1
   max_tokens: 600

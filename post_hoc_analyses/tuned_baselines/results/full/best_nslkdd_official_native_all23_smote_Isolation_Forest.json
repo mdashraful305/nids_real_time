@@ -1,0 +1,13 @@
+{
+  "exp_id": "nslkdd_official_native_all23_smote",
+  "model": "Isolation Forest",
+  "best_params": {
+    "n_estimators": 250,
+    "max_samples": 6905,
+    "max_features": 0.8659969709057025
+  },
+  "best_val_score": 0.9881532699418071,
+  "trials_finished": 30,
+  "search_rows": 99999,
+  "search_seconds": 41
+}

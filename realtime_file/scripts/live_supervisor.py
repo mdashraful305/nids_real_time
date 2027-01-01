@@ -100,7 +100,7 @@ def _wait_http(url, timeout=45):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--iface", default="wlp0s20f3")
-    ap.add_argument("--ollama-url", default="https://presenting-characteristics-kathy-anybody.trycloudflare.com")
+    ap.add_argument("--ollama-url", default="http://localhost:11434")
     ap.add_argument("--ollama-model", default="qwen2.5:1.5b")
     ap.add_argument("--pkl", default="universal_nids_output.pkl")
     args = ap.parse_args()

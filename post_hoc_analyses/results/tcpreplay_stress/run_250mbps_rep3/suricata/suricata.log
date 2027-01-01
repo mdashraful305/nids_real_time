@@ -1,0 +1,17 @@
+[31239 - Suricata-Main] 2026-12-30 22:49:35 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[31239 - Suricata-Main] 2026-12-30 22:49:35 Info: cpu: CPUs/cores online: 8
+[31239 - Suricata-Main] 2026-12-30 22:49:35 Info: suricata: Setting engine mode to IDS mode by default
+[31239 - Suricata-Main] 2026-12-30 22:49:35 Info: exception-policy: master exception-policy set to: auto
+[31239 - Suricata-Main] 2026-12-30 22:49:35 Info: ioctl: veth_rx: MTU 64452
+[31239 - Suricata-Main] 2026-12-30 22:49:35 Info: logopenfile: fast output device (regular) initialized: fast.log
+[31239 - Suricata-Main] 2026-12-30 22:49:35 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[31239 - Suricata-Main] 2026-12-30 22:49:35 Info: logopenfile: stats output device (regular) initialized: stats.log
+[31239 - Suricata-Main] 2026-12-30 22:49:39 Info: detect: 1 rule files processed. 53677 rules successfully loaded, 0 rules failed, 0
+[31239 - Suricata-Main] 2026-12-30 22:49:39 Info: threshold-config: Threshold config parsed: 5 rule(s) found
+[31239 - Suricata-Main] 2026-12-30 22:49:39 Info: detect: 53682 signatures processed. 1317 are IP-only rules, 4555 are inspecting packet payload, 47577 inspect application layer, 108 are decoder event only
+[31239 - Suricata-Main] 2026-12-30 22:49:49 Info: runmodes: veth_rx: creating 8 threads
+[31239 - Suricata-Main] 2026-12-30 22:49:49 Notice: threads: Threads created -> W: 8 FM: 1 FR: 1   Engine started.
+[31239 - Suricata-Main] 2026-12-30 22:50:54 Notice: suricata: Signal Received.  Stopping engine.
+[31239 - Suricata-Main] 2026-12-30 22:50:56 Info: suricata: time elapsed 67.616s
+[31239 - Suricata-Main] 2026-12-30 22:50:58 Info: counters: Alerts: 97664
+[31239 - Suricata-Main] 2026-12-30 22:50:58 Notice: device: veth_rx: packets: 3376456, drops: 0 (0.00%), invalid chksum: 0

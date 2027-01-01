@@ -1,0 +1,16 @@
+{
+  "exp_id": "nslkdd_official_native_all23_smote",
+  "model": "MLP",
+  "best_params": {
+    "hidden1": 128,
+    "hidden2": 64,
+    "learning_rate": 0.0020832081506845365,
+    "weight_decay": 2.2673591652238006e-06,
+    "dropout": 0.014647573298706832,
+    "batch_size": 512
+  },
+  "best_val_score": 0.7861317542385965,
+  "trials_finished": 30,
+  "search_rows": 99999,
+  "search_seconds": 266
+}

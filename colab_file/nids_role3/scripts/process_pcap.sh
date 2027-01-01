@@ -8,9 +8,9 @@
 set -euo pipefail
 
 PCAP_FILE="$1"
-OUTPUT_DIR="/home/ashraf/nids_r1_2_3/data/cicflow_csv"
-PYTHON_BIN="/home/ashraf/nids_r1_2_3/.venv/bin/python"
-PROCESS_SCRIPT="/home/ashraf/nids_r1_2_3/scripts/pcap_to_flow.py"
+OUTPUT_DIR="/home/user/nids_r1_2_3/data/cicflow_csv"
+PYTHON_BIN="/home/user/nids_r1_2_3/.venv/bin/python"
+PROCESS_SCRIPT="/home/user/nids_r1_2_3/scripts/pcap_to_flow.py"
 
 echo "Processing rotated PCAP: $PCAP_FILE"
 mkdir -p "$OUTPUT_DIR"

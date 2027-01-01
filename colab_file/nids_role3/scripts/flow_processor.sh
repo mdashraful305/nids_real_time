@@ -11,8 +11,8 @@
 set -uo pipefail
 
 PCAP_DIR="/tmp/raw_pcap"
-OUTPUT_DIR="/home/ashraf/nids_r1_2_3/data/cicflow_csv"
-JAR="/home/ashraf/nids_r1_2_3/tools/CICFlowMeterV3-0.0.4-SNAPSHOT.jar"
+OUTPUT_DIR="/home/user/nids_r1_2_3/data/cicflow_csv"
+JAR="/home/user/nids_r1_2_3/tools/CICFlowMeterV3-0.0.4-SNAPSHOT.jar"
 PROCESSED_DIR="$PCAP_DIR/processed"
 
 mkdir -p "$OUTPUT_DIR"
@@ -69,7 +69,7 @@ while true; do
             # Run Python flow generator on the rotated PCAP file copy
             OUT_CSV="$OUTPUT_DIR/${BASENAME%.pcap}_flows.csv"
             ERR_LOG=$(mktemp)
-            if /home/ashraf/nids_r1_2_3/.venv/bin/python /home/ashraf/nids_r1_2_3/scripts/pcap_to_flow.py "$TEMP_PCAP" "$OUT_CSV" >"$ERR_LOG" 2>&1; then
+            if /home/user/nids_r1_2_3/.venv/bin/python /home/user/nids_r1_2_3/scripts/pcap_to_flow.py "$TEMP_PCAP" "$OUT_CSV" >"$ERR_LOG" 2>&1; then
                 rm -f "$TEMP_PCAP" "$ERR_LOG"
                 # Move to processed directory to avoid re-processing
                 if [ -f "$PCAP" ]; then

@@ -38,7 +38,13 @@ Intrusion detectors that score above 99% on closed-world static benchmarks often
 - **Autocorrelation-Aware Fusion (`10-min` moving-block bootstrap, $B=2,000$):** Calibrated Role 1 achieves **65.03% F1** (`14.04%` FPR). `Fusion AND` reduces FPR by `1.95 pp` (`[1.05, 3.01]`) with no significant F1 gain (`+0.77 pp`, `[-0.99, +2.47]`). See [trackb_paired_block_bootstrap.csv](NIDS_Output_v5_PathA/step3b_reports/trackb_paired_block_bootstrap.csv).
 - **Role 1 Call Gating:** Reduces actionable SOC workload by **67.4%** (`1,520` -> `496` windows; `25.25%` LLM call rate). See [step3b_gated_soc_workload.csv](NIDS_Output_v5_PathA/step3b_reports/step3b_gated_soc_workload.csv).
 
-### 2.3. Pre-Registered Live Wireless LAN Evaluation (`2,461,635` Packets, `0` Drops)
+### 2.3. Post Hoc Analyses (Exploratory, Not Pre-Registered)
+
+- **Five seeds and tuned baselines (mean macro-F1, seeds 42 to 46):** XGBoost is best on UNSW-NB15 (`52.83%`), but tuned MLP (`60.24%`) and LightGBM (`58.20%`) exceed it on five-class NSL-KDD (`56.98%`). On chronological CICIDS2017 (seed 42) XGBoost has `68.30%` and CatBoost `68.13%`.
+- **Live window size:** attack recall is `44.19%`, `44.23%` and `42.86%` with 10, 20 and 60 s windows.
+- **Replay stress test:** no packets lost up to 250 Mbps on a virtual link, but flow extraction was the bottleneck. At 10 Mbps over the whole attack capture, results were delayed by up to 81 s.
+
+### 2.4. Pre-Registered Live Wireless LAN Evaluation (`2,461,635` Packets, `0` Drops)
 
 | Capture Regime (UTC) | Packets / Drops | Scored 20 s Windows | Frozen ML (`τ = 0.008269`) | Cleaned Suricata (Threat) | Behavioral Guard |
 |---|---:|---:|---:|---:|---:|
@@ -74,7 +80,15 @@ Intrusion detectors that score above 99% on closed-world static benchmarks often
 │   └── results/                                                  # Non-PCAP CSV/JSON/JSONL results across all 4 live captures
 ├── colab_file/                                                   # Legacy offline orchestrators & baseline reference scripts
 ├── realtime_file/                                                # Deployed dual-pipeline runtime (dpkt, guard, dashboards, SSE)
+├── post_hoc_analyses/                                            # Analyses added after the primary results (exploratory)
+│   ├── results/, figures/                                        # Saved outputs for Supporting Tables S19-S23 and Figures S3-S7
+│   ├── tuned_baselines/                                          # Optuna tuning of the four added baselines (Tables S19, S24)
+│   └── linux_testbed_scripts/                                    # Replay stress test and live window-size sweep
+├── RESULTS_INDEX.md                                              # Paper table or figure -> file and script
+├── DATA.md                                                       # Dataset sources and what is not shared
 └── docs/                                                         # Architecture diagram
+
+Older files kept for reference: NIDS_Model_Train_FIXED_v4*.ipynb, README_evaluation.md, evaluate_nids.py
 ```
 
 ---
@@ -88,8 +102,10 @@ Intrusion detectors that score above 99% on closed-world static benchmarks often
 2. **Pre-Registration & Provenance Verification:** Check out tag `v2-pre-step4` (`commit 14b1632`) to inspect the pre-capture frozen scripts and SHA-256 hashes (`locked_v2_config.json`, `PRE_REGISTRATION_STEP4_V2.txt`, and `PRE_REGISTRATION_AMENDMENT_DAYTIME.txt`).
 3. **Environment Provenance:** Offline experiments ran on Python `3.13.16`, XGBoost `3.4.1`, scikit-learn `1.6.1`, imbalanced-learn `0.14.2`, Optuna `5.1.0`, SHAP `0.54.1`, and Ollama `0.40.22` (`qwen2.5:1.5b` digest `65ec06548149b04c...`, `qwen2.5:7b` digest `845dbda0ea48ed74...`). Live captures ran on Ubuntu 24.04 LTS with Suricata `7.0.3`, `dumpcap`, and `python-cicflowmeter`.
 
+4. **Post Hoc Analyses:** See [post_hoc_analyses/README.md](post_hoc_analyses/README.md). [RESULTS_INDEX.md](RESULTS_INDEX.md) links each table and figure to its file.
+
 ---
 
 ## 5. Privacy & Ethical Statement
 
-All live packet captures were conducted exclusively on a private laboratory wireless LAN controlled and authorized by the authors. **Raw `.pcap` / `.pcapng` files are intentionally excluded from this repository and retained offline** to protect host privacy, alongside large (>100 MB) model pickle checkpoints. All aggregated CSV, JSON, and JSONL evaluation tables required to verify every table and figure in the manuscript are included.
+All live packet captures were conducted exclusively on a private laboratory wireless LAN controlled and authorized by the authors. **Raw `.pcap` / `.pcapng` files of the December 2026 evaluation have never been published here and are retained offline** to protect host privacy, alongside large (>100 MB) model pickle checkpoints. Earlier commits of this repository do contain packet captures of a preliminary November 2026 run and a self-signed `localhost` test key. They were removed from the current version, remain visible in the Git history, and are not used for any result in the manuscript. [DATA.md](DATA.md) lists what is shared and what is not.

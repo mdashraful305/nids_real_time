@@ -1,0 +1,16 @@
+{
+  "exp_id": "cicids_chrono_60_15_25",
+  "model": "MLP",
+  "best_params": {
+    "hidden1": 256,
+    "hidden2": 64,
+    "learning_rate": 0.0045628394957223,
+    "weight_decay": 5.5342930946191575e-05,
+    "dropout": 0.04989619738138082,
+    "batch_size": 1024
+  },
+  "best_val_score": 0.49256932534623094,
+  "trials_finished": 30,
+  "search_rows": 100006,
+  "search_seconds": 216
+}

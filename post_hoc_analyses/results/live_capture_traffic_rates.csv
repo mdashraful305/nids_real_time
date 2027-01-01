@@ -1,0 +1,4 @@
+capture,segments_20s,total_mb,mean_mbps,busiest_segment_mbps
+overnight idle,1432,1327.0,0.37,81.0
+active daytime,627,1664.3,1.06,70.4
+attack suite,375,364.5,0.39,11.5

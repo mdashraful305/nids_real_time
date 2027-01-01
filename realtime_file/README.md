@@ -295,7 +295,7 @@ sudo bash scripts/reset_live_state.sh
 sudo .venv/bin/python nids_web.py \
   --iface wlp0s20f3 \
   --pkl universal_nids_output.pkl \
-  --ollama-url https://poet-normal-eligible-medieval.trycloudflare.com
+  --ollama-url http://localhost:11434
 ```
 
 #### B. Unified thesis pipeline
@@ -311,7 +311,7 @@ bash scripts/flow_processor.sh
 python main_unified.py --mode live \
   --nids_pkl universal_nids_output.pkl \
   --cicflow_csv data/cicflow_csv/ \
-  --ollama_url https://poet-normal-eligible-medieval.trycloudflare.com \
+  --ollama_url http://localhost:11434 \
   --window_seconds 20
 ```
 

@@ -11,7 +11,7 @@
 set -uo pipefail
 
 # FIX: self-detect the project root instead of a hardcoded path from one
-# developer's machine (/home/ashraf/nids_r1_2_3) — this made the script
+# developer's machine (/home/user/nids_r1_2_3) — this made the script
 # fail immediately on any other checkout.
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 

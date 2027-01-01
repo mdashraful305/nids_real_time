@@ -15,7 +15,7 @@ ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT_DIR"
 
 IFACE="${IFACE:-wlp0s20f3}"
-OLLAMA_URL="${OLLAMA_URL:-https://presenting-characteristics-kathy-anybody.trycloudflare.com}"
+OLLAMA_URL="${OLLAMA_URL:-http://localhost:11434}"
 OLLAMA_MODEL="${OLLAMA_MODEL:-qwen2.5:1.5b}"
 PKL="${PKL:-universal_nids_output.pkl}"
 PY="$ROOT_DIR/.venv/bin/python"

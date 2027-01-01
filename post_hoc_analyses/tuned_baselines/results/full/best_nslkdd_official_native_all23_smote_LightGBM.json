@@ -1,0 +1,19 @@
+{
+  "exp_id": "nslkdd_official_native_all23_smote",
+  "model": "LightGBM",
+  "best_params": {
+    "n_estimators": 500,
+    "learning_rate": 0.023200867504756827,
+    "num_leaves": 69,
+    "min_child_weight": 2,
+    "min_child_samples": 82,
+    "subsample": 0.6298202574719083,
+    "colsample_bytree": 0.9947547746402069,
+    "reg_alpha": 0.7722447692966574,
+    "reg_lambda": 0.3974313630683448
+  },
+  "best_val_score": 0.7414745527042209,
+  "trials_finished": 30,
+  "search_rows": 99999,
+  "search_seconds": 908
+}

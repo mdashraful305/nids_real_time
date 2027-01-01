@@ -1,0 +1,13 @@
+{
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.9.0",
+  "lightgbm": "4.7.0",
+  "catboost": "1.2.10",
+  "optuna": "5.1.0",
+  "torch": "2.14.1+cu130",
+  "cpus": 8,
+  "gpu": "Tesla T4",
+  "ram_gb": 54.8
+}

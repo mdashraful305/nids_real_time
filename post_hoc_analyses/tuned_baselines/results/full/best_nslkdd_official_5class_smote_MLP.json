@@ -1,0 +1,16 @@
+{
+  "exp_id": "nslkdd_official_5class_smote",
+  "model": "MLP",
+  "best_params": {
+    "hidden1": 64,
+    "hidden2": 128,
+    "learning_rate": 0.0005845527873961302,
+    "weight_decay": 6.52231139281815e-05,
+    "dropout": 0.21604553812822466,
+    "batch_size": 256
+  },
+  "best_val_score": 0.9499043392147544,
+  "trials_finished": 30,
+  "search_rows": 100001,
+  "search_seconds": 306
+}

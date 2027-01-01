@@ -1,0 +1,2 @@
+# Keep every file byte-for-byte as committed, so the locked SHA-256 hashes verify on any system.
+* -text

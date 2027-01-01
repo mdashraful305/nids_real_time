@@ -1,0 +1,39 @@
+\clearpage
+\begingroup
+\footnotesize
+\setlength{\LTcapwidth}{\linewidth}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.16\linewidth}>{\raggedright\arraybackslash}p{0.16\linewidth}>{\raggedright\arraybackslash}p{0.60\linewidth}@{}}
+\caption*{\textbf{Supporting Table S24.} Hyperparameters selected for the four added baselines (Optuna, 30 trials per model and dataset, seed 42).}\\
+\toprule
+\textbf{Dataset} & \textbf{Model} & \textbf{Selected values} \\
+\midrule
+\endfirsthead
+\multicolumn{3}{@{}l}{\emph{Supporting Table S24 (continued)}} \\
+\toprule
+\textbf{Dataset} & \textbf{Model} & \textbf{Selected values} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+NSL-KDD (5-class) & LightGBM & n\_estimators = 500, learning\_rate = 0.0558, num\_leaves = 18, min\_child\_weight = 2, min\_child\_samples = 33, subsample = 0.705, colsample\_bytree = 0.828, reg\_alpha = 0.4, reg\_lambda = 1.81 \\
+ & CatBoost & iterations = 700, learning\_rate = 0.113, depth = 7, l2\_leaf\_reg = 1.72, random\_strength = 0.0605, bagging\_temperature = 0.521 \\
+ & MLP & hidden1 = 64, hidden2 = 128, learning\_rate = 0.000585, weight\_decay = $6.52 \times 10^{-5}$, dropout = 0.216, batch\_size = 256 \\
+ & Isolation Forest & n\_estimators = 200, max\_samples = 7877, max\_features = 0.924 \\
+\midrule
+NSL-KDD (23-class) & LightGBM & n\_estimators = 500, learning\_rate = 0.0232, num\_leaves = 69, min\_child\_weight = 2, min\_child\_samples = 82, subsample = 0.63, colsample\_bytree = 0.995, reg\_alpha = 0.772, reg\_lambda = 0.397 \\
+ & CatBoost & iterations = 900, learning\_rate = 0.148, depth = 5, l2\_leaf\_reg = 6.4, random\_strength = 0.754, bagging\_temperature = 0.246 \\
+ & MLP & hidden1 = 128, hidden2 = 64, learning\_rate = 0.00208, weight\_decay = $2.27 \times 10^{-6}$, dropout = 0.0146, batch\_size = 512 \\
+ & Isolation Forest & n\_estimators = 250, max\_samples = 6905, max\_features = 0.866 \\
+\midrule
+UNSW-NB15 & LightGBM & n\_estimators = 300, learning\_rate = 0.0135, num\_leaves = 48, min\_child\_weight = 3, min\_child\_samples = 32, subsample = 0.898, colsample\_bytree = 0.954, reg\_alpha = 0.734, reg\_lambda = 1.29 \\
+ & CatBoost & iterations = 300, learning\_rate = 0.129, depth = 10, l2\_leaf\_reg = 3.22, random\_strength = 0.495, bagging\_temperature = 0.178 \\
+ & MLP & hidden1 = 256, hidden2 = 64, learning\_rate = 0.000786, weight\_decay = 0.000574, dropout = 0.21, batch\_size = 1024 \\
+ & Isolation Forest & n\_estimators = 100, max\_samples = 7025, max\_features = 0.505 \\
+\midrule
+CICIDS2017 & LightGBM & n\_estimators = 500, learning\_rate = 0.173, num\_leaves = 118, min\_child\_weight = 6, min\_child\_samples = 19, subsample = 0.662, colsample\_bytree = 0.623, reg\_alpha = 0.866, reg\_lambda = 1.2 \\
+ & CatBoost & iterations = 800, learning\_rate = 0.113, depth = 7, l2\_leaf\_reg = 5.18, random\_strength = 0.0929, bagging\_temperature = 0.437 \\
+ & MLP & hidden1 = 256, hidden2 = 64, learning\_rate = 0.00456, weight\_decay = $5.53 \times 10^{-5}$, dropout = 0.0499, batch\_size = 1024 \\
+ & Isolation Forest & n\_estimators = 100, max\_samples = 6307, max\_features = 0.982 \\
+\end{longtable}
+\noindent\emph{Note: Search ranges. LightGBM: n\_estimators 300 to 1,000, learning\_rate 0.01 to 0.2, num\_leaves 15 to 255, min\_child\_weight 1 to 10, min\_child\_samples 5 to 100, subsample and colsample\_bytree 0.6 to 1, reg\_alpha 0 to 1, reg\_lambda 0 to 2. CatBoost: iterations 300 to 1,000, learning\_rate 0.01 to 0.2, depth 4 to 10, l2\_leaf\_reg 1 to 10, random\_strength 0 to 2, bagging\_temperature 0 to 1. MLP: hidden1 64, 128 or 256, hidden2 32, 64 or 128, learning\_rate $10^{-4}$ to $10^{-2}$, weight\_decay $10^{-6}$ to $10^{-2}$, dropout 0 to 0.4, batch\_size 256, 512 or 1,024. Isolation Forest: n\_estimators 100 to 500, max\_samples 256 to 8,192, max\_features 0.5 to 1. The estimator and iteration counts are upper limits for LightGBM and CatBoost, because early stopping on validation loss was used.}\par
+\endgroup

@@ -1,0 +1,13 @@
+{
+  "exp_id": "unsw_official_all10_no_smote",
+  "model": "Isolation Forest",
+  "best_params": {
+    "n_estimators": 100,
+    "max_samples": 7025,
+    "max_features": 0.505390551573323
+  },
+  "best_val_score": 0.9342194663870326,
+  "trials_finished": 30,
+  "search_rows": 98047,
+  "search_seconds": 42
+}

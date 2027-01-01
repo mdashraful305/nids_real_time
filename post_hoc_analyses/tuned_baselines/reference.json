@@ -1,0 +1,390 @@
+{
+ "untuned": {
+  "cicids_chrono_60_15_25": {
+   "CatBoost": {
+    "acc_all_%": {
+     "seed42": 99.4527,
+     "sd": 0.0
+    },
+    "mf1_all_%": {
+     "seed42": 68.2233,
+     "sd": 0.0
+    },
+    "bin_f1_%": {
+     "seed42": 96.9596,
+     "sd": 0.0
+    },
+    "pr_auc_%": {
+     "seed42": 99.1175,
+     "sd": 0.0
+    }
+   },
+   "Isolation Forest": {
+    "acc_all_%": {
+     "seed42": 90.1588,
+     "sd": 0.0
+    },
+    "bin_f1_%": {
+     "seed42": 6.5105,
+     "sd": 0.0
+    },
+    "pr_auc_%": {
+     "seed42": 23.5635,
+     "sd": 0.0
+    }
+   },
+   "LightGBM": {
+    "acc_all_%": {
+     "seed42": 99.4625,
+     "sd": 0.0
+    },
+    "mf1_all_%": {
+     "seed42": 60.8603,
+     "sd": 0.0
+    },
+    "bin_f1_%": {
+     "seed42": 97.0438,
+     "sd": 0.0
+    },
+    "pr_auc_%": {
+     "seed42": 99.0848,
+     "sd": 0.0
+    }
+   },
+   "MLP": {
+    "acc_all_%": {
+     "seed42": 99.3306,
+     "sd": 0.0
+    },
+    "mf1_all_%": {
+     "seed42": 59.0903,
+     "sd": 0.0
+    },
+    "bin_f1_%": {
+     "seed42": 96.2813,
+     "sd": 0.0
+    },
+    "pr_auc_%": {
+     "seed42": 98.3264,
+     "sd": 0.0
+    }
+   }
+  },
+  "nslkdd_official_5class_smote": {
+   "CatBoost": {
+    "acc_all_%": {
+     "seed42": 76.9606,
+     "sd": 0.36619381070684265
+    },
+    "mf1_all_%": {
+     "seed42": 56.9033,
+     "sd": 0.9686138162343122
+    },
+    "bin_f1_%": {
+     "seed42": 76.8558,
+     "sd": 0.44539950269392925
+    },
+    "pr_auc_%": {
+     "seed42": 96.2464,
+     "sd": 0.31422584553152055
+    }
+   },
+   "Isolation Forest": {
+    "acc_all_%": {
+     "seed42": 78.766,
+     "sd": 0.4982498138484359
+    },
+    "bin_f1_%": {
+     "seed42": 78.467,
+     "sd": 0.5873590852281089
+    },
+    "pr_auc_%": {
+     "seed42": 94.3608,
+     "sd": 0.24311545611087496
+    }
+   },
+   "LightGBM": {
+    "acc_all_%": {
+     "seed42": 77.9409,
+     "sd": 1.0911942801353052
+    },
+    "mf1_all_%": {
+     "seed42": 56.6353,
+     "sd": 1.6323775650871948
+    },
+    "bin_f1_%": {
+     "seed42": 78.0456,
+     "sd": 1.2532481609801007
+    },
+    "pr_auc_%": {
+     "seed42": 96.8037,
+     "sd": 0.2022112336147484
+    }
+   },
+   "MLP": {
+    "acc_all_%": {
+     "seed42": 76.5259,
+     "sd": 1.7435360320337516
+    },
+    "mf1_all_%": {
+     "seed42": 56.7028,
+     "sd": 1.830360056109181
+    },
+    "bin_f1_%": {
+     "seed42": 77.3763,
+     "sd": 1.9789428079153797
+    },
+    "pr_auc_%": {
+     "seed42": 94.9364,
+     "sd": 0.4000986665811333
+    }
+   }
+  },
+  "nslkdd_official_native_all23_smote": {
+   "CatBoost": {
+    "acc_all_%": {
+     "seed42": 72.272,
+     "sd": 0.014160508465448682
+    },
+    "mf1_all_%": {
+     "seed42": 23.9639,
+     "sd": 0.4866992521054449
+    },
+    "bin_f1_%": {
+     "seed42": 75.1645,
+     "sd": 0.29375175744155074
+    },
+    "pr_auc_%": {
+     "seed42": 96.4168,
+     "sd": 0.2158982630777756
+    }
+   },
+   "Isolation Forest": {
+    "acc_all_%": {
+     "seed42": 78.9035,
+     "sd": 0.48079411706051517
+    },
+    "bin_f1_%": {
+     "seed42": 78.6669,
+     "sd": 0.6001743396713999
+    },
+    "pr_auc_%": {
+     "seed42": 94.1391,
+     "sd": 0.5330661478653462
+    }
+   },
+   "LightGBM": {
+    "acc_all_%": {
+     "seed42": 72.4051,
+     "sd": 0.03973094511838298
+    },
+    "mf1_all_%": {
+     "seed42": 22.3676,
+     "sd": 0.5467262660600817
+    },
+    "bin_f1_%": {
+     "seed42": 77.1818,
+     "sd": 0.5324569212621791
+    },
+    "pr_auc_%": {
+     "seed42": 96.4986,
+     "sd": 0.31621131067689423
+    }
+   },
+   "MLP": {
+    "acc_all_%": {
+     "seed42": 69.8856,
+     "sd": 0.17253703080788083
+    },
+    "mf1_all_%": {
+     "seed42": 21.7455,
+     "sd": 0.6278542211373586
+    },
+    "bin_f1_%": {
+     "seed42": 79.1866,
+     "sd": 2.3991776095153945
+    },
+    "pr_auc_%": {
+     "seed42": 93.3707,
+     "sd": 1.9704919139646329
+    }
+   }
+  },
+  "unsw_official_all10_no_smote": {
+   "CatBoost": {
+    "acc_all_%": {
+     "seed42": 75.3486,
+     "sd": 0.17368633509864725
+    },
+    "mf1_all_%": {
+     "seed42": 46.7691,
+     "sd": 0.6287698450148518
+    },
+    "bin_f1_%": {
+     "seed42": 89.9657,
+     "sd": 0.08041936955733889
+    },
+    "pr_auc_%": {
+     "seed42": 98.7356,
+     "sd": 0.020156562206885508
+    }
+   },
+   "Isolation Forest": {
+    "acc_all_%": {
+     "seed42": 67.4829,
+     "sd": 2.92518850452411
+    },
+    "bin_f1_%": {
+     "seed42": 60.6514,
+     "sd": 4.778725215787154
+    },
+    "pr_auc_%": {
+     "seed42": 86.7451,
+     "sd": 1.0074629223946647
+    }
+   },
+   "LightGBM": {
+    "acc_all_%": {
+     "seed42": 75.3437,
+     "sd": 0.16181432878456808
+    },
+    "mf1_all_%": {
+     "seed42": 51.8573,
+     "sd": 0.3614534022526272
+    },
+    "bin_f1_%": {
+     "seed42": 89.9196,
+     "sd": 0.10235212259645352
+    },
+    "pr_auc_%": {
+     "seed42": 98.7947,
+     "sd": 0.013585580591204977
+    }
+   },
+   "MLP": {
+    "acc_all_%": {
+     "seed42": 73.7441,
+     "sd": 1.051099128531651
+    },
+    "mf1_all_%": {
+     "seed42": 43.1149,
+     "sd": 1.142964407582318
+    },
+    "bin_f1_%": {
+     "seed42": 88.5524,
+     "sd": 0.5803678032075857
+    },
+    "pr_auc_%": {
+     "seed42": 98.8847,
+     "sd": 0.07065058386170449
+    }
+   }
+  }
+ },
+ "cicids_scaler_center": [
+  80.0,
+  105966.0,
+  3.0,
+  2.0,
+  72.0,
+  170.0,
+  46.0,
+  0.0,
+  41.0,
+  0.0,
+  114.0,
+  0.0,
+  101.0,
+  2218.8583984375,
+  41.55412292480469,
+  37841.69921875,
+  17826.556640625,
+  72717.5,
+  4.0,
+  5509.0,
+  16.970561981201172,
+  3.0,
+  4.0,
+  4.0,
+  0.0,
+  4.0,
+  2.0,
+  0.0,
+  0.0,
+  64.0,
+  3.8517909049987793,
+  0.0,
+  124.0,
+  70.80000305175781,
+  1757.949951171875,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  1.0,
+  256.0,
+  0.0,
+  1.0,
+  20.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cicids_features": [
+  "Destination Port",
+  "Flow Duration",
+  "Total Fwd Packets",
+  "Total Backward Packets",
+  "Total Length of Fwd Packets",
+  "Total Length of Bwd Packets",
+  "Fwd Packet Length Max",
+  "Fwd Packet Length Min",
+  "Fwd Packet Length Mean",
+  "Fwd Packet Length Std",
+  "Bwd Packet Length Max",
+  "Bwd Packet Length Min",
+  "Bwd Packet Length Mean",
+  "Flow Bytes/s",
+  "Flow Packets/s",
+  "Flow IAT Mean",
+  "Flow IAT Std",
+  "Flow IAT Max",
+  "Flow IAT Min",
+  "Fwd IAT Mean",
+  "Fwd IAT Std",
+  "Fwd IAT Min",
+  "Bwd IAT Total",
+  "Bwd IAT Mean",
+  "Bwd IAT Std",
+  "Bwd IAT Max",
+  "Bwd IAT Min",
+  "Fwd PSH Flags",
+  "Fwd URG Flags",
+  "Fwd Header Length",
+  "Bwd Packets/s",
+  "Min Packet Length",
+  "Max Packet Length",
+  "Packet Length Mean",
+  "Packet Length Variance",
+  "FIN Flag Count",
+  "RST Flag Count",
+  "PSH Flag Count",
+  "ACK Flag Count",
+  "URG Flag Count",
+  "CWE Flag Count",
+  "Down/Up Ratio",
+  "Init_Win_bytes_forward",
+  "Init_Win_bytes_backward",
+  "act_data_pkt_fwd",
+  "min_seg_size_forward",
+  "Active Mean",
+  "Active Std",
+  "Active Max",
+  "Active Min",
+  "Idle Std"
+ ]
+}

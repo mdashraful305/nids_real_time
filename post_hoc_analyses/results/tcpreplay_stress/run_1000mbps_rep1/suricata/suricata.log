@@ -1,0 +1,23 @@
+[11206 - Suricata-Main] 2026-12-30 22:09:23 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[11206 - Suricata-Main] 2026-12-30 22:09:23 Info: cpu: CPUs/cores online: 8
+[11206 - Suricata-Main] 2026-12-30 22:09:23 Info: suricata: Setting engine mode to IDS mode by default
+[11206 - Suricata-Main] 2026-12-30 22:09:23 Info: exception-policy: master exception-policy set to: auto
+[11206 - Suricata-Main] 2026-12-30 22:09:23 Info: ioctl: veth_rx: MTU 64452
+[11206 - Suricata-Main] 2026-12-30 22:09:23 Info: logopenfile: fast output device (regular) initialized: fast.log
+[11206 - Suricata-Main] 2026-12-30 22:09:23 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[11206 - Suricata-Main] 2026-12-30 22:09:23 Info: logopenfile: stats output device (regular) initialized: stats.log
+[11206 - Suricata-Main] 2026-12-30 22:09:27 Info: detect: 1 rule files processed. 53677 rules successfully loaded, 0 rules failed, 0
+[11206 - Suricata-Main] 2026-12-30 22:09:27 Info: threshold-config: Threshold config parsed: 5 rule(s) found
+[11206 - Suricata-Main] 2026-12-30 22:09:27 Info: detect: 53682 signatures processed. 1317 are IP-only rules, 4555 are inspecting packet payload, 47577 inspect application layer, 108 are decoder event only
+[11206 - Suricata-Main] 2026-12-30 22:09:37 Info: runmodes: veth_rx: creating 8 threads
+[11206 - Suricata-Main] 2026-12-30 22:09:37 Notice: threads: Threads created -> W: 8 FM: 1 FR: 1   Engine started.
+[11333 - FM#01] 2026-12-30 22:09:58 Notice: flow-manager: Flow emergency mode entered...
+[11333 - FM#01] 2026-12-30 22:10:05 Notice: flow-manager: Flow emergency mode over, back to normal... unsetting FLOW_EMERGENCY bit (ts.tv_sec: 1798647005, ts.tv_usec:817008) flow_spare_q status(): 269% flows at the queue
+[11333 - FM#01] 2026-12-30 22:10:12 Notice: flow-manager: Flow emergency mode entered...
+[11333 - FM#01] 2026-12-30 22:10:20 Notice: flow-manager: Flow emergency mode over, back to normal... unsetting FLOW_EMERGENCY bit (ts.tv_sec: 1798647020, ts.tv_usec:244192) flow_spare_q status(): 453% flows at the queue
+[11333 - FM#01] 2026-12-30 22:10:27 Notice: flow-manager: Flow emergency mode entered...
+[11333 - FM#01] 2026-12-30 22:10:34 Notice: flow-manager: Flow emergency mode over, back to normal... unsetting FLOW_EMERGENCY bit (ts.tv_sec: 1798647034, ts.tv_usec:534113) flow_spare_q status(): 452% flows at the queue
+[11206 - Suricata-Main] 2026-12-30 22:10:42 Notice: suricata: Signal Received.  Stopping engine.
+[11206 - Suricata-Main] 2026-12-30 22:10:45 Info: suricata: time elapsed 67.785s
+[11206 - Suricata-Main] 2026-12-30 22:10:46 Info: counters: Alerts: 491725
+[11206 - Suricata-Main] 2026-12-30 22:10:47 Notice: device: veth_rx: packets: 13675080, drops: 401509 (2.94%), invalid chksum: 0

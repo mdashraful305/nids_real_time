@@ -1,0 +1,19 @@
+{
+  "exp_id": "unsw_official_all10_no_smote",
+  "model": "LightGBM",
+  "best_params": {
+    "n_estimators": 300,
+    "learning_rate": 0.013543105252537841,
+    "num_leaves": 48,
+    "min_child_weight": 3,
+    "min_child_samples": 32,
+    "subsample": 0.8981736247390417,
+    "colsample_bytree": 0.9537237931657262,
+    "reg_alpha": 0.733946981599813,
+    "reg_lambda": 1.293421342018389
+  },
+  "best_val_score": 0.6189660856885681,
+  "trials_finished": 30,
+  "search_rows": 98047,
+  "search_seconds": 1414
+}

@@ -1,0 +1,4 @@
+i: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+i: threads: Threads created -> W: 8 FM: 1 FR: 1   Engine started.
+i: suricata: Signal Received.  Stopping engine.
+i: device: veth_rx: packets: 321241, drops: 0 (0.00%), invalid chksum: 0

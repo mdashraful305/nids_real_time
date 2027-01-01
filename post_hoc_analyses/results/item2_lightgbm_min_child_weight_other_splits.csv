@@ -1,0 +1,5 @@
+split,min_child_weight,best_iteration,val_logloss,macro_f1_%,pr_auc_%
+NSL-KDD 5-class,0.001,106,0.00332,56.24,96.94
+NSL-KDD 5-class,1.0,123,0.00372,56.64,96.8
+UNSW-NB15 10-class,0.001,55,0.51802,46.68,97.84
+UNSW-NB15 10-class,1.0,180,0.46901,51.86,98.79

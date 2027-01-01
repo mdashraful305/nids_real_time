@@ -1,0 +1,10 @@
+i: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+i: threads: Threads created -> W: 8 FM: 1 FR: 1   Engine started.
+i: flow-manager: Flow emergency mode entered...
+i: flow-manager: Flow emergency mode over, back to normal... unsetting FLOW_EMERGENCY bit (ts.tv_sec: 1798647005, ts.tv_usec:817008) flow_spare_q status(): 269% flows at the queue
+i: flow-manager: Flow emergency mode entered...
+i: flow-manager: Flow emergency mode over, back to normal... unsetting FLOW_EMERGENCY bit (ts.tv_sec: 1798647020, ts.tv_usec:244192) flow_spare_q status(): 453% flows at the queue
+i: flow-manager: Flow emergency mode entered...
+i: flow-manager: Flow emergency mode over, back to normal... unsetting FLOW_EMERGENCY bit (ts.tv_sec: 1798647034, ts.tv_usec:534113) flow_spare_q status(): 452% flows at the queue
+i: suricata: Signal Received.  Stopping engine.
+i: device: veth_rx: packets: 13675080, drops: 401509 (2.94%), invalid chksum: 0

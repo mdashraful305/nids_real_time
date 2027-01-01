@@ -1,0 +1,40 @@
+{
+  "xgb": {
+    "rss_delta_mb": 29.37,
+    "rss_total_mb": 170.31,
+    "disk_mb": 16.23,
+    "n_trees_total": 8400,
+    "n_rounds": 600,
+    "n_classes": 14,
+    "n_features": 51,
+    "n_nodes": 238680,
+    "n_leaves": 123540
+  },
+  "rf_chrono_100": {
+    "rss_delta_mb": 212.55,
+    "disk_mb": 17.41,
+    "n_trees": 100,
+    "max_depth_mean": 37.8,
+    "max_depth_max": 38,
+    "n_nodes": 587086
+  },
+  "rf_prelim_450": {
+    "rss_delta_mb": 484.53,
+    "disk_mb": 71.61,
+    "n_trees": 450,
+    "max_depth_mean": 28.0,
+    "max_depth_max": 28,
+    "n_nodes": 2328608
+  },
+  "shap": {
+    "rss_delta_mb": 0.21,
+    "contribs_shape": [
+      10,
+      14,
+      52
+    ]
+  },
+  "guard": {
+    "rss_delta_mb": 0.99
+  }
+}

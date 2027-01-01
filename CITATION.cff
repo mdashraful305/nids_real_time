@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the accompanying manuscript."
+title: "A Tri-Role Machine Learning, Explainable AI, and Large Language Model Architecture for Network Intrusion Detection: Multi-Dataset and Real-Time Evaluation"
+repository-code: "https://github.com/mdashraful305/nids_real_time"
+authors:
+  - {given-names: Md Ashraful, family-names: Islam}
+  - {given-names: Mohammad Kamrul, family-names: Hasan}
+  - {given-names: Yawar Abbas, family-names: Bangash}
+  - {given-names: Muhammad Mukhtar, family-names: Qureshi}
+  - {given-names: Tasfia Tasnim, family-names: Sadia}

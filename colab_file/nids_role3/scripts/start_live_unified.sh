@@ -6,7 +6,7 @@
 
 set -e
 
-PROJECT_DIR="/home/ashraf/nids_r1_2_3"
+PROJECT_DIR="/home/user/nids_r1_2_3"
 cd "$PROJECT_DIR"
 
 echo "=================================================="
