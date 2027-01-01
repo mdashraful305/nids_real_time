@@ -95,10 +95,10 @@ Older files kept for reference: NIDS_Model_Train_FIXED_v4*.ipynb, README_evaluat
 
 ## 4. Reproducing the Results
 
-1. **Offline Benchmarks, Calibration, Replay & Faithfulness:** Open and inspect (or re-run on Google Colab GPU) the five executed `*_with_data.ipynb` notebooks in sequence. All public datasets must be obtained from their official sources:
+1. **Offline Benchmarks, Calibration, Replay & Faithfulness:** Open and inspect (or re-run on Google Colab GPU) the five executed `*_with_data.ipynb` notebooks in sequence. The public datasets must be downloaded from these sources:
    - [CICIDS2017](https://www.unb.ca/cic/datasets/ids-2017.html)
    - [UNSW-NB15](https://research.unsw.edu.au/projects/unsw-nb15-dataset)
-   - [NSL-KDD](https://www.unb.ca/cic/datasets/nsl.html)
+   - [NSL-KDD](https://www.kaggle.com/datasets/kiranmahesh/nslkdd)
 2. **Pre-Registration & Provenance Verification:** Check out tag `v2-pre-step4` (`commit 14b1632`) to inspect the pre-capture frozen scripts and SHA-256 hashes (`locked_v2_config.json`, `PRE_REGISTRATION_STEP4_V2.txt`, and `PRE_REGISTRATION_AMENDMENT_DAYTIME.txt`).
 3. **Environment Provenance:** Offline experiments ran on Python `3.13.16`, XGBoost `3.4.1`, scikit-learn `1.6.1`, imbalanced-learn `0.14.2`, Optuna `5.1.0`, SHAP `0.54.1`, and Ollama `0.40.22` (`qwen2.5:1.5b` digest `65ec06548149b04c...`, `qwen2.5:7b` digest `845dbda0ea48ed74...`). Live captures ran on Ubuntu 24.04 LTS with Suricata `7.0.3`, `dumpcap`, and `python-cicflowmeter`.
 

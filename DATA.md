@@ -6,7 +6,7 @@
 |---|---|
 | CICIDS2017 | https://www.unb.ca/cic/datasets/ids-2017.html |
 | UNSW-NB15 | https://research.unsw.edu.au/projects/unsw-nb15-dataset |
-| NSL-KDD | https://www.unb.ca/cic/datasets/nsl.html (also mirrored on Kaggle) |
+| NSL-KDD | https://www.kaggle.com/datasets/kiranmahesh/nslkdd |
 
 The scripts expect them under `colab_file/data/`.
 
